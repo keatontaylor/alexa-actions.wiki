@@ -1,7 +1,18 @@
 # Configuring Home Assistant
 With the latest version of the Alexa Media Player installed, we can move onto the next step of setting up the script and input_text in Home Assistant that will allow these actionable notifications to function properly.
 
-# Creating the Script
+### Creating the input_text entity
+```
+input_text:
+  alexa_actionable_notification:
+    name: Alexa Actionable Notification Holder
+    max: 255
+    initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "actionable.skill.test"}'
+```
+
+The above config will add the entity needed for the custom component to grab from Home Assistant what you would like it to say.
+
+### Creating the Script
 Add the following script to your home assistant configuration. 
 
 ```
