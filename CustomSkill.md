@@ -28,7 +28,7 @@ Now that you have a custom skill template setup and ready, we need to make the m
 
 ### Modify the invocation name
 1. Click "Invocation" on the left.
-1. Change the "Skill Invocation Name" from "change me" to "Alexa Actions"
+1. Change the "Skill Invocation Name" from "change me" to "custom actions"
 1. Click "Build Model"
 
 ### Configuring account linking
@@ -60,5 +60,5 @@ You've completed all the steps to create your custom skill, you can now native t
 
 To enable the skill it will ask you to link it with your home assistant installation. Do so by following the prompts.
 
-Then just say "Alexa, tell Alexa Actions hello" If all went according to plan, your skill should respond that it could successfully contact home assistant.
+Then just say "Alexa, ask custom actions help" If all went according to plan, your skill should respond that it could successfully contact home assistant.
 
