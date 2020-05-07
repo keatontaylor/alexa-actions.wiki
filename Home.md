@@ -2,7 +2,7 @@
 
 Alexa Actions is a custom Alexa skill coupled with a Home Assistant setup and configuration guide to enable Actionable Notifications for your automations to your Alexa devices.
 
-This provides the ability for your Alexa devices to make queries and await your response
+This provides the ability for your Alexa devices to make queries and await your response.
 
 ### Example
 
