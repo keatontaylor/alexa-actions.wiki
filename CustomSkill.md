@@ -17,4 +17,44 @@ Once done with the above steps you should be presented with a page similar to th
 ![](https://github.com/keatontaylor/alexa-actions/blob/master/screenshots/skill-page.png?raw=true)
 
 ## Configuring the Custom Skill
+Now that you have a custom skill template setup and ready, we need to make the modifications that will allow it to connect to your home assistant installation and also respond to your request.
+
+### Adding the AMAZON.YesIntent
+1. On the left hand side you should see a "Intents (5)" click the "+ Add" just to right of that text. 
+1. On the new page, it will show you options to either create a custom intent or Use an existing intent from Alexa's built-in library. Choose the "Use an existing intent from Alexa's built-in library" radio button.
+1. In the search built-ins text box type "AMAZON.YesIntent"
+1. Click add intent.
+
+### Adding the AMAZON.NoIntent
+1. Follow the same procedure above, replacing the search with AMAZON.NoIntent and clicking add.
+
+### Configuring account linking
+We want the highest security possible when connecting to our Home Assistant install, so we want to use the built in skill account linking feature to ensure that our skill is not using static credentials for access. 
+
+1. On the left hand side you should see "Account Linking" near the bottom. Click it
+2. Enable the toggle for "Do you allow users to create an account or link to an existing account with you?" 
+3. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
+4. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
+5. Under Access Token URI provide your home assistant URL followed by `/auth/token` (Example: `https://myhomeassistant.com/auth/token`)
+6. Under Client ID provide `https://pitangui.amazon.com/`
+7. Under Client Secret type anything.
+8. Change "Your Authentication Scheme" to "Credentials in request body"
+9. Lastly, click "add scope" and type "smart_home" in the box that appears.
+
+### Adding the code.
+At this point you're nearly done, what we need to do now is copy the code from the lambda_handler.py file within this repo and paste it into the lambda code in the skill.
+
+1. Near the top of the page. Click "code"
+2. You should see the example code.
+3. Copy and paste the code from the lambda_handler.py in this repo into the lambda_handler.py file in the skill code developer console.
+4. Replace HOME_ASSISTANT_URL with your home assistant URL.
+5. If you need to ignore SSL verification please set VERIFY_SSL to False.
+6. Click Deploy 
+
+### All Done!
+You've completed all the steps to create your custom skill, you can now native to the Alexa App and activate your skill by finding it under Skills. (Go to "your skills" and scroll to the right to click "dev")
+
+To enable the skill it will ask you to link it with your home assistant installation. Do so by following the prompts.
+
+Then just say "Alexa, tell <the name you gave your skill> hello" If all went according to plan, your skill should respond that it could successfully contact home assistant.
 
