@@ -1,3 +1,5 @@
   * [Home](./Home)
   * [Setting up the custom Alexa Skill](./CustomSkill)
-
+  * [Installing and Configuring Alexa Media Player in Home Assistant](https://github.com/custom-components/alexa_media_player)
+  * [Configuring Home Assistant](./HAConfig)
+  * [Setting up your first Actionable Notification](./FirstAction)
