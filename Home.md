@@ -16,7 +16,7 @@ You: "Yes"
 
 # Getting Started
 Follow these steps in order for best results.
-1. Setting up the custom Alexa Skill
+1. [Setting up the custom Alexa Skill](./CustomSkill)
 1. Installing and Configuring Alexa Media Player in Home Assistant
 1. Configuring Home Assistant
 1. Setting up your first Actionable Notification
