@@ -25,6 +25,12 @@ Now that you have a custom skill template setup and ready, we need to make the m
 1. In the search built-ins text box type "AMAZON.YesIntent"
 1. Click add intent.
 1. Follow the same procedure above, replacing the search with AMAZON.NoIntent and clicking add.
+
+### Modify the invocation name
+1. Click "Invocation" on the left.
+1. Change the "Skill Invocation Name" from "change me" to "Alexa Actions"
+1. Click "Build Model"
+
 ### Configuring account linking
 We want the highest security possible when connecting to our Home Assistant install, so we want to use the built in skill account linking feature to ensure that our skill is not using static credentials for access. 
 
