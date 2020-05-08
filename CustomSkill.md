@@ -61,6 +61,8 @@ At this point you're nearly done, what we need to do now is copy the code from t
 5. If you need to ignore SSL verification please set VERIFY_SSL to False.
 6. Click Deploy 
 
+> Note: you must use a valid/trusted SSL Certificate and port 443 for account linking to work if you do not meet these requirements, you can turn off account linking and hardcode a long lived token under the line self.token = token. Replace the word token on the right of the equal sign with your token wrapped in single quotes. 
+
 ### All Done!
 You've completed all the steps to create your custom skill, you can now native to the Alexa App and activate your skill by finding it under Skills. (Go to "your skills" and scroll to the right to click "dev")
 
