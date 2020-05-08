@@ -63,4 +63,4 @@ To enable the skill it will ask you to link it with your home assistant installa
 
 Then just say "Alexa, open custom actions" If all went according to plan, you should hear Alexa say "This is a test of the alexa actions custom skill. Did it work?" 
 
-Head to the next step ()
+Head to the next step [Setting up your first Actionable Notification](./FirstAction)
