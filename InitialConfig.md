@@ -1,7 +1,7 @@
 # Initial Home Assistant Config
 To get actionable notifications working you'll need to install the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component via [HACS](https://hacs.xyz)
 
-### Adding home assistant config.
+## Adding home assistant config.
 
 ### Creating the input_text entity
 ```
@@ -12,4 +12,4 @@ input_text:
     initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "actionable.skill.test"}'
 ```
 
-Once this entity is created head over to the next step of creating the custom skill.
+Head to the next step: [Setting up the custom Alexa Skill](./CustomSkill)
