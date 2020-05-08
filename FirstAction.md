@@ -73,4 +73,6 @@ If you'd like the automation to trigger if the user says "no" simply replace `ev
 > Note: There is no requirement to create automations for a specific response. If saying "no" should perform no action in home assistant, there is no need to create an automation for it.
 
 ### Thank you
-If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to he next level. Please, if you like what you see, consider [buying me a coffee](https://www.buymeacoffee.com/ogFeLZl) to help fuel my late nights :)
+If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to he next level. Please, if you like what you see, consider buying me a coffee to help fuel my late nights :)
+
+[![coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/ogFeLZl)
