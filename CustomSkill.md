@@ -57,11 +57,11 @@ At this point you're nearly done, what we need to do now is copy the code from t
 1. Near the top of the page. Click "code"
 2. You should see the example code.
 3. Copy and paste the code from the lambda_function.py in this repo into the lambda_function.py file in the skill code developer console.
-4. Replace HOME_ASSISTANT_URL with your home assistant URL.
+4. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work.
 5. If you need to ignore SSL verification please set VERIFY_SSL to False.
 6. Click Deploy 
 
-> Note: you must use a valid/trusted SSL Certificate and port 443 for account linking to work if you do not meet these requirements, you can turn off account linking and hardcode a long lived token under the line self.token = token. Replace the word token on the right of the equal sign with your token wrapped in single quotes. 
+> Note: you must use a valid/trusted SSL Certificate and port 443 for account linking to work if you do not meet these requirements, you can turn off account linking and hardcode a long lived token under the line `self.token = token`. Replace with `self.token = "your long lived access token"`.
 
 ### All Done!
 You've completed all the steps to create your custom skill, you can now native to the Alexa App and activate your skill by finding it under Skills. (Go to "your skills" and scroll to the right to click "dev")
