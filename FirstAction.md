@@ -1,0 +1,31 @@
+# Setting up your first actionable notification
+Now that you have the skill setup and configured, it is time to setup your first actionable notification.
+
+### Creating the script.
+Below is a helpful script that will allow you to trigger actionable notifications easily within your automations.
+
+```
+script:
+  activate_alexa_actionable_notification:
+    description: 'Activates an actionable notification on a specific echo device'
+    fields:
+      text:
+        description: 'The text you would like alexa to speak.'
+      event_id:
+        description: 'Correlation ID for event responses'
+      alexa_device: 
+        description: 'Alexa device you want to trigger'
+    sequence:
+      - service: input_text.set_value
+        data_template:
+          entity_id: input_text.alexa_actionable_notification
+          value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
+      - service: media_player.play_media
+        data_template:
+          entity_id: "{{ alexa_device }}"
+          media_content_type: skill
+          media_content_id: <Your Skill ID>
+```
+
+Replace `<Your Skill ID>` with the skill id for the custom skill you created. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "View Skill ID" on the skill you created in the previous step.
+
