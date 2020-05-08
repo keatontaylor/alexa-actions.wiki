@@ -46,8 +46,28 @@ automation:
       - service: script.activate_alexa_actionable_notification
         data:
           text: 'The front door has been unlocked for 5 mins, would you like me to lock it?'
-          event_id: 'actionable_notification_lock'
+          event_id: 'actionable_notification_lock_left_unlocked'
           alexa_device: 'media_player.living_room_echo'
 ```
 
+### Performing actions on user response.
+When the user says yes or no the custom component will trigger an event in Home Assistant that can be used for automations to perform actions based on how the user responds. For example, the above automation is using the event_id: `actionable_notification_lock_left_unlocked` so if they respond with "yes" you can capture that even with an automation like:
 
+```
+automation:
+  - alias: Lock the door via actionable notificaiton
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notificaiton
+      event_data:
+        event_id: actionable_notification_lock_left_unlocked
+        event_response: True
+        
+    action:
+      - service: lock.lock
+        entity_id: lock.front_door
+```
+
+If you'd like the automation to trigger if the user says "no" simply replace `event_response: True` with `event_response: False`
+
+> Note: There is no requirement to create automations for a specific response. If saying "no" should perform no action in home assistant, there is no need to create an automation for it.
