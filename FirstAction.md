@@ -58,7 +58,7 @@ automation:
   - alias: Lock the door via actionable notificaiton
     trigger:
       platform: event
-      event_type: alexa_actionable_notificaiton
+      event_type: alexa_actionable_notification
       event_data:
         event_id: actionable_notification_lock_left_unlocked
         event_response: True
