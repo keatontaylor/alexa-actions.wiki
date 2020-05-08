@@ -40,7 +40,12 @@ We want the highest security possible when connecting to our Home Assistant inst
 3. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
 4. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
 5. Under Access Token URI provide your home assistant URL followed by `/auth/token` (Example: `https://myhomeassistant.com/auth/token`)
-6. Under Client ID provide `https://pitangui.amazon.com/`
+6. Under Client ID provide `https://pitangui.amazon.com/` 
+if you are in US
+`https://layla.amazon.com/` 
+if you are in EU
+`https://alexa.amazon.co.jp/` if you are in JP and AU
+
 7. Under Client Secret type anything.
 8. Change "Your Authentication Scheme" to "Credentials in request body"
 9. Lastly, click "add scope" and type "smart_home" in the box that appears.
