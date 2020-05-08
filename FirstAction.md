@@ -29,3 +29,25 @@ script:
 
 Replace `<Your Skill ID>` with the skill id for the custom skill you created. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "View Skill ID" on the skill you created in the previous step.
 
+### Triggering the Actionable Notification
+Using the script above we can trigger the actionable notification in any automation similar to the below example code:
+
+```
+automation:
+  - alias: Front door left unlocked for 5 mins
+    trigger:
+      platform: state
+      entity_id: lock.front_door
+      to: 'on'
+      for:
+        minutes: 5 
+
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data:
+          text: 'The front door has been unlocked for 5 mins, would you like me to lock it?'
+          event_id: 'actionable_notification_lock'
+          alexa_device: 'media_player.living_room_echo'
+```
+
+
