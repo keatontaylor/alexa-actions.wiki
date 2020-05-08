@@ -18,6 +18,4 @@ You: "Yes"
 Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./InitialConfig)
 1. [Setting up the custom Alexa Skill](./CustomSkill)
-1. [Installing and Configuring Alexa Media Player in Home Assistant](https://github.com/custom-components/alexa_media_player)
-1. [Configuring Home Assistant](./HAConfig)
 1. [Setting up your first Actionable Notification](./FirstAction)
