@@ -61,5 +61,5 @@ You've completed all the steps to create your custom skill, you can now native t
 
 To enable the skill it will ask you to link it with your home assistant installation. Do so by following the prompts.
 
-Then just say "Alexa, open custom actions" If all went according to plan, you should hear Alexa actions respond.
+Then just say "Alexa, open custom actions" If all went according to plan, you should hear Alexa say "This is a test of the alexa actions custom skill. Did it work?" 
 
