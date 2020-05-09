@@ -3,3 +3,5 @@
   * [Setting up the custom Alexa Skill](./CustomSkill)
   * [Setting up your first Actionable Notification](./FirstAction)
   * [Examples](./Examples)
+  * [Advanced Features](./AdvancedFeatures)
+  * [FAQ](./FAQ)
