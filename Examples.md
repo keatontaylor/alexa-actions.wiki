@@ -10,6 +10,7 @@ automation:
       to: 'off'
       for:
         minutes: 5
+
     action:
       - service: script.activate_alexa_actionable_notification
         data:
@@ -24,7 +25,80 @@ automation:
       event_data:
         event_id: alexa_notification_anyone_home
         event_response: ResponseNone
+
     action:
       - service: light.turn_off
         entity_id: group.all_lights
+```
+
+### No motion in bedroom for 30 mins ask if the lights should be turned off
+```
+automation:
+  - alias: Bedroom lights left on for 30 minutes no motion detected
+    trigger:
+      platform: state
+      entity_id: binary_sensor.bedroom_motion
+      to: 'off'
+      for:
+        minutes: 30
+
+    condition:
+      - condition: state
+        entity_id: light.bedroom_lights
+        state: 'on'
+
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data:
+          text: 'Is anyone in the bedroom?'
+          event_id: 'alexa_notification_bedroom_occupied'
+          alexa_device: 'media_player.bedroom_echo'
+
+  - alias: No response for alexa_notification_bedroom_occupied question 
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notification
+      event_data:
+        event_id: alexa_notification_bedroom_occupied
+        event_response: ResponseNo
+    action:
+      - service: light.turn_off
+        entity_id: group.all_lights
+```
+
+### Cooling temperature set too high when going to sleep
+```
+automation:
+    trigger:
+      platform: state
+      entity_id: group.people_sleep
+      to: 'on'
+      
+    condition:
+      - condition: template
+        value_template: "{{ states.climate.thermostat.attributes.temperature > 74 }}"
+      - condition: state
+        entity_id: climate.building_36_technologies_unknown_type_0001_id_0001_mode
+        state: 'cool'
+        
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data:
+          text: 'Would you like me to set the thermostat to 74?'
+          event_id: 'alexa_cooling_set_sleep'
+          alexa_device: 'media_player.bedroom_echo'
+
+  - alias: Yes response to alexa_cooling_set_sleep.
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notificaiton
+      event_data:
+        event_id: alexa.cooling.sleep.set
+        event_response: ResponseYes
+
+    action:
+      - service: climate.set_temperature
+        entity_id: climate.thermostat
+        data: 
+          temperature: 74
 ```
