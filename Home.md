@@ -21,3 +21,4 @@ Follow these steps in order for best results.
 1. [Setting up your first Actionable Notification](./FirstAction)
 1. [FAQ](./FAQ)
 1. [Examples](./Examples)
+1. [Advanced Features](./AdvancedFeatures)
