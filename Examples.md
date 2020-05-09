@@ -53,6 +53,7 @@ automation:
           text: 'Is anyone in the bedroom?'
           event_id: 'alexa_notification_bedroom_occupied'
           alexa_device: 'media_player.bedroom_echo'
+
   - alias: No response for alexa_notification_bedroom_occupied question 
     trigger:
       platform: event
