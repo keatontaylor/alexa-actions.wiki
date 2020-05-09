@@ -63,7 +63,7 @@ At this point you're nearly done, what we need to do now is copy the code from t
 5. If you need to ignore SSL verification please set VERIFY_SSL to False.
 6. Click Deploy 
 
-> Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your log lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
+> Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your long lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
 
 ### All Done!
 You've completed all the steps to create your custom skill, you can now native to the Alexa App and activate your skill by finding it under Skills. (Go to "your skills" and scroll to the right to click "dev")
