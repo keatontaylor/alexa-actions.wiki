@@ -32,8 +32,10 @@ Now that you have a custom skill template setup and ready, we need to make the m
 1. Click "Build Model"
 1. Wait for the model to complete building.
 
-### Configuring account linking
+### Configuring account linking 
 We want the highest security possible when connecting to our Home Assistant install, so we want to use the built in skill account linking feature to ensure that our skill is not using static credentials for access. 
+
+> Note: If you reach your home assistant install with the `:8123` at the end of the URL, account linking will not work for you. Skip the account linking steps and follow the notes in the (Adding the Code)[#adding-the-code] section.
 
 1. On the left hand side you should see "Account Linking" near the bottom. Click it
 2. Enable the toggle for "Do you allow users to create an account or link to an existing account with you?" 
@@ -61,7 +63,7 @@ At this point you're nearly done, what we need to do now is copy the code from t
 5. If you need to ignore SSL verification please set VERIFY_SSL to False.
 6. Click Deploy 
 
-> Note: you must use a valid/trusted SSL Certificate and port 443 for account linking to work if you do not meet these requirements, you can turn off account linking and hardcode a long lived token under the line `self.token = token`. Replace with `self.token = "your long lived access token"`.
+> Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your log lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
 
 ### All Done!
 You've completed all the steps to create your custom skill, you can now native to the Alexa App and activate your skill by finding it under Skills. (Go to "your skills" and scroll to the right to click "dev")
