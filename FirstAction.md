@@ -74,7 +74,7 @@ There are three different `event_response` types you can trigger off of.
 1. ResponseNone - Performs n action when the user does not respond to the custom skill.
 > Note: There is no requirement to create automations for a specific response. If saying "no" should perform no action in home assistant, there is no need to create an automation for it.
 
-### Adding additional selections
+### Adding additional event responses.
 Please see the [Advanced Features](https://github.com/keatontaylor/alexa-actions/wiki/AdvancedFeatures#additional-responses) Wiki section
 
 ### Other Fun Stuff
