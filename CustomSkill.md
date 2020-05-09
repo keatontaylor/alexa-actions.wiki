@@ -38,30 +38,30 @@ We want the highest security possible when connecting to our Home Assistant inst
 > Note: If you reach your home assistant install with the `:8123` at the end of the URL, account linking will not work for you. Skip the account linking steps and follow the notes in the (Adding the Code)[#adding-the-code] section.
 
 1. On the left hand side you should see "Account Linking" near the bottom. Click it
-2. Enable the toggle for "Do you allow users to create an account or link to an existing account with you?" 
-3. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
-4. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
-5. Under Access Token URI provide your home assistant URL followed by `/auth/token` (Example: `https://myhomeassistant.com/auth/token`)
-6. Under Client ID provide `https://pitangui.amazon.com/` 
+1. Enable the toggle for "Do you allow users to create an account or link to an existing account with you?" 
+1. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
+1. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
+1. Under Access Token URI provide your home assistant URL followed by `/auth/token` (Example: `https://myhomeassistant.com/auth/token`)
+1. Under Client ID provide `https://pitangui.amazon.com/` 
 if you are in US
 `https://layla.amazon.com/` 
 if you are in EU
 `https://alexa.amazon.co.jp/` if you are in JP and AU
 
-7. Under Client Secret type anything.
-8. Change "Your Authentication Scheme" to "Credentials in request body"
-9. Lastly, click "add scope" and type "smart_home" in the box that appears.
-10. Click save in the upper right
+1. Under Client Secret type anything.
+1. Change "Your Authentication Scheme" to "Credentials in request body"
+1. Lastly, click "add scope" and type "smart_home" in the box that appears.
+1. Click save in the upper right
 
 ### Adding the code.
 At this point you're nearly done, what we need to do now is copy the code from the lambda_handler.py file within this repo and paste it into the lambda code in the skill.
 
 1. Near the top of the page. Click "code"
-2. You should see the example code.
-3. Copy and paste the code from the lambda_function.py in this repo into the lambda_function.py file in the skill code developer console.
-4. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work. Also make sure there are no trailing spaces after your URL. 
-5. If you need to ignore SSL verification please set VERIFY_SSL to False.
-6. Click Deploy 
+1. You should see the example code.
+1. Copy and paste the code from the lambda_function.py in this repo into the lambda_function.py file in the skill code developer console.
+1. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work. Also make sure there are no trailing spaces after your URL. 
+1. If you need to ignore SSL verification please set VERIFY_SSL to False.
+1. Click Deploy 
 
 > Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your long lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
 
