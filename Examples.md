@@ -42,6 +42,7 @@ automation:
 <details>
 <summary>Expand</summary>
 <p>
+
 ```
 automation:
   - alias: Bedroom lights left on for 30 minutes no motion detected
@@ -78,10 +79,12 @@ automation:
 </p>
 </details>  
 
+
 ### Cooling temperature set too high when going to sleep
 <details>
 <summary>Expand</summary>
 <p>
+
 ```
 automation:
     trigger:
