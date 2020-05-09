@@ -1,7 +1,7 @@
 # Advanced Features
 This is a place to add guides for enhanced functionality for the custom skill. 
 
-## Additional Responses
+## Additional Text Responses
 A guide for adding additional voice responses to the custom skill. Please ensure that you have a fully functional version of the custom skill and actionable notifications before continuing.
 
 1. Navigate to https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
