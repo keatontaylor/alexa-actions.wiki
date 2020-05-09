@@ -13,7 +13,7 @@ automation:
 
     action:
       - service: script.activate_alexa_actionable_notification
-        data:
+        data_template:
           text: 'Is anyone home?'
           event_id: 'alexa_notification_anyone_home'
           alexa_device: 'media_player.living_room_echo'
@@ -49,7 +49,7 @@ automation:
 
     action:
       - service: script.activate_alexa_actionable_notification
-        data:
+        data_template:
           text: 'Is anyone in the bedroom?'
           event_id: 'alexa_notification_bedroom_occupied'
           alexa_device: 'media_player.bedroom_echo'
@@ -83,7 +83,7 @@ automation:
         
     action:
       - service: script.activate_alexa_actionable_notification
-        data:
+        data_template:
           text: 'Would you like me to set the thermostat to 74?'
           event_id: 'alexa_cooling_set_sleep'
           alexa_device: 'media_player.bedroom_echo'
