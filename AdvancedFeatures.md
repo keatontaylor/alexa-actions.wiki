@@ -46,7 +46,7 @@ automation:
       - service: script.activate_alexa_actionable_notification
         data_template:
           text: 'I noticed the TV was turned on, what would you like to play, Netflix, Hulu or YouTube?'
-          event_id: 'alexa_notification_media_play'
+          event_id: 'alexa_notification_media_tv_select'
           alexa_device: 'media_player.living_room_echo'
 
   - alias: TV turned on and user wants Netflix
@@ -54,12 +54,10 @@ automation:
       platform: event
       event_type: alexa_actionable_notification
       event_data:
-        event_id: alexa_notification_media_play
-        event_response: ResponseSelect
-        event_selection: Netflix
+        event_id: alexa_notification_media_tv_select
     action:
       - service: media_player.select_source
         entity_id: media_player.tv
-        data:
-          source: "Netflix"
+        data_template:
+          source: "{{ trigger.event.data.event_response }}"
 ```
