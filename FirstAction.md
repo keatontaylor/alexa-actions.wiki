@@ -61,16 +61,32 @@ automation:
       event_type: alexa_actionable_notification
       event_data:
         event_id: actionable_notification_lock_left_unlocked
-        event_response: True
+        event_response: ResponseYes
         
     action:
       - service: lock.lock
         entity_id: lock.front_door
 ```
 
-If you'd like the automation to trigger if the user says "no" simply replace `event_response: True` with `event_response: False`
-
+There are three different `event_response` types you can trigger off of.
+1. ResponseYes - Performs an action when the user says "yes" to the custom skill.
+1. ResponseNo - Performs an action when the user says "no" to the custom skill.
+1. ResponseNone - Performs n action when the user does not respond to the custom skill.
 > Note: There is no requirement to create automations for a specific response. If saying "no" should perform no action in home assistant, there is no need to create an automation for it.
+
+### Other Fun Stuff
+In your automation the text you want Alexa to speak supports the full range of [Speech Synthesis Markup Language](https://developer.amazon.com/en-US/docs/alexa/custom-skills/speech-synthesis-markup-language-ssml-reference.html). This allows you to create automations where the skill will speak the test exactly as you define it. 
+
+For example to whisper the question, simply change the text to: 
+```
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data:
+          text: '<amazon:effect name="whispered">The front door has been unlocked for 5 mins, would you like me to lock it?</amazon:effect>'
+          event_id: 'actionable_notification_lock_left_unlocked'
+          alexa_device: 'media_player.living_room_echo'
+```
+
 
 ### Thank you
 If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to he next level. Please, if you like what you see, consider buying me a coffee to help fuel my late nights :)
