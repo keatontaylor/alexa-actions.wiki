@@ -19,4 +19,5 @@ Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./InitialConfig)
 1. [Setting up the custom Alexa Skill](./CustomSkill)
 1. [Setting up your first Actionable Notification](./FirstAction)
+1. [FAQ](./FAQ)
 1. [Examples](./Examples)
