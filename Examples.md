@@ -1,6 +1,10 @@
 # Automation Examples
 
 ### Asking when no one is home if the lights should be turned off.
+<details>
+<summary>Expand</summary>
+<p>
+
 ```
 automation:
   - alias: Turn off the lights if no one responds to at home question
@@ -30,8 +34,14 @@ automation:
       - service: light.turn_off
         entity_id: group.all_lights
 ```
+</p>
+</details>  
+
 
 ### No motion in bedroom for 30 mins ask if the lights should be turned off
+<details>
+<summary>Expand</summary>
+<p>
 ```
 automation:
   - alias: Bedroom lights left on for 30 minutes no motion detected
@@ -65,8 +75,13 @@ automation:
       - service: light.turn_off
         entity_id: group.all_lights
 ```
+</p>
+</details>  
 
 ### Cooling temperature set too high when going to sleep
+<details>
+<summary>Expand</summary>
+<p>
 ```
 automation:
     trigger:
@@ -102,3 +117,5 @@ automation:
         data: 
           temperature: 74
 ```
+</p>
+</details>  
