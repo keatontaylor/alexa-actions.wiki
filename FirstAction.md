@@ -44,7 +44,7 @@ automation:
 
     action:
       - service: script.activate_alexa_actionable_notification
-        data:
+        data_template:
           text: 'The front door has been unlocked for 5 mins, would you like me to lock it?'
           event_id: 'actionable_notification_lock_left_unlocked'
           alexa_device: 'media_player.living_room_echo'
