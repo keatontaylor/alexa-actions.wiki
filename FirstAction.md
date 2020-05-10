@@ -19,7 +19,7 @@ script:
       - service: input_text.set_value
         data_template:
           entity_id: input_text.alexa_actionable_notification
-          value: "{'text': '{{ text }}', 'event': '{{ event_id }}'}"
+          value: '{"text": "{{ text }} ", "event": "{{ event_id }}"}'
       - service: media_player.play_media
         data_template:
           entity_id: "{{ alexa_device }}"
