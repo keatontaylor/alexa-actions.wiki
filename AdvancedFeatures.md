@@ -8,7 +8,7 @@ A guide for adding additional voice responses to the custom skill. Please ensure
 1. Choose the custom skill you created during the initial setup of the Alexa Actions.
 
 ### Adding a new Slot Type
-A slot type represents a `group` of items to match against when we stay them. For this example we're going to add a generic slot type that we can fill with all the possible things we can select. 
+A slot type represents a `group` of items to match against when we say them. For this example we're going to add a generic slot type that we can fill with all the possible things we can select. 
 
 1. On the left hand side, you should see something like `Slots (0)` click the `+ Add` we can either build custom slot types or choose from predefined slot types. For this guide I'll make a custom slot type.
 1. Create a slot typed named `Selections`
