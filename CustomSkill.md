@@ -59,7 +59,7 @@ At this point you're nearly done, what we need to do now is copy the code from t
 1. Near the top of the page. Click "code"
 1. You should see the example code.
 1. Copy and paste the code from the lambda_function.py in this repo into the lambda_function.py file in the skill code developer console.
-1. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work. Also make sure there are no trailing spaces after your URL. 
+1. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work. Also please make sure there are no trailing `/` after your URL.
 1. If you need to ignore SSL verification please set VERIFY_SSL to False.
 1. Click Deploy 
 
