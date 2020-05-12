@@ -42,16 +42,15 @@ We want the highest security possible when connecting to our Home Assistant inst
 1. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
 1. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
 1. Under Access Token URI provide your home assistant URL followed by `/auth/token` (Example: `https://myhomeassistant.com/auth/token`)
-1. Under Client ID provide `https://pitangui.amazon.com/` 
-if you are in US
-`https://layla.amazon.com/` 
-if you are in EU
-`https://alexa.amazon.co.jp/` if you are in JP and AU
+1. Under Client ID provide:
+  * `https://pitangui.amazon.com/` if you are in US
+  * `https://layla.amazon.com/`  if you are in EU
+  * `https://alexa.amazon.co.jp/` if you are in JP and AU
 
-1. Under Client Secret type anything.
-1. Change "Your Authentication Scheme" to "Credentials in request body"
-1. Lastly, click "add scope" and type "smart_home" in the box that appears.
-1. Click save in the upper right
+7. Under Client Secret type anything.
+8. Change "Your Authentication Scheme" to "Credentials in request body"
+9. Lastly, click "add scope" and type "smart_home" in the box that appears.
+10. Click save in the upper right
 
 ### Adding the code.
 At this point you're nearly done, what we need to do now is copy the code from the lambda_handler.py file within this repo and paste it into the lambda code in the skill.
