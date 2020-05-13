@@ -80,10 +80,11 @@ automation:
 </details>  
 
 
-### If the garage is still open past a certain time it will notify you asking if you want to close it. *NODE RED ONLY*
+### Checks if garage is open past a certain time and asks if you want to close it.
 <details>
 <summary>Expand</summary>
 <p>
+
 ```
 test
 ```
