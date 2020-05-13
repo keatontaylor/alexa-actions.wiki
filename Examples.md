@@ -79,13 +79,15 @@ automation:
 </p>
 </details>  
 
+
+### Lock Door If Unlocked After A Certain Time
 <details>
 <summary>Expand</summary>
 <p>
 
 ```
 - id: '1589221519558'
-  alias: Alexa
+  alias: LockDoor
   description: ''
   trigger:
   - at: 00:00:00
@@ -93,7 +95,7 @@ automation:
   condition: []
   action:
   - data:
-      alexa_device: media_player.downstairs
+      alexa_device: media_player.upstairs
       event_id: actionable_notification_lock_left_unlocked
       text: test
     service: script.activate_alexa_actionable_notification
