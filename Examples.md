@@ -119,6 +119,7 @@ automation:
         entity_id: climate.thermostat
         data: 
           temperature: 74
+t
 ```
 </p>
 </details>  
