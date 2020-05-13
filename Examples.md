@@ -79,6 +79,41 @@ automation:
 </p>
 </details>  
 
+<details>
+<summary>Expand</summary>
+<p>
+
+```
+- id: '1589221519558'
+  alias: Alexa
+  description: ''
+  trigger:
+  - at: 00:00:00
+    platform: time
+  condition: []
+  action:
+  - data:
+      alexa_device: media_player.downstairs
+      event_id: actionable_notification_lock_left_unlocked
+      text: test
+    service: script.activate_alexa_actionable_notification
+- id: '1589222940143'
+  alias: Alexa 2
+  description: ''
+  trigger:
+  - event_data:
+      event_id: actionable_notification_lock_left_unlocked
+      event_responce: ResponceYes
+    event_type: alexa_actionable_notification
+    platform: event
+  condition: []
+  action:
+  - condition: state
+    entity_id: lock.lock
+    state: 'on'
+```
+</p>
+</details>
 
 ### Cooling temperature set too high when going to sleep
 <details>
@@ -119,7 +154,6 @@ automation:
         entity_id: climate.thermostat
         data: 
           temperature: 74
-t
 ```
 </p>
 </details>  
