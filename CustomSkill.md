@@ -45,6 +45,7 @@ We want the highest security possible when connecting to our Home Assistant inst
 1. Under Client ID provide:
   * `https://pitangui.amazon.com/` if you are in US
   * `https://layla.amazon.com/`  if you are in EU
+  * `https://layla.amazon.co.uk` if you are in the UK (You may still need to use the EU URL if things do not work)
   * `https://alexa.amazon.co.jp/` if you are in JP and AU
 
 7. Under Client Secret type anything.
