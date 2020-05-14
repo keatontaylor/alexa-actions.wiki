@@ -1,6 +1,6 @@
 # Automation Examples
 
-### Asking when no one is home if the lights should be turned off.
+### Asking when no one is home if the lights should be turned off
 <details>
 <summary>Expand - YAML</summary>
 <p>
@@ -80,7 +80,7 @@ automation:
 </details>  
 
 
-### Checks if garage is open past a certain time and asks if you want to close it.
+### Checks if garage is open past a certain time and asks if you want to close it
 <details>
 <summary>Expand - NodeRed</summary>
 <p>
