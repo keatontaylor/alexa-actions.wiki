@@ -1,5 +1,18 @@
 # Automation Examples
 
+### How to setup using NodeRed
+<details>
+<summary>Expand - Node-Red</summary>
+<p>
+
+```
+[{"id":"199d957b.96283b","type":"api-call-service","z":"4d55f1dc.9aa0e","name":"Ask","server":"a1d3d58d.9fd3d8","version":1,"debugenabled":false,"service_domain":"script","service":"activate_alexa_actionable_notification","entityId":"","data":"{\"text\":\"Place a Question Here\",\"event_id\":\"actionable_notification_event_name\",\"alexa_device\":\"media_player.which_alexa_device_you_want_to_talk\"}","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1390,"y":220,"wires":[[]]},{"id":"a1d3d58d.9fd3d8","type":"server","z":"","name":"Home Assistant","legacy":false,"addon":true,"rejectUnauthorizedCerts":true,"ha_boolean":"y|yes|true|on|home|open","connectionDelay":true,"cacheJson":true}]
+```
+</p>
+</details>  
+
+
+
 ### Asking when no one is home if the lights should be turned off
 <details>
 <summary>Expand - YAML</summary>
