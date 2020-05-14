@@ -21,4 +21,5 @@ Follow these steps in order for best results.
 1. [Setting up your first Actionable Notification](./FirstAction)
 1. [Examples](./Examples)
 1. [Advanced Features](./AdvancedFeatures)
+1. [How to add code into Node-RED](./NodeRed)
 1. [FAQ](./FAQ)
