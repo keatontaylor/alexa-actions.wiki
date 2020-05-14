@@ -4,4 +4,5 @@
   * [Setting up your first Actionable Notification](./FirstAction)
   * [Examples](./Examples)
   * [Advanced Features](./AdvancedFeatures)
+  * [Node-RED](./NodeRED)
   * [FAQ](./FAQ)
