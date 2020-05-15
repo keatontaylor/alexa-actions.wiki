@@ -2,7 +2,7 @@
 
 ### How to setup using NodeRed INCULDING person_id:
 <details>
-<summary>Expand - Node-Red</summary>
+<summary>Expand - NodeRed</summary>
 <p>
 
 ```
@@ -99,7 +99,7 @@ automation:
 <p>
 
 ```
-* This is Node-RED code only. *
+* This is NodeRed code only. *
 * You will have to go thru and change the entities to your entity and your alexa devices. *
 * If you don't know how to import this please look at the following picture. *
 ```
