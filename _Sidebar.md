@@ -4,5 +4,4 @@
   * [Setting up your first Actionable Notification](./FirstAction)
   * [Examples](./Examples)
   * [Advanced Features](./AdvancedFeatures)
-  * [How to add code into Node-RED](./NodeRED)
   * [FAQ](./FAQ)
