@@ -6,7 +6,7 @@ A guide for adding the ability for the skill to detect who responded to it via y
 
 ### BIG DISCLAIMER: Do not expect this feature to be flawless, I've personally witnessed it not working in a few occasions. As such, I will be unable to provide support if it does not recognize you. So your mileage may vary.
 
-#### Giving the custom skill `Skills Personalization` permissions.
+### Giving the custom skill `Skills Personalization` permissions.
 1. Navigate to https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
 1. Choose the custom skill you created during the initial setup of the Alexa Actions.
 1. In the bottom left of the page you'll see `Permissions`. Please click it.
