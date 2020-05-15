@@ -19,6 +19,13 @@ A guide for adding the ability for the skill to detect who responded to it via y
 1. Trigger an automation and respond as usual.
 1. You should now see event_person_id in the event payload. This can be used for automations.
 
+### Finding your Person ID
+1. Log into Home Assistant and go to Developer Tools 
+1. Click on Events
+1. In the `Listen to events` section (you may need to scroll down put `alexa_actionable_notification` in the box and click start listening.
+1. Trigger the skill and provide a response, you should see JSON code popup when you respond to the actionable notification.
+1. In that response you should see `event_person_id:` followed by amzn1.ask.person.averylongstringofnumbersandletters this is the person_id for the detected person. Repeat this for all other voices to get all the IDs. Once you have them you can use them in your YAML or NodeRed automations.
+
 ### Adding an automation
 ```
 automation:
