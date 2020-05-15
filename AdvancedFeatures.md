@@ -22,7 +22,6 @@ A guide for adding the ability for the skill to detect who responded to it via y
 ### Adding an automation
 ```
 automation:
-automation:
   - alias: Front door left unlocked for 5 mins
     trigger:
       platform: state
