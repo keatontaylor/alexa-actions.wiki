@@ -1,5 +1,5 @@
 # Setting up the custom Alexa Skill.
-The part of the guide will show you all the steps necessary to login, create and deploy an custom Alexa skill for use by your Alexa devices. The end goal is a home assistant skill 
+The part of the guide will show you all the steps necessary to login, create and deploy an custom Alexa skill for use by your Alexa devices. The end goal is a home assistant skill.
 
 ## Logging into the Alexa Skill Developer Console and create your custom skill
 
@@ -25,6 +25,8 @@ Now that you have a custom skill template setup and ready, we need to make the m
 1. In the search built-ins text box type "AMAZON.YesIntent"
 1. Click add intent.
 1. Follow the same procedure above, replacing the search with AMAZON.NoIntent and clicking add.
+
+> Note: Some issues may happen if the language in the developer console is different from the language on echo devices. A new language could be added in the developer console, then the intents could be added to the skill. Each language setup represents a clean slate for the "build" stage; the code stays the same across all languages.
 
 ### Modify the invocation name
 1. Click "Invocation" on the left.
