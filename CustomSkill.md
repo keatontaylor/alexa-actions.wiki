@@ -19,14 +19,14 @@ Once done with the above steps you should be presented with a page similar to th
 ## Configuring the Custom Skill
 Now that you have a custom skill template setup and ready, we need to make the modifications that will allow it to connect to your home assistant installation and also respond to your request.
 
+> Note: Some issues may happen if the language in the developer console is different from the language on echo devices. A new language could be added in the developer console, then the intents could be added to the skill. Each language setup represents a clean slate for the "build" stage; the code stays the same across all languages.
+
 ### Adding the AMAZON.YesIntent and AMAZON.NoIntent
 1. On the left hand side you should see a "Intents (5)" click the "+ Add" just to right of that text. 
 1. On the new page, it will show you options to either create a custom intent or Use an existing intent from Alexa's built-in library. Choose the "Use an existing intent from Alexa's built-in library" radio button.
 1. In the search built-ins text box type "AMAZON.YesIntent"
 1. Click add intent.
 1. Follow the same procedure above, replacing the search with AMAZON.NoIntent and clicking add.
-
-> Note: Some issues may happen if the language in the developer console is different from the language on echo devices. A new language could be added in the developer console, then the intents could be added to the skill. Each language setup represents a clean slate for the "build" stage; the code stays the same across all languages.
 
 ### Modify the invocation name
 1. Click "Invocation" on the left.
