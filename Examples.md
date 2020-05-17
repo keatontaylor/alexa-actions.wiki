@@ -2,7 +2,7 @@
 The examples are either in YAML, NodeRed or both. For those unfamiliar with YAML or NodeRed, please take a look at the Home Assistant Documentation for YAML and for NodeRed please checkout [this](https://www.juanmtech.com/get-started-with-node-red-and-home-assistant/) great setup guide:
 
 
-### How to setup using NodeRed INCLUDING person_id:
+### How to setup using NodeRed INCLUDING event_person_id - v3 - now also includes cascading/rolling questions to other Alexa devices
 <details>
 <summary>Expand - NodeRed</summary>
 <p>
