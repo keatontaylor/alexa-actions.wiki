@@ -1,8 +1,8 @@
 # Automation Examples
 The examples are either in YAML, NodeRED or both. For those unfamiliar with YAML or NodeRed, please take a look at the Home Assistant Documentation for YAML and for NodeRed please checkout [this](https://www.juanmtech.com/get-started-with-node-red-and-home-assistant/) great setup guide:
 
-
-### Comprehensive Flow for NodeRED includes event_person_id and cascading/rolling questions
+---
+### Comprehensive Flow for NodeRED includes event_person_id and cascading/rolling questions 
 <details>
 <summary>Expand - NodeRed</summary>
 <p>
@@ -14,7 +14,109 @@ Import the following JSON into your NodeRED installation.
 </p>
 </details>
 
-### Asking when no one is home if the lights should be turned off
+---
+### ResponseYes Examples
+Ask if lights should be turned off in bedroom if no motion in 30 mins.
+<details>
+<summary>Expand - YAML</summary>
+<p>
+
+```
+automation:
+  - alias: Bedroom lights left on for 30 minutes no motion detected
+    trigger:
+      platform: state
+      entity_id: binary_sensor.bedroom_motion
+      to: 'off'
+      for:
+        minutes: 30
+
+    condition:
+      - condition: state
+        entity_id: light.bedroom_lights
+        state: 'on'
+
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data_template:
+          text: 'Is anyone in the bedroom?'
+          event_id: 'alexa_notification_bedroom_occupied'
+          alexa_device: 'media_player.bedroom_echo'
+
+  - alias: No response for alexa_notification_bedroom_occupied question 
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notification
+      event_data:
+        event_id: alexa_notification_bedroom_occupied
+        event_response_type: ResponseYes
+    action:
+      - service: light.turn_off
+        entity_id: group.all_lights
+```
+</p>
+</details>
+
+Checks if garage is open past a certain time and asks if you want to close it.
+<details>
+<summary>Expand - NodeRED</summary>
+<p>
+
+What it looks like:
+![](https://i.imgur.com/VLYA8xR.png)
+
+Import the following JSON into your NodeRed installation.
+
+```
+[{"id":"5a8efc97.c224f4","type":"api-call-service","z":"e8fe01ef.ddafd","name":"Alexa Actionable Notification - Garage Door OPEN","server":"9f230d2c.1e00d","version":1,"debugenabled":false,"service_domain":"script","service":"activate_alexa_actionable_notification","entityId":"","data":"{\"text\":\"Its getting late and the garage is still open. Would you like me to close it?\",\"event_id\":\"actionable_notification_garage\",\"alexa_device\":\"media_player.your_device\"}","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":750,"y":1240,"wires":[[]]},{"id":"b81c86aa.cffd98","type":"api-current-state","z":"e8fe01ef.ddafd","name":"Is Garage Open?","server":"cf2d0f67.b78c5","version":1,"outputs":2,"halt_if":"open","halt_if_type":"str","halt_if_compare":"is","override_topic":false,"entity_id":"cover.your_device","state_type":"str","state_location":"payload","override_payload":"msg","entity_location":"data","override_data":"msg","blockInputOverrides":false,"x":430,"y":1240,"wires":[["5a8efc97.c224f4"],[]]},{"id":"29219c0.fd93164","type":"inject","z":"e8fe01ef.ddafd","name":"","topic":"","payload":"true","payloadType":"bool","repeat":"","crontab":"42 19 * * *","once":false,"onceDelay":0.1,"x":250,"y":1240,"wires":[["b81c86aa.cffd98"]]},{"id":"f2a004b3.987308","type":"api-call-service","z":"e8fe01ef.ddafd","name":"Garage Door - Close","server":"cf2d0f67.b78c5","version":1,"debugenabled":false,"service_domain":"cover","service":"close_cover","entityId":"cover.your_device","data":"","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1020,"y":1360,"wires":[[]]},{"id":"1cc5f7ea.344078","type":"switch","z":"e8fe01ef.ddafd","name":"Notification Response","property":"payload.event.event_response","propertyType":"msg","rules":[{"t":"eq","v":"ResponseYes","vt":"str"},{"t":"eq","v":"ResponseNo","vt":"str"},{"t":"eq","v":"ResponseNone","vt":"str"}],"checkall":"true","repair":false,"outputs":3,"x":780,"y":1360,"wires":[["f2a004b3.987308"],[],["f2a004b3.987308"]]},{"id":"1b3e6beb.9ca094","type":"switch","z":"e8fe01ef.ddafd","name":"Notification Check","property":"payload.event.event_id","propertyType":"msg","rules":[{"t":"eq","v":"actionable_notification_garage","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":550,"y":1360,"wires":[["1cc5f7ea.344078"]]},{"id":"4778008.13c87","type":"server-events","z":"e8fe01ef.ddafd","name":"Alexa Notification Response","server":"cf2d0f67.b78c5","event_type":"alexa_actionable_notification","exposeToHomeAssistant":false,"haConfig":[{"property":"name","value":""},{"property":"icon","value":""}],"x":300,"y":1360,"wires":[["1b3e6beb.9ca094"]]},{"id":"9f230d2c.1e00d","type":"server","z":"","name":"Home Assistant","legacy":false,"addon":true,"rejectUnauthorizedCerts":true,"ha_boolean":"y|yes|true|on|home|open","connectionDelay":false,"cacheJson":true},{"id":"cf2d0f67.b78c5","type":"server","z":"","name":"Home Assistant"}]
+```
+</p>
+</details>
+
+Ask if garage door should be closed at 9pm.
+<details>
+<summary>Expand - YAML</summary>
+<p>
+
+```
+automation:
+  - alias: Garage door opened at 9pm.
+    trigger:
+      platform: time
+      # Military time format. This trigger will fire at 9pm
+      at: "21:00:00"
+
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data_template:
+          text: 'Its getting late and the garage is still open. Would you like me to close it?'
+          event_id: 'actionable_notification_garage'
+          alexa_device: 'media_player.living_room_echo'
+   
+  - alias: Yes response to alexa_cooling_set_sleep.
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notificaiton
+      event_data:
+        event_id: actionable_notification_garage
+        event_response_type: ResponseYes
+
+    action:
+      - service: cover.close_cover
+        entity_id: cover.garage_door
+```
+</p>
+</details>
+
+---
+
+### ResponseNo Examples
+None here yet. Drop a line in the #alexa-notifications channel with suggestions.
+
+---
+
+### ResponseNone Examples
+Turn off lights when no one responds.
 <details>
 <summary>Expand - YAML</summary>
 <p>
@@ -51,129 +153,63 @@ automation:
 </p>
 </details>  
 
-
-### No motion in bedroom for 30 mins ask if the lights should be turned off
+---
+### ResponseDuration Examples
+Lock the door after a specific duration
 <details>
 <summary>Expand - YAML</summary>
 <p>
 
 ```
 automation:
-  - alias: Bedroom lights left on for 30 minutes no motion detected
+  - alias: Lock the door after a specific duration
     trigger:
       platform: state
-      entity_id: binary_sensor.bedroom_motion
-      to: 'off'
+      entity_id: lock.front_door
+      to: 'unlocked'
       for:
-        minutes: 30
-
-    condition:
-      - condition: state
-        entity_id: light.bedroom_lights
-        state: 'on'
-
+        minutes: 5
     action:
       - service: script.activate_alexa_actionable_notification
         data_template:
-          text: 'Is anyone in the bedroom?'
-          event_id: 'alexa_notification_bedroom_occupied'
-          alexa_device: 'media_player.bedroom_echo'
-
-  - alias: No response for alexa_notification_bedroom_occupied question 
-    trigger:
-      platform: event
-      event_type: alexa_actionable_notification
-      event_data:
-        event_id: alexa_notification_bedroom_occupied
-        event_response_type: ResponseNo
-    action:
-      - service: light.turn_off
-        entity_id: group.all_lights
-```
-</p>
-</details>  
-
-
-### Checks if garage is open past a certain time and asks if you want to close it
-<details>
-<summary>Expand - NodeRed</summary>
-<p>
-
-What it looks like:
-![](https://i.imgur.com/VLYA8xR.png)
-
-Import the following JSON into your NodeRed installation.
-
-```
-[{"id":"5a8efc97.c224f4","type":"api-call-service","z":"e8fe01ef.ddafd","name":"Alexa Actionable Notification - Garage Door OPEN","server":"9f230d2c.1e00d","version":1,"debugenabled":false,"service_domain":"script","service":"activate_alexa_actionable_notification","entityId":"","data":"{\"text\":\"Its getting late and the garage is still open. Would you like me to close it?\",\"event_id\":\"actionable_notification_garage\",\"alexa_device\":\"media_player.your_device\"}","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":750,"y":1240,"wires":[[]]},{"id":"b81c86aa.cffd98","type":"api-current-state","z":"e8fe01ef.ddafd","name":"Is Garage Open?","server":"cf2d0f67.b78c5","version":1,"outputs":2,"halt_if":"open","halt_if_type":"str","halt_if_compare":"is","override_topic":false,"entity_id":"cover.your_device","state_type":"str","state_location":"payload","override_payload":"msg","entity_location":"data","override_data":"msg","blockInputOverrides":false,"x":430,"y":1240,"wires":[["5a8efc97.c224f4"],[]]},{"id":"29219c0.fd93164","type":"inject","z":"e8fe01ef.ddafd","name":"","topic":"","payload":"true","payloadType":"bool","repeat":"","crontab":"42 19 * * *","once":false,"onceDelay":0.1,"x":250,"y":1240,"wires":[["b81c86aa.cffd98"]]},{"id":"f2a004b3.987308","type":"api-call-service","z":"e8fe01ef.ddafd","name":"Garage Door - Close","server":"cf2d0f67.b78c5","version":1,"debugenabled":false,"service_domain":"cover","service":"close_cover","entityId":"cover.your_device","data":"","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1020,"y":1360,"wires":[[]]},{"id":"1cc5f7ea.344078","type":"switch","z":"e8fe01ef.ddafd","name":"Notification Response","property":"payload.event.event_response","propertyType":"msg","rules":[{"t":"eq","v":"ResponseYes","vt":"str"},{"t":"eq","v":"ResponseNo","vt":"str"},{"t":"eq","v":"ResponseNone","vt":"str"}],"checkall":"true","repair":false,"outputs":3,"x":780,"y":1360,"wires":[["f2a004b3.987308"],[],["f2a004b3.987308"]]},{"id":"1b3e6beb.9ca094","type":"switch","z":"e8fe01ef.ddafd","name":"Notification Check","property":"payload.event.event_id","propertyType":"msg","rules":[{"t":"eq","v":"actionable_notification_garage","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":550,"y":1360,"wires":[["1cc5f7ea.344078"]]},{"id":"4778008.13c87","type":"server-events","z":"e8fe01ef.ddafd","name":"Alexa Notification Response","server":"cf2d0f67.b78c5","event_type":"alexa_actionable_notification","exposeToHomeAssistant":false,"haConfig":[{"property":"name","value":""},{"property":"icon","value":""}],"x":300,"y":1360,"wires":[["1b3e6beb.9ca094"]]},{"id":"9f230d2c.1e00d","type":"server","z":"","name":"Home Assistant","legacy":false,"addon":true,"rejectUnauthorizedCerts":true,"ha_boolean":"y|yes|true|on|home|open","connectionDelay":false,"cacheJson":true},{"id":"cf2d0f67.b78c5","type":"server","z":"","name":"Home Assistant"}]
-```
-</p>
-</details>
-<details>
-<summary>Expand - YAML</summary>
-<p>
-
-```
-automation:
-  - alias: Garage door opened at 9pm.
-    trigger:
-      platform: time
-      # Military time format. This trigger will fire at 9pm
-      at: "21:00:00"
-
-    action:
-      - service: script.activate_alexa_actionable_notification
-        data_template:
-          text: 'Its getting late and the garage is still open. Would you like me to close it?'
-          event_id: 'actionable_notification_garage'
+          text: 'Would you like me to lock the front door?'
+          event_id: 'lock_front_door'
           alexa_device: 'media_player.living_room_echo'
-   
-  - alias: Yes response to alexa_cooling_set_sleep.
+
+  - alias: Numeric response to lock_front_door.
     trigger:
       platform: event
       event_type: alexa_actionable_notificaiton
       event_data:
-        event_id: actionable_notification_garage
-        event_response_type: ResponseYes
+        event_id: lock_front_door
+        event_response_type: ResponseNumeric
 
     action:
-      - service: cover.close_cover
-        entity_id: cover.garage_door
+      - delay: 
+          seconds: "{{ trigger.event.data.event_response | int }}"
+      - service: lock.lock
+        entity_id: lock.front_door
 ```
 </p>
-</details>
+</details>  
 
-### Sends to one device and if that device gets ResponceNone it sends to another device.
-<details>
-<summary>Expand - Node-RED</summary>
-<p>
+---
 
-How to Import code into node red:
-> ![](https://i.imgur.com/vClZxsc.png)
-
-```
-[{"id":"831685e2.386948","type":"api-call-service","z":"416e642e.953dec","name":"TV","server":"cf2d0f67.b78c5","version":1,"debugenabled":false,"service_domain":"switch","service":"turn_off","entityId":"switch.sheldons_lights","data":"","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1050,"y":300,"wires":[[]]},{"id":"811cd95.ca88b28","type":"server-events","z":"416e642e.953dec","name":"Alexa Notification Response","server":"cf2d0f67.b78c5","event_type":"alexa_actionable_notification","exposeToHomeAssistant":false,"haConfig":[{"property":"name","value":""},{"property":"icon","value":""}],"x":380,"y":300,"wires":[["6335fbd1.02b644"]]},{"id":"6335fbd1.02b644","type":"switch","z":"416e642e.953dec","name":"Notification Check","property":"payload.event.event_id","propertyType":"msg","rules":[{"t":"eq","v":"actionable_notification_testshelly","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":630,"y":300,"wires":[["4e38744a.eab68c"]]},{"id":"4e38744a.eab68c","type":"switch","z":"416e642e.953dec","name":"Notification Response","property":"payload.event.event_response","propertyType":"msg","rules":[{"t":"eq","v":"ResponseYes","vt":"str"},{"t":"eq","v":"ResponseNo","vt":"str"},{"t":"eq","v":"ResponseNone","vt":"str"}],"checkall":"true","repair":false,"outputs":3,"x":860,"y":300,"wires":[["831685e2.386948"],[],["b94a2d10.9ee13"]]},{"id":"ddb415e1.9565b8","type":"api-current-state","z":"416e642e.953dec","name":"TV ON","server":"cf2d0f67.b78c5","version":1,"outputs":2,"halt_if":"on","halt_if_type":"str","halt_if_compare":"is","override_topic":false,"entity_id":"switch.your_lights","state_type":"str","state_location":"payload","override_payload":"msg","entity_location":"data","override_data":"msg","blockInputOverrides":false,"x":470,"y":220,"wires":[["13ce4701.711069"],[]]},{"id":"13ce4701.711069","type":"api-call-service","z":"416e642e.953dec","name":"Alexa Actionable Notification - Light On","server":"9f230d2c.1e00d","version":1,"debugenabled":false,"service_domain":"script","service":"activate_alexa_actionable_notification","entityId":"","data":"{\"text\":\"This is a test. Would you like me to turn off the lights?\",\"event_id\":\"actionable_notification_testshelly\",\"alexa_device\":\"media_player.downstairs\"}","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":790,"y":220,"wires":[[]]},{"id":"8bc7288b.ee7378","type":"inject","z":"416e642e.953dec","name":"","topic":"","payload":"true","payloadType":"bool","repeat":"","crontab":"00 20 * * *","once":false,"onceDelay":0.1,"x":330,"y":220,"wires":[["ddb415e1.9565b8"]]},{"id":"4fa7f031.cebbf","type":"api-call-service","z":"416e642e.953dec","name":"Alexa Actionable Notification - Light On","server":"9f230d2c.1e00d","version":1,"debugenabled":false,"service_domain":"script","service":"activate_alexa_actionable_notification","entityId":"","data":"{\"text\":\"This is the second test on another device.\",\"event_id\":\"actionable_notification_testshelly2\",\"alexa_device\":\"media_player.conner_s_room\"}","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1150,"y":360,"wires":[[]]},{"id":"4d23773d.1131d8","type":"api-call-service","z":"416e642e.953dec","name":"TV","server":"cf2d0f67.b78c5","version":1,"debugenabled":false,"service_domain":"switch","service":"turn_off","entityId":"switch.your_lights","data":"","dataType":"json","mergecontext":"","output_location":"","output_location_type":"none","mustacheAltTags":false,"x":1050,"y":460,"wires":[[]]},{"id":"7bf864f3.7dccec","type":"server-events","z":"416e642e.953dec","name":"Alexa Notification Response","server":"cf2d0f67.b78c5","event_type":"alexa_actionable_notification","exposeToHomeAssistant":false,"haConfig":[{"property":"name","value":""},{"property":"icon","value":""}],"x":380,"y":460,"wires":[["9d846357.21537"]]},{"id":"9d846357.21537","type":"switch","z":"416e642e.953dec","name":"Notification Check","property":"payload.event.event_id","propertyType":"msg","rules":[{"t":"eq","v":"actionable_notification_testshelly2","vt":"str"}],"checkall":"true","repair":false,"outputs":1,"x":630,"y":460,"wires":[["8cfb9ed5.82d93"]]},{"id":"8cfb9ed5.82d93","type":"switch","z":"416e642e.953dec","name":"Notification Response","property":"payload.event.event_response","propertyType":"msg","rules":[{"t":"eq","v":"ResponseYes","vt":"str"},{"t":"eq","v":"ResponseNo","vt":"str"},{"t":"eq","v":"ResponseNone","vt":"str"}],"checkall":"true","repair":false,"outputs":3,"x":860,"y":460,"wires":[["4d23773d.1131d8"],[],[]]},{"id":"b94a2d10.9ee13","type":"api-current-state","z":"416e642e.953dec","name":"TV ON","server":"cf2d0f67.b78c5","version":1,"outputs":2,"halt_if":"on","halt_if_type":"str","halt_if_compare":"is","override_topic":false,"entity_id":"switch.your_light","state_type":"str","state_location":"payload","override_payload":"msg","entity_location":"data","override_data":"msg","blockInputOverrides":false,"x":890,"y":360,"wires":[["4fa7f031.cebbf"],[]]},{"id":"cf2d0f67.b78c5","type":"server","z":"","name":"Home Assistant"},{"id":"9f230d2c.1e00d","type":"server","z":"","name":"Home Assistant","legacy":false,"addon":true,"rejectUnauthorizedCerts":true,"ha_boolean":"y|yes|true|on|home|open","connectionDelay":false,"cacheJson":true}]
-```
-
-</p>
-</details>
-
-### Cooling temperature set too high when going to sleep
+### ResponseNumeric Examples
+Set cooling temperature when you go to sleep.
 <details>
 <summary>Expand - YAML</summary>
 <p>
 
 ```
 automation:
-  - alias: Going to sleep and thermostat not set to 74.
+  - alias: Going to sleep set the thermostat temperature.
     trigger:
       platform: state
       entity_id: group.people_sleep
       to: 'on'
       
     condition:
-      - condition: template
-        value_template: "{{ states.climate.thermostat.attributes.temperature > 74 }}"
       - condition: state
         entity_id: climate.building_36_technologies_unknown_type_0001_id_0001_mode
         state: 'cool'
@@ -181,7 +217,7 @@ automation:
     action:
       - service: script.activate_alexa_actionable_notification
         data_template:
-          text: 'Would you like me to set the thermostat to 74?'
+          text: 'For bedtime, what would you like me to set the thermostat to?'
           event_id: 'alexa_cooling_set_sleep'
           alexa_device: 'media_player.bedroom_echo'
 
@@ -191,13 +227,50 @@ automation:
       event_type: alexa_actionable_notificaiton
       event_data:
         event_id: alexa.cooling.sleep.set
-        event_response_type: ResponseYes
+        event_response_type: ResponseNumeric
 
     action:
       - service: climate.set_temperature
         entity_id: climate.thermostat
         data: 
-          temperature: 74
+          temperature: "{{ trigger.event.data.event_response }}"
+```
+</p>
+</details>  
+
+---
+
+### ResponseSelect Examples
+When the TV turns on, ask what you want to watch (Netflix, Hulu, YouTube) 
+<details>
+<summary>Expand - YAML</summary>
+<p>
+
+```
+automation:
+  - alias: When the TV turns on, ask what you want to watch (Netflix, Hulu, YouTube) 
+    trigger:
+      platform: state
+      entity_id: media_player.tv
+      to: 'on'
+    action:
+      - service: script.activate_alexa_actionable_notification
+        data_template:
+          text: 'I noticed the TV was turned on, what would you like to play, Netflix, Hulu or YouTube?'
+          event_id: 'alexa_notification_media_tv_select'
+          alexa_device: 'media_player.living_room_echo'
+
+  - alias: TV turned on and user wants Netflix
+    trigger:
+      platform: event
+      event_type: alexa_actionable_notification
+      event_data:
+        event_id: alexa_notification_media_tv_select
+    action:
+      - service: media_player.select_source
+        entity_id: media_player.tv
+        data_template:
+          source: "{{ trigger.event.data.event_response }}"
 ```
 </p>
 </details>  
