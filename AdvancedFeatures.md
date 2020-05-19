@@ -65,31 +65,9 @@ A guide for adding additional voice responses to the custom skill. Please ensure
 1. Choose the custom skill you created during the initial setup of the Alexa Actions.
 
 ### Adding a new Slot Type
-A slot type represents a `group` of items to match against when we say them. For this example we're going to add a generic slot type that we can fill with all the possible things we can select. 
-
-1. On the left hand side, you should see something like `Slots (0)` click the `+ Add` we can either build custom slot types or choose from predefined slot types. For this guide I'll make a custom slot type.
-1. Create a slot typed named `Selections`
-1. Click `Create Slot Type`
-1. For this example name all the TV apps you want to select. In my case I added `Netflix`, `Hulu`, and `YouTube`
-1. You can add synonyms if you'd like.
-
-### Adding a new Intent.
-Now that we have a custom slot type, we want to create an intent that is triggered from our the things we've added in the slot above.
-
-1. On the left hand side, you should see something like `Intents (6)` click the `+ Add` button and give the custom intent a name. The name identifies your intent to the lambda_function.py code. For the purpose of this tutorial I've given the intent name of `Select`
-1. Click `Create Custom Intent`
-1. Near the bottom create a Slot named `Selections` and click the `+` icon just to the right of the slot name.
-1. Once added, from the dropdown choose `Selections` as the slot type.
-1. Now you'll get to add what you want to say to invoke this Intent. For our case, we want this Intent triggered anytime we say any word in the `Selections` slot type we created above. So in the `What might a user say to invoke this intent?` Add `{Selections}` it should auto fill.
-1. Click `Build Model` at the top
-
-### Adding the new intent and slot to the lambda_function.py code
-Alright, we have a slot type, we have an intent, now lets hook it all up. 
-
-1. Click `Code` near the top.
-1. Replace the code with the latest version of the lambda_function.py.
-1. Make sure to reconfigure the variables at the top to point to your installation.
-1. Click `Deploy`
+1. Find under Slot Types `Selections`
+1. Click on it and add each of the things you would like to say to the slot type.
+1. Click `Build Model`
 
 ### Adding an automation
 ```
