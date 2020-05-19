@@ -11,10 +11,13 @@ script:
     fields:
       text:
         description: 'The text you would like alexa to speak.'
+        example: 'What would you like the thermostat set to?'
       event_id:
         description: 'Correlation ID for event responses'
+        example: 'ask_for_temperature'
       alexa_device: 
         description: 'Alexa device you want to trigger'
+        example: 'media_player.bedroom_echo'
     sequence:
       - service: input_text.set_value
         data_template:
