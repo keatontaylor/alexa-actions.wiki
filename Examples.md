@@ -1,5 +1,5 @@
 # Automation Examples
-The examples are either in YAML, NodeRed or both. For those unfamiliar with YAML or NodeRed, please take a look at the Home Assistant Documentation for YAML and for NodeRed please checkout [this](https://www.juanmtech.com/get-started-with-node-red-and-home-assistant/) great setup guide:
+The examples are either in YAML, NodeRED or both. For those unfamiliar with YAML or NodeRed, please take a look at the Home Assistant Documentation for YAML and for NodeRed please checkout [this](https://www.juanmtech.com/get-started-with-node-red-and-home-assistant/) great setup guide:
 
 
 ### Comprehensive Flow for NodeRED includes event_person_id and cascading/rolling questions
