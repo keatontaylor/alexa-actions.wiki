@@ -61,17 +61,20 @@ automation:
       event_type: alexa_actionable_notification
       event_data:
         event_id: actionable_notification_lock_left_unlocked
-        event_response: ResponseYes
+        event_response_type: ResponseYes
         
     action:
       - service: lock.lock
         entity_id: lock.front_door
 ```
 
-There are three different `event_response` types you can trigger off of.
-1. ResponseYes - Performs an action when the user says "yes" to the custom skill.
-1. ResponseNo - Performs an action when the user says "no" to the custom skill.
-1. ResponseNone - Performs n action when the user does not respond to the custom skill.
+There are six different `event_response_types` types you can trigger off of.
+1. ResponseYes - The response was a "yes"
+1. ResponseNo - The response was a "no"
+1. ResponseNone - There was no response
+1. ResponseNumeric - The response was a numeric value
+1. ResponseDuration - The response was a duration
+1. ResponseSelection - The response was a predefined selection as defined by the [Advanced Features](https://github.com/keatontaylor/alexa-actions/wiki/AdvancedFeatures#additional-responses) section.
 > Note: There is no requirement to create automations for a specific response. If saying "no" should perform no action in home assistant, there is no need to create an automation for it.
 
 ### Adding additional event responses.
