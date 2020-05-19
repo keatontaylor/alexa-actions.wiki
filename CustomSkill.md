@@ -49,13 +49,14 @@ We want the highest security possible when connecting to our Home Assistant inst
 10. Click save in the upper right
 
 ### Adding the code.
-At this point you're nearly done, what we need to do now is copy the code from the lambda_handler.py file within this repo and paste it into the lambda code in the skill.
+At this point you're nearly done, what we need to do now is copy the code from the lambda_handler.py file within this repo and paste it into the lambda code in the skill, as well as requirements.txt
 
 1. Near the top of the page. Click "code"
 1. You should see the example code.
 1. Copy and paste the code from the lambda_function.py in this repo into the lambda_function.py file in the skill code developer console.
 1. Replace HOME_ASSISTANT_URL with your home assistant URL. Private/Internal URLs will not work. Also please make sure there are no trailing `/` after your URL.
 1. If you need to ignore SSL verification please set VERIFY_SSL to False.
+1. Next you will need to do the same with requirements.txt. Copy the contents from requirements.txt inside this repo to the requirements.txt located in the "code" section of your skill.
 1. Click Deploy 
 
 > Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your long lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
