@@ -42,7 +42,7 @@ automation:
       event_type: alexa_actionable_notification
       event_data:
         event_id: alexa_notification_anyone_home
-        event_response: ResponseNone
+        event_response_type: ResponseNone
 
     action:
       - service: light.turn_off
@@ -85,7 +85,7 @@ automation:
       event_type: alexa_actionable_notification
       event_data:
         event_id: alexa_notification_bedroom_occupied
-        event_response: ResponseNo
+        event_response_type: ResponseNo
     action:
       - service: light.turn_off
         entity_id: group.all_lights
@@ -134,7 +134,7 @@ automation:
       event_type: alexa_actionable_notificaiton
       event_data:
         event_id: actionable_notification_garage
-        event_response: ResponseYes
+        event_response_type: ResponseYes
 
     action:
       - service: cover.close_cover
@@ -191,7 +191,7 @@ automation:
       event_type: alexa_actionable_notificaiton
       event_data:
         event_id: alexa.cooling.sleep.set
-        event_response: ResponseYes
+        event_response_type: ResponseYes
 
     action:
       - service: climate.set_temperature
