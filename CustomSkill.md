@@ -21,18 +21,11 @@ Now that you have a custom skill template setup and ready, we need to make the m
 
 > Note: Some issues may happen if the language in the developer console is different from the language on echo devices. A new language could be added in the developer console, then the intents could be added to the skill. Each language setup represents a clean slate for the "build" stage; the code stays the same across all languages. The _HelloWorldIntent_ needs to be added for each language, as this maps to an intent in the code.
 
-### Adding the AMAZON.YesIntent and AMAZON.NoIntent
-1. On the left hand side you should see a "Intents (5)" click the "+ Add" just to right of that text. 
-1. On the new page, it will show you options to either create a custom intent or Use an existing intent from Alexa's built-in library. Choose the "Use an existing intent from Alexa's built-in library" radio button.
-1. In the search built-ins text box type "AMAZON.YesIntent"
-1. Click add intent.
-1. Follow the same procedure above, replacing the search with AMAZON.NoIntent and clicking add.
-
-### Modify the invocation name
-1. Click "Invocation" on the left.
-1. Change the "Skill Invocation Name" from "change me" to "custom actions"
-1. Click "Build Model"
-1. Wait for the model to complete building.
+### Uploading the skill manifest
+The installation process has been improved in 0.7.0 and later. Now you can configure the skill intents by simply uploading a JSON manifest.
+1. Find the locale_en_us.json file in this [repository](https://github.com/keatontaylor/alexa-actions/blob/master/skill-manifests/locale_en_us.json). You can use this even if you're not in the US region, but languages for other locales will also be added in the future. If you speak another language, please reach out if you'd like to help with localization.
+1. In the Alexa Developer Console you should see `JSON Editor` click that and either drag and drop the downloaded JSON file above, or copy and paste its contents.
+1. Click `Build Model` near the top.
 
 ### Configuring account linking 
 We want the highest security possible when connecting to our Home Assistant install, so we want to use the built in skill account linking feature to ensure that our skill is not using static credentials for access. 
@@ -47,7 +40,7 @@ We want the highest security possible when connecting to our Home Assistant inst
 1. Under Client ID provide:
   * `https://pitangui.amazon.com/` if you are in US
   * `https://layla.amazon.com/`  if you are in EU
-  * `https://layla.amazon.co.uk` if you are in the UK (You may still need to use the EU URL if things do not work)
+  * `https://layla.amazon.co.uk/` if you are in the UK (You may still need to use the EU URL if things do not work)
   * `https://alexa.amazon.co.jp/` if you are in JP and AU
 
 7. Under Client Secret type anything.
