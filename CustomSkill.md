@@ -13,8 +13,11 @@ The part of the guide will show you all the steps necessary to login, create and
 
 Please wait while amazon provisions the resources for your skill.
 
+
 Once done with the above steps you should be presented with a page similar to this one:
 ![](https://github.com/keatontaylor/alexa-actions/blob/master/screenshots/skill-page.png?raw=true)
+
+Us kiwi (New Zealander) Language should me English (AU)
 
 ## Configuring the Custom Skill
 Now that you have a custom skill template setup and ready, we need to make the modifications that will allow it to connect to your home assistant installation and also respond to your request.
