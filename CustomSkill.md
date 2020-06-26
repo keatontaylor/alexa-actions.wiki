@@ -27,7 +27,7 @@ Now that you have a custom skill template setup and ready, we need to make the m
 ### Uploading the skill manifest
 The installation process has been improved in 0.7.0 and later. Now you can configure the skill intents by simply uploading a JSON manifest.
 1. Find the locale_en_us.json file in this [repository](https://github.com/keatontaylor/alexa-actions/blob/master/skill-manifests/locale_en_us.json). You can use this even if you're not in the US region, but languages for other locales will also be added in the future. If you speak another language, please reach out if you'd like to help with localization.
-1. In the Alexa Developer Console you should see `JSON Editor` click that and either drag and drop the downloaded JSON file above, or copy and paste its contents.
+1. In the Alexa Developer Console, in the left menu bar, under Interaction Model, you should see `JSON Editor` click that and either drag and drop the downloaded JSON file above, or copy and paste its contents.
 1. Click `Build Model` near the top.
 
 ### Configuring account linking 
