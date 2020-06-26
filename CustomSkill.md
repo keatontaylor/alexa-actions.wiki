@@ -35,7 +35,7 @@ We want the highest security possible when connecting to our Home Assistant inst
 
 > Note: If you reach your home assistant install with the `:8123` at the end of the URL, account linking will not work for you. Skip the account linking steps and follow the notes in the (Adding the Code)[#adding-the-code] section.
 
-1. On the left hand side you should see "Account Linking" near the bottom. Click it
+1. On the left hand side near the bottom you should see "Tools". Click it, then click on "Account Linking".
 1. Enable the toggle for "Do you allow users to create an account or link to an existing account with you?" 
 1. The above action will also enable the toggle for the "Allow users to enable skill without account linking (Recommended)." please disable this toggle.
 1. Under Authorization URI provide your home assistant URL followed by `/auth/authorize` (Example: `https://myhomeassistant.com/auth/authorize`
