@@ -62,8 +62,8 @@ In the Alexa Developer Console:
 1. Once copied, at the top of the replaced lambda_function.py, we need to update and replace the HOME_ASSISTANT_URL with your Home Assistant URL. Please note that: i) Private/internal URLs will not work and ii) When copying, make sure there are no trailing `/` after your URL.
 1. Additionally, at this point if you need to ignore SSL verification please set VERIFY_SSL to False.
 1. Next, we will need to copy the text from requirements.txt in this repo, replacing the text of requirements.txt in the Alexa Developer Console. 
-1. Next, we need to create a files called language_strings.json. Copy the code from _language_strings.json_ and pasted it into this file.
-1. Next, we need to create a files called prompts.py. Copy the code from _prompts.py_ and pasted it into this file.
+1. Next, we need to create a file called language_strings.json. Copy the code from _language_strings.json_ and pasted it into this file.
+1. Next, we need to create a file called prompts.py. Copy the code from _prompts.py_ and pasted it into this file.
 1. Finally, click Deploy and wait for Deployment to finish. 
 
 > Note: Account linking will not work if your home assistant installation is only reachable by port 8123 (e.g - https://myhainstall.com:8123) If you have home assistant configured this way, please use long lived tokens instead of account linking. Place your long lived token generated in your home assistant install in the double quotes `TOKEN = ""`.
