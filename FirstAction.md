@@ -20,11 +20,11 @@ script:
         example: 'media_player.bedroom_echo'
     sequence:
       - service: input_text.set_value
-        data_template:
+        data:
           entity_id: input_text.alexa_actionable_notification
           value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
       - service: media_player.play_media
-        data_template:
+        data:
           entity_id: "{{ alexa_device }}"
           media_content_type: skill
           media_content_id: <Your Skill ID>
