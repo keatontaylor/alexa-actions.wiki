@@ -24,6 +24,11 @@ Now that you have a custom skill template setup and ready, we need to make the m
 
 > Note: Some issues may happen if the language in the developer console is different from the language on echo devices. A new language could be added in the developer console, then the intents could be added to the skill. Each language setup represents a clean slate for the "build" stage; the code stays the same across all languages. The _HelloWorldIntent_ needs to be added for each language, as this maps to an intent in the code.
 
+### Changing default invocation
+1. On the `Build` tab of the Alexa Developer Console page, navigate to the `Invocation` section. 
+1. Change the invocation from the pre-filled `change me` to `custom actions`. 
+1. Click `Save Model` at the top of the page.
+
 ### Uploading the skill manifest
 The installation process has been improved in 0.7.0 and later. Now you can configure the skill intents by simply uploading a JSON manifest.
 1. Find the locale_en_us.json file in this [repository](https://github.com/keatontaylor/alexa-actions/blob/master/skill-manifests/locale_en_us.json). You can use this even if you're not in the US region, but languages for other locales will also be added in the future. If you speak another language, please reach out if you'd like to help with localization.
