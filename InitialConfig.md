@@ -11,5 +11,13 @@ input_text:
     max: 255
     initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "actionable.skill.test"}'
 ```
+Or in German:
+```
+input_text:
+  alexa_actionable_notification:
+    name: Alexa Actionable Notification Holder
+    max: 255
+    initial: '{"text": "Dies ist ein Test des Alexa-Skills. Hat es funktioniert?", "event": "actionable.skill.test"}'
+```
 
 Head to the next step: [Setting up the custom Alexa Skill](./CustomSkill)
