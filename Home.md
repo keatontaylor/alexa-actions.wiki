@@ -22,3 +22,6 @@ Follow these steps in order for best results.
 1. [Examples](./Examples)
 1. [Advanced Features](./AdvancedFeatures)
 1. [FAQ](./FAQ)
+
+# Video Guide
+You also find a video guide in german here: https://youtu.be/jNNl-qMUdfo
