@@ -282,5 +282,17 @@ automation:
         data_template:
           source: "{{ trigger.event.data.event_response }}"
 ```
+### Beispiele auf Deutsch
+Wenn die Rollladen runtergehen, frage ob das Licht ausgehen soll
+Wenn der Fernseher an ist, frage ob das TV-Licht angeht
+Wenn es Dunkel wird und der Schlüssel nicht am Schlüsselkasten ist, frage ob du nochmal erinnert werden möchtest
+Wenn es drinnen zu heiß ist, frage auf wieviel Prozent die Lüftungsanlage laufen soll
+<details>
+<summary>Expand - Node-RED</summary>
+<p>
+
+```
+Test 
+```
 </p>
 </details>  
