@@ -284,7 +284,7 @@ automation:
 ```
 </p>
 </details> 
-
+---
 ### Beispiele auf Deutsch
 Wenn die Rollladen runtergehen, frage ob das Licht ausgehen soll
 Wenn der Fernseher an ist, frage ob das TV-Licht angeht
