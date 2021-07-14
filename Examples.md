@@ -282,6 +282,9 @@ automation:
         data_template:
           source: "{{ trigger.event.data.event_response }}"
 ```
+</p>
+</details> 
+
 ### Beispiele auf Deutsch
 Wenn die Rollladen runtergehen, frage ob das Licht ausgehen soll
 Wenn der Fernseher an ist, frage ob das TV-Licht angeht
