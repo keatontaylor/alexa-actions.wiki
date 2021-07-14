@@ -288,10 +288,13 @@ automation:
 ---
 
 ### Beispiele auf Deutsch
-Wenn die Rollladen runtergehen, frage ob das Licht ausgehen soll
-Wenn der Fernseher an ist, frage ob das TV-Licht angeht
-Wenn es Dunkel wird und der Schlüssel nicht am Schlüsselkasten ist, frage ob du nochmal erinnert werden möchtest
-Wenn es drinnen zu heiß ist, frage auf wieviel Prozent die Lüftungsanlage laufen soll
+* Wenn die Rollladen runtergehen, frage ob das Licht ausgehen soll
+* Wenn der Fernseher an ist, frage ob das TV-Licht angeht
+* Wenn es Dunkel wird und der Schlüssel nicht am Schlüsselkasten ist, frage ob du nochmal erinnert werden möchtest
+* Wenn Tonnen raus müssen, frage ob ich dich nochmal erinnern soll
+* Wenn es drinnen zu heiß ist, frage auf wieviel Prozent die Lüftungsanlage laufen soll
+* Wenn über das eine Alexa-Gerät nicht reagiert wird, schicke die Frage an ein zweites Alexa-Gerät
+Erklärt auch noch in folgendem Video: 
 <details>
 <summary>Expand - Node-RED</summary>
 <p>
