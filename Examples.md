@@ -294,7 +294,7 @@ automation:
 * Wenn Tonnen raus müssen, frage ob ich dich nochmal erinnern soll
 * Wenn es drinnen zu heiß ist, frage auf wieviel Prozent die Lüftungsanlage laufen soll
 * Wenn über das eine Alexa-Gerät nicht reagiert wird, schicke die Frage an ein zweites Alexa-Gerät
-Erklärt auch noch in folgendem Video: 
+* Erklärt auch noch in folgendem Video: https://youtu.be/z7Blme2VZBM
 <details>
 <summary>Expand - Node-RED</summary>
 <p>
