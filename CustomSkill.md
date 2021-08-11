@@ -64,7 +64,8 @@ In the Alexa Developer Console:
 1. Along the top of the page, click the tab labeled "Code"
 1. At the left side of the page you should see _lambda_function.py, requirements.txt and utils.py_. We need to open: lambda_function.py and requirements.txt
 1. Copy the code of lambda_function.py in this repo replacing the code of the example lambda_function.py file in the Alexa Developer Console
-1. Once copied, at the top of the replaced lambda_function.py, we need to update and replace the HOME_ASSISTANT_URL with your Home Assistant URL. Please note that: i) Private/internal URLs will not work and ii) When copying, make sure there are no trailing `/` after your URL.
+1. Once copied, at the top of the replaced lambda_function.py, we need to update and replace the HOME_ASSISTANT_URL with your Home Assistant URL. 
+**Please note that: Private/internal URLs will not work and make sure there are no trailing `/` after your URL.**
 1. Additionally, at this point if you need to ignore SSL verification please set VERIFY_SSL to False.
 1. Next, we will need to copy the text from requirements.txt in this repo, replacing the text of requirements.txt in the Alexa Developer Console. 
 1. Next, we need to create a file called language_strings.json. Copy the code from _language_strings.json_ and pasted it into this file.
