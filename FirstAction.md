@@ -98,6 +98,6 @@ For example to whisper the question, simply change the text to:
 
 
 ### Thank you
-If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to he next level. Please, if you like what you see, consider buying me a coffee to help fuel my late nights :)
+If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to the next level. Please, if you like what you see, consider buying me a coffee to help fuel my late nights :)
 
 [![coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/ogFeLZl)
