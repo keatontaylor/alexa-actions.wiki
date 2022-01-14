@@ -58,7 +58,7 @@ When the user says yes or no the custom component will trigger an event in Home 
 
 ```
 automation:
-  - alias: Lock the door via actionable notificaiton
+  - alias: Lock the door via actionable notification
     trigger:
       platform: event
       event_type: alexa_actionable_notification
