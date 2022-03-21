@@ -192,7 +192,7 @@ automation:
       event_type: alexa_actionable_notificaiton
       event_data:
         event_id: lock_front_door
-        event_response_type: ResponseNumeric
+        event_response_type: ResponseDuration
 
     action:
       - delay: 
