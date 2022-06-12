@@ -79,7 +79,7 @@ You've completed all the steps to create your custom skill, you can now navigate
 
 To enable the skill it will ask you to link it with your home assistant installation. Do so by following the prompts.
 
-Before testing head to homeassistant and, in your configuration setup the following input_text:
+Before testing head to homeassistant and, in your configuration, setup the following input_text:
 
 <pre><code>input_text:
   alexa_actionable_notification:
