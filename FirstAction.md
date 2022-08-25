@@ -91,9 +91,9 @@ For example to whisper the question, simply change the text to:
     action:
       - service: script.activate_alexa_actionable_notification
         data:
-          text: '<amazon:effect name="whispered">The front door has been unlocked for 5 mins, would you like me to lock it?</amazon:effect>'
-          event_id: 'actionable_notification_lock_left_unlocked'
-          alexa_device: 'media_player.living_room_echo'
+          text: "<amazon:effect name='whispered'>The front door has been unlocked for 5 mins, would you like me to lock it?</amazon:effect>"
+          event_id: "actionable_notification_lock_left_unlocked"
+          alexa_device: "media_player.living_room_echo"
 ```
 
 
