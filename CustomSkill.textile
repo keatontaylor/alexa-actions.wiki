@@ -9,7 +9,7 @@ Logging into the Alexa Skill Developer Console and create your custom skill:
 3. Enter the skill name and under "Choose a model to add to your skill" make sure "Custom" is selected.
 4. Ensure "Alexa-Hosted (Python)" is also selected before continuing.
 5. Click "Create Skill" again in the upper right.
-6. Choose the "Hello World Skill" template.
+6. Choose the "Start from Scratch" template. (Previously known as "Hello World")
 7. Click "Choose" in the upper right create the skill.
 
 Please wait while amazon provisions the resources for your skill.
