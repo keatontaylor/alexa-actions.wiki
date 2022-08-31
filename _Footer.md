@@ -1,1 +1,1 @@
-I get error: unable to linnk Actionable Notifications with Alexa
+I get error: an error occurred with the requested skill response
