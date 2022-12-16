@@ -96,7 +96,7 @@ For example to whisper the question, simply change the text to:
           alexa_device: "media_player.living_room_echo"
 ```
 
-**NOTE:** Not setting `event_id` will allow you to only make alexa say something and not expect nor trigger an event. 
+**NOTE:** Not setting `event_id` will allow you to only make alexa say something and not expect a response nor trigger an event. 
 
 ### Thank you
 If you've made it this far, let me thank you! It is the encouragement of the community that continues to inspire me to find new and creative ways to take home automation to the next level. Please, if you like what you see, consider buying me a coffee to help fuel my late nights :)
