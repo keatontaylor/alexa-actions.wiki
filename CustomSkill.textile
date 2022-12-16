@@ -4,7 +4,7 @@ Setting up the custom Alexa Skill.
 
 Logging into the Alexa Skill Developer Console and create your custom skill:
 
-1. Navigate to https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
+1. Navigate to "https://developer.amazon.com/alexa/console/ask":https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
 2. Click "Create Skill" in the upper right hand corner.
 3. Enter the skill name and under "Choose a model to add to your skill" make sure "Custom" is selected.
 4. Ensure "Alexa-Hosted (Python)" is also selected before continuing.
@@ -64,7 +64,7 @@ We want the highest security possible when connecting to our Home Assistant inst
 
 Adding the code:
 
-At this point you're nearly done! We now need to copy four sections of code from this repo: _requirements.txt_, _lambda_function.py_, _language_strings.json_, and _prompts.py_
+At this point you're nearly done! We now need to copy four sections of code from this repo: requirements.txt, lambda_function.py, language_strings.json, and prompts.py
 
 In the Alexa Developer Console:
 
