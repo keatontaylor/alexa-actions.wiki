@@ -4,7 +4,7 @@ Setting up the custom Alexa Skill.
 
 Logging into the Alexa Skill Developer Console and create your custom skill:
 
-1. Navigate to "https://developer.amazon.com/alexa/console/ask":https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
+1. Navigate to https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
 2. Click "Create Skill" in the upper right hand corner.
 3. Enter the skill name and under "Choose a model to add to your skill" make sure "Custom" is selected.
 4. Ensure "Alexa-Hosted (Python)" is also selected before continuing.
