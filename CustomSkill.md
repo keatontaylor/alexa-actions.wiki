@@ -17,7 +17,7 @@ Please wait while amazon provisions the resources for your skill.
 
 Once done with the above steps you should be presented with a page similar to this one:
 
-!https://github.com/keatontaylor/alexa-actions/blob/master/screenshots/skill-page.png!
+![Skill builder dashboard](https://github.com/keatontaylor/alexa-actions/blob/master/screenshots/skill-page.png)
 
 Us kiwi (New Zealander) Language should be English (AU)
 
