@@ -25,9 +25,10 @@ script:
           value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
       - service: media_player.play_media
         data:
-          entity_id: "{{ alexa_device }}"
           media_content_type: skill
           media_content_id: <Your Skill ID>
+        target:
+          entity_id: "{{ alexa_device }}"
 ```
 
 Replace `<Your Skill ID>` with the skill id for the custom skill you created. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "View Skill ID" on the skill you created in the previous step.
