@@ -7,7 +7,9 @@ Thanks to the amazing HACS integrations [Alexa Media Player](https://github.com/
 ### Example
 
 Alexa: "Do you like dogs?"
+
 You: "Yes"
+
 Alexa: "Cool, I like dogs too"
 
 #### Look how simple it is in node red for example:
