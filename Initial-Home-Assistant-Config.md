@@ -1,4 +1,3 @@
-# Initial Home Assistant Config
 To get actionable notifications working you'll need to install the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component via [HACS](https://hacs.xyz)
 
 ## Adding home assistant config.
