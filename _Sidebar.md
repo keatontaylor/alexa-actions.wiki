@@ -1,5 +1,5 @@
   * [Home](./Home)
-  * [Initial Home Assistant Config](./InitialConfig)
+  * [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
   * [Setting up the custom Alexa Skill](./CustomSkill)
   * [Setting up your first Actionable Notification](./FirstAction)
   * [Examples](./Examples)
