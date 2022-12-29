@@ -6,7 +6,7 @@ input_text:
   alexa_actionable_notification:
     name: Alexa Actionable Notification Holder
     max: 255
-    initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "alexa_actionable_notification_test"}'
+    initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "actionable.skill.test"}'
 ```
 **Note:** If you are using a different language, change the text here too other wise the skill might not be able to run the first time.
 
