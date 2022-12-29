@@ -19,7 +19,7 @@ Alexa: "Cool, I like dogs too"
 # Getting Started
 Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
-1. [Setting up the custom Alexa Skill](./CustomSkill)
+1. [Creating The Custom Skill](./Creating-The-Custom-Skill)
 1. [Setting up your first Actionable Notification](./FirstAction)
 1. [Examples](./Examples)
 1. [Advanced Features](./AdvancedFeatures)
