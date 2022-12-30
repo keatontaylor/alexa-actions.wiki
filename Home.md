@@ -29,6 +29,14 @@ You: "Not yet"
 
 Alexa: "OK. I keep it open."
 
+#### Coffee
+
+Alexa: "Good morning. It is six o'clock. Shall I prepare the coffee now."
+
+You: "Let me sleep."
+
+Alexa: "I will ask again within 15 minutes."
+
 
 #### Look how simple it is in node red for example:
 
