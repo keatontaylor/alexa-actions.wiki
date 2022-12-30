@@ -95,7 +95,7 @@ The user may not act as we expected him to do. This little `hello world` example
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to only listen to the expected response types. 
 
-Let's extend the script accordingly. We listen to two different triggers. Each one listens to one dedicated event response type. All other event types are just ignored.
+Let's extend the script accordingly. We specify two different events. Each one filters one dedicated event response type. All other event types are just ignored.
 
 ```
 - id: '1672413097885'
