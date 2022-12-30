@@ -19,20 +19,17 @@ input_text:
 
 ## Setting up the dashboard
 
-<img width="533" alt="Screenshot 2022-12-30 at 20 22 49" src="https://user-images.githubusercontent.com/1227339/210105516-27e6b010-8a4e-4acc-8d19-1e1838a5b129.png">
+<img width="516" alt="Screenshot displaying the inputs" src="https://user-images.githubusercontent.com/1227339/210106207-cdef0309-43a8-4808-8f4f-0666c12a3cb2.png">
+
+
 
 ```
     cards:
-      - type: custom:mushroom-title-card
-        title: Hello world!
       - type: entities
+        title: Hello World
         entities:
-          - entity: input_button.hello_world_trigger
-      - type: entities
-        entities:
-          - entity: input_text.hello_world_response_type
-      - type: entities
-        entities:
+          - input_button.hello_world_trigger
+          - input_text.hello_world_response_type
           - input_text.hello_world_response
 ```
 
