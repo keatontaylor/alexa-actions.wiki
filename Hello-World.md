@@ -79,7 +79,7 @@ Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the inte
 
 The main take away are the two paths to access the data of your response. Consider to use *node red* to easily inspect your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
-## Testing and conclusions
+## Testing and beyond
 
 ### Successful responses for yes and no
 
@@ -87,8 +87,12 @@ The main take away are the two paths to access the data of your response. Consid
 
 <img width="513" alt="Screenshot of a successful no response" src="https://user-images.githubusercontent.com/1227339/210108140-2f347cc4-227b-4180-9f08-14b6c1f30741.png">
 
-### When matters take the wrong direction
+### When things go wrong
+
+The user may not act as we expected him to do. This little `hello world` example is not prepared for the real world. Instead of the response types `ResponseYes` or `ResponseNo` we receive a response of the type `ResponseString` with the content `new york`.
 
 <img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
+
+There are multiple approaches to solve this. You may even rework the intend model of the Alexa skill. The most simple solution is to only listen to the expected response types. 
 
 # Node Red Style
