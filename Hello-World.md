@@ -127,4 +127,8 @@ Let's extend the script accordingly. We specify two different events. Each one f
       entity_id: input_text.hello_world_response
 ```
 
+## Finally
+
+Obviously `hello_world` is not a very distinctive namespace. It is used for educational purposes only. You should choose a smarter system of namespaces for your real word applications.
+
 # Node Red Style
