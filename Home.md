@@ -2,7 +2,7 @@
 
 ***
 
-Alexa: "Good morning, Peter. It is six o'clock. Do you want me to prepare the coffee now?"
+"Good morning, Peter. It is six o'clock. Do you want me to prepare the coffee now?"
 
 ***
 
