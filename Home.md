@@ -14,7 +14,7 @@ You: "Yes"
 
 Alexa: "Cool, I like dogs too"
 
-#### Cat
+#### Cats
 
 Alexa: "Oscar is back. Shall I open the cat door?"
 
@@ -23,7 +23,7 @@ You: "Yes"
 Alexa: "As you please"
 
 
-Alexa: "Oscar came inside. Shall I close the cat door?"
+Alexa: "Oscar came inside. Shall I lock the cat door?"
 
 You: "Not yet"
 
