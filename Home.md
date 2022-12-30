@@ -45,7 +45,9 @@ Alexa: "OK. I'll ask again within 15 minutes."
 
 #### Look how simple it is in node red for example:
 
-![209985626-46e22568-d048-4a63-b3f0-7bda80afddb9](https://user-images.githubusercontent.com/45077772/209996739-0e8431e6-d3c5-4627-bfad-e7fb033d225d.png)
+
+<img width="568" alt="Hello world with node red" src="https://user-images.githubusercontent.com/1227339/210062608-2cbab636-7426-4c44-b6d8-9332c7ac007d.png">
+
 
 # Getting Started
 Follow these steps in order for best results.
