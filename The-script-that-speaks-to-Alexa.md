@@ -1,4 +1,4 @@
-The following pages and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. 
+The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. 
 
 **IMPORTANT:** Replace `<Your Skill ID>` with the skill id for the custom skill you created. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "Copy Skill ID" on the skill you created in the previous step.
 
