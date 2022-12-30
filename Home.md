@@ -36,7 +36,7 @@ Alexa: "OK. I keep it open."
 
 #### Coffee
 
-Alexa: "Good morning. It is six o'clock. Shall I prepare the coffee now?"
+Alexa: "Good morning, Peter. It is six o'clock. Shall I prepare the coffee now for you?"
 
 You: "Let me sleep!"
 
