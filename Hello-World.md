@@ -21,8 +21,6 @@ input_text:
 
 <img width="516" alt="Screenshot displaying the inputs" src="https://user-images.githubusercontent.com/1227339/210106207-cdef0309-43a8-4808-8f4f-0666c12a3cb2.png">
 
-
-
 ```
     cards:
       - type: entities
@@ -34,6 +32,50 @@ input_text:
 ```
 
 ## Setting up the automations
+
+We wire it all up by adding automations to `/config/automations.yaml`. We need at least one for the question and one for the response.
+
+Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
+
+```
+- id: '1672409289559'
+  alias: Hello World Question
+  description: ''
+  trigger:
+  - platform: state
+    entity_id: input_button.hello_world_trigger
+  action:
+  - service: script.activate_alexa_actionable_notification
+    data:
+      text: Yes or no?
+      event_id: hello_world
+      alexa_device: media_player.your_echo_device_here
+
+- id: '1672413097885'
+  alias: Hello World Response
+  description: ''
+  trigger:
+  - platform: event
+    event_type: alexa_actionable_notification
+    event_data:
+      event_id: hello_world
+    variables:
+        response_type: "{{ trigger.event.data.event_response_type }}"
+        response: "{{ trigger.event.data.event_response }}"
+  action:
+  - service: input_text.set_value
+    data:
+      value: "{{ response_type }}"
+    target:
+      entity_id: input_text.hello_world_response_type
+  - service: input_text.set_value
+    data:
+      value: "{{ response }}"
+    target:
+      entity_id: input_text.hello_world_response
+```
+
+The main take away are the two paths, how to access the data of your response. Consider to use *node red* for to get an easy inspection of your data.
 
 ## Testing and conclusions
 
