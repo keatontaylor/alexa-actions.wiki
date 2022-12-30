@@ -40,7 +40,6 @@ Mind to replace the entry with the `alexa_device` with the real ID of your echo 
 ```
 - id: '1672409289559'
   alias: Hello World Question
-  description: ''
   trigger:
   - platform: state
     entity_id: input_button.hello_world_trigger
@@ -53,7 +52,6 @@ Mind to replace the entry with the `alexa_device` with the real ID of your echo 
 
 - id: '1672413097885'
   alias: Hello World Response
-  description: ''
   trigger:
   - platform: event
     event_type: alexa_actionable_notification
