@@ -36,11 +36,11 @@ Alexa: "OK. I keep it open."
 
 #### Coffee
 
-Alexa: "Good morning, Peter. It is six o'clock. Shall I prepare the coffee for you new?"
+Alexa: "Good morning, Peter. It's six o'clock. Shall I prepare the coffee for you now?"
 
 You: "Let me sleep!"
 
-Alexa: "I'll ask again within 15 minutes."
+Alexa: "OK. I'll ask again within 15 minutes."
 
 
 #### Look how simple it is in node red for example:
