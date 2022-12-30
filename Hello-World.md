@@ -35,7 +35,9 @@ input_text:
 
 We wire it all up by adding automations to `/config/automations.yaml`. We need at least one for the question and one for the response.
 
-Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
+Prerequisite: The script `activate_alexa_actionable_notification` is installed according the previous chapter and the system is well configured.
+
+Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
 
 ```
 - id: '1672409289559'
@@ -73,7 +75,7 @@ Mind to replace the entry with the `alexa_device` with the real ID of your echo 
       entity_id: input_text.hello_world_response
 ```
 
-The main take away are the two paths, how to access the data of your response. Consider to use *node red* for to get an easy inspection of your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
+The main take away are the two paths to access the data of your response. Consider to use *node red* to easily inspect your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
 ## Testing and conclusions
 
