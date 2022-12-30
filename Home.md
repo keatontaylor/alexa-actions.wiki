@@ -4,13 +4,31 @@ Alexa Actionable Notifications allows Home Assistant users to create interaction
 
 Thanks to the amazing HACS integrations [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) this allows you to not only talk using you alexa device but also get responses and take actions accordingly!
 
-### Example
+### Examples
+
+#### Dogs
 
 Alexa: "Do you like dogs?"
 
 You: "Yes"
 
 Alexa: "Cool, I like dogs too"
+
+#### Cat
+
+Alexa: "Oscar is back. Shall I open the cat door?"
+
+You: "Yes"
+
+Alexa: "As you please"
+
+
+Alexa: "Oscar came inside. Shall I close the cat door?"
+
+You: "Not yet"
+
+Alexa: "OK. I keep it open."
+
 
 #### Look how simple it is in node red for example:
 
