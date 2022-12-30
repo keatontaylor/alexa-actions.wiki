@@ -40,7 +40,7 @@ Alexa: "Good morning, Peter. It's six o'clock. Shall I prepare the coffee for yo
 
 You: "Let me sleep!"
 
-Alexa: "OK. I'll ask again within 15 minutes."
+Alexa: "Alright. I'll ask again within 15 minutes."
 
 
 #### Look how simple it is in node red for example:
