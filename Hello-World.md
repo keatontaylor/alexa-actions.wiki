@@ -89,5 +89,6 @@ The main take away are the two paths to access the data of your response. Consid
 
 ### When matters take the wrong direction
 
+<img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
 
 # Node Red Style
