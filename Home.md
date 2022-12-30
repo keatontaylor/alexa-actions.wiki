@@ -1,5 +1,12 @@
 ## Welcome to the Alexa Actionable Notifications Wiki
 
+***
+
+Alexa: "Good morning, Peter. It is six o'clock. Do you want me to prepare the coffee now?"
+
+***
+
+
 Alexa Actionable Notifications allows Home Assistant users to create interactions and workflows using Alexa.
 
 Thanks to the amazing HACS integrations [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) this allows you to not only talk using you alexa device but also get responses and take actions accordingly!
@@ -31,11 +38,11 @@ Alexa: "OK. I keep it open."
 
 #### Coffee
 
-Alexa: "Good morning. It is six o'clock. Shall I prepare the coffee now."
+Alexa: "Good morning. It is six o'clock. Shall I prepare the coffee now?"
 
-You: "Let me sleep."
+You: "Let me sleep!"
 
-Alexa: "I will ask again within 15 minutes."
+Alexa: "I'll ask again within 15 minutes."
 
 
 #### Look how simple it is in node red for example:
