@@ -2,7 +2,7 @@
 
 ***
 
-"Good morning, Jennifer. It is six o'clock. Do you like a coffee now?"
+"Good morning, Jennifer. It is six o'clock. Do you want the coffee now?"
 
 ***
 
