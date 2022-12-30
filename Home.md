@@ -60,8 +60,8 @@ Alexa: "Have a nice weekend."
 Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
 1. [Creating The Custom Skill](./Creating-The-Custom-Skill)
-1. [Hello world](./Hello-World)
 1. [Setting up your first Actionable Notification](./FirstAction)
+1. [Hello world](./Hello-World)
 1. [Examples](./Examples)
 1. [Advanced Features](./AdvancedFeatures)
 1. [FAQ](./FAQ)
