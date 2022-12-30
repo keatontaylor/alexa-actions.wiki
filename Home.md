@@ -21,7 +21,7 @@ Alexa: "Cool, I like dogs too"
 
 #### Cats
 
-Alexa: "Oscar is back. Shall I open the cat door?"
+Alexa: "Oscar is back. Shall I unlock the cat door?"
 
 You: "Yes"
 
