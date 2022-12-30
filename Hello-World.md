@@ -61,9 +61,9 @@ Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the inte
     event_type: alexa_actionable_notification
     event_data:
       event_id: hello_world
-    variables:
-        response_type: "{{ trigger.event.data.event_response_type }}"
-        response: "{{ trigger.event.data.event_response }}"
+  variables:
+    response_type: "{{ trigger.event.data.event_response_type }}"
+    response: "{{ trigger.event.data.event_response }}"
   action:
   - service: input_text.set_value
     data:
@@ -94,5 +94,37 @@ The user may not act as we expected him to do. This little `hello world` example
 <img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to only listen to the expected response types. 
+
+Let's extend the script accordingly. We listen to two different triggers. Each one listens to one dedicated event response type. All other event types are just ignored.
+
+```
+- id: '1672413097885'
+  alias: Hello World Response
+  trigger:
+  - platform: event
+    event_type: alexa_actionable_notification
+    event_data:
+      event_id: hello_world
+      event_response_type: ResponseYes
+  - platform: event
+    event_type: alexa_actionable_notification
+    event_data:
+      event_id: hello_world
+      event_response_type: ResponseNo
+  variables:
+    response_type: "{{ trigger.event.data.event_response_type }}"
+    response: "{{ trigger.event.data.event_response }}"
+  action:
+  - service: input_text.set_value
+    data:
+      value: "{{ response_type }}"
+    target:
+      entity_id: input_text.hello_world_response_type
+  - service: input_text.set_value
+    data:
+      value: "{{ response }}"
+    target:
+      entity_id: input_text.hello_world_response
+```
 
 # Node Red Style
