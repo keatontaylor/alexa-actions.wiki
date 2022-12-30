@@ -35,7 +35,7 @@ input_text:
 
 We wire it all up by adding automations to `/config/automations.yaml`. We need at least one for the question and one for the response.
 
-Prerequisite: The script `activate_alexa_actionable_notification` is installed according the previous chapter and the system is well configured.
+Prerequisite: The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
 
 Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
 
