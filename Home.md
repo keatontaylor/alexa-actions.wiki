@@ -42,6 +42,13 @@ You: "Let me sleep!"
 
 Alexa: "Alright. I'll ask again within 15 minutes."
 
+#### Beer
+
+Alexa: "It's Friday afternoon. Do you want me to chill the beer?"
+
+You: "Yes, please."
+
+Alexa: "Have a nice weekend."
 
 #### Look how simple it is in node red for example:
 
