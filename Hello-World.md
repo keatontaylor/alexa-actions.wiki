@@ -39,6 +39,8 @@ Prerequisite: The script `activate_alexa_actionable_notification` is installed a
 
 Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
 
+Hint: Translate `yes` and `no` to the language of your device. It may not understand english `yes` or `no`.
+
 ```
 - id: '1672409289559'
   alias: Hello World Question
@@ -78,5 +80,14 @@ Hint: Mind to replace the entry with the `alexa_device` with the real ID of your
 The main take away are the two paths to access the data of your response. Consider to use *node red* to easily inspect your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
 ## Testing and conclusions
+
+### Successful responses for yes and no
+
+<img width="516" alt="Screenshot of a successful yes response" src="https://user-images.githubusercontent.com/1227339/210108070-3b0fd8ac-8311-4dc9-a920-8446196ece52.png">
+
+<img width="513" alt="Screenshot of a successful no response" src="https://user-images.githubusercontent.com/1227339/210108140-2f347cc4-227b-4180-9f08-14b6c1f30741.png">
+
+### When matters take the wrong direction
+
 
 # Node Red Style
