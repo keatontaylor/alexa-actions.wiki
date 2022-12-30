@@ -39,7 +39,7 @@ Prerequisite: The script `activate_alexa_actionable_notification` is installed a
 
 Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
 
-Hint: Translate `yes` and `no` to the language of your device. It may not understand english `yes` or `no`.
+Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
 
 ```
 - id: '1672409289559'
