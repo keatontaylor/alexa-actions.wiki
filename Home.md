@@ -7,7 +7,7 @@ Alexa: "Good morning, Peter. It is six o'clock. Do you want me to prepare the co
 ***
 
 
-Alexa Actionable Notifications allows Home Assistant users to create dialogues, interactions and workflows using Alexa. Leveraging the amazing HACS integrations [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) it brings it's possibilities to a new level.
+Alexa Actionable Notifications allows Home Assistant users to create dialogues, interactions and workflows using Alexa. Leveraging the amazing HACS integrations [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) it brings it's possibilities to a another level.
 
 ### Examples
 
