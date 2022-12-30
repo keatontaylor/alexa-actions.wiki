@@ -1,2 +1,26 @@
+# Home Assistant Native Style
 
-<img width="568" alt="Screenshot 2022-12-30 at 11 53 17" src="https://user-images.githubusercontent.com/1227339/210065894-0888263c-8da9-47c2-8dec-0c2ce003bb2e.png">
+## Setting up the inputs
+
+To `/config/configuration.yaml` we add a button for to trigger and two text fields to display the results:
+
+```
+input_button:
+  hello_world_trigger:
+    name: Yes or no?
+
+input_text:
+  hello_world_response_type:
+    name: hello world response type 
+  hello_world_response:
+    name: hello world response
+```
+
+
+## Setting up the dashboard
+
+## Setting up the automations
+
+## Testing and conclusions
+
+# Node Red Style
