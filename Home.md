@@ -7,7 +7,7 @@
 ***
 
 
-Alexa Actionable Notifications allows Home Assistant users to create dialogues, interactions and workflows using Alexa. Leveraging the amazing HACS integration [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) it brings its possibilities to a another level.
+Alexa Actionable Notifications allows Home Assistant users to create dialogues and workflows using Alexa. Leveraging the amazing HACS integration [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) it brings its possibilities to a another level.
 
 ### Examples
 
