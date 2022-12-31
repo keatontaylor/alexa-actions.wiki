@@ -24,6 +24,7 @@ input_text:
     name: hello world response
 ```
 
+Use the `Developer Tools` to reload the configuration.
 
 ## Setting up the dashboard
 
