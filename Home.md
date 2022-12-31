@@ -1,4 +1,4 @@
-# Welcome to the Alexa Actionable Notifications Wiki
+# Welcome to the Alexa Actionable Notifications
 
 ***
 
