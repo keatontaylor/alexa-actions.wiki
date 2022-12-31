@@ -12,8 +12,6 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 To `/config/configuration.yaml` we add a button for to trigger the question and two text fields to display the response.
 
-* Translate `Yes or no?` to your language.
-
 ```
 input_button:
   hello_world_trigger:
@@ -25,6 +23,8 @@ input_text:
   hello_world_response:
     name: hello world response
 ```
+
+Translate `Yes or no?` to your language.
 
 Use the *Developer Tools* to reload *INPUT BUTTONS* and *INPUT TEXTS*.
 
@@ -48,9 +48,6 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 
 ### Sending the question
 
-* Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
-* Translate `Yes or no?` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
-
 ```
 - id: '1672409289559'
   alias: Hello World Question
@@ -64,6 +61,9 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
       event_id: hello_world
       alexa_device: media_player.<YOUR MEDIA PLAYER>
 ```
+
+* Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
+* Translate `Yes or no?` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
 
 ### Receiving the response
 
