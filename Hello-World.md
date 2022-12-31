@@ -115,11 +115,11 @@ There are multiple approaches to solve this. You may even rework the interaction
 
 ### Event filtering
 
-Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
+Let's extend the script accordingly. We specify two different events. Each one catches one response type. All other types are just ignored.
 
 ### Action routing
 
-We apply a `choose` switch to route to different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
+We apply a `choose` switch to route to different actions depending upon the type. This kind of duplicates the filtering (and we may go with one of the two options only). For reason of this duplication the `default` action should never be reached.
 
 ### Sending spoken response
 
@@ -173,6 +173,7 @@ In real world examples we like spoken response confirming our selection. We do t
         message: Oops, this should never happen. Check your scripts!
         target: '{{ device }}'
 ```
+
 * Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
