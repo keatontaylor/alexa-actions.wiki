@@ -35,7 +35,7 @@ script:
           entity_id: "{{ alexa_device }}"
 ```
 
-Use the `Developer Tools` to reload scripts.
+Use the `Developer Tools` to reload *SCRIPTS*.
 
 ***
 
