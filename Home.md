@@ -1,4 +1,4 @@
-## Welcome to the Alexa Actionable Notifications Wiki
+# Welcome to the Alexa Actionable Notifications Wiki
 
 ***
 
@@ -6,12 +6,11 @@
 
 ***
 
-
 Alexa Actionable Notifications allow users to create dialogues and workflows using Alexa as the interface to Home Assistant. Leveraging the amazing HACS integration [Alexa Media Player](https://github.com/custom-components/alexa_media_player/) it brings its possibilities to a another level.
 
-### Examples
+## Examples
 
-#### Dogs
+### Dogs
 
 Alexa: "Do you like dogs?"
 
@@ -19,7 +18,7 @@ You: "Yes"
 
 Alexa: "Cool, I like dogs too"
 
-#### Cats
+### Cats
 
 Alexa: "Oscar is back. Shall I unlock the cat door?"
 
@@ -34,7 +33,7 @@ You: "Not yet"
 
 Alexa: "OK. I keep it open."
 
-#### Coffee
+### Coffee
 
 Alexa: "Good morning, Peter. It's six o'clock. Shall I prepare the coffee for you now?"
 
@@ -42,7 +41,7 @@ You: "Let me sleep!"
 
 Alexa: "Alright. I'll ask again within 15 minutes."
 
-#### Beer
+### Beer
 
 Alexa: "It's Friday afternoon. Do you want me to chill the beer?"
 
@@ -50,13 +49,13 @@ You: "Yes, please."
 
 Alexa: "Have a nice weekend."
 
-#### Look how simple it is in node red for example:
-
+### Look how simple it is in node red for example:
 
 <img width="568" alt="Hello world with node red" src="https://user-images.githubusercontent.com/1227339/210062608-2cbab636-7426-4c44-b6d8-9332c7ac007d.png">
 
 
 # Getting Started
+
 Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
 1. [Creating The Custom Skill](./Creating-The-Custom-Skill)
@@ -68,4 +67,5 @@ Follow these steps in order for best results.
 1. [FAQ](./FAQ)
 
 # Video Guide
+
 You also find a video guide in german here: https://youtu.be/jNNl-qMUdfo
