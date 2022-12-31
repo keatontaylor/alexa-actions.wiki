@@ -39,9 +39,10 @@ input_text:
 
 We wire it all up by adding automations to `/config/automations.yaml`. We need at least one for the question and one for the response.
 
-Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
+### Sending the question
 
-Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
+* Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
+* Translate `Yes or no?` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
 
 ```
 - id: '1672409289559'
@@ -54,8 +55,12 @@ Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the inte
     data:
       text: Yes or no?
       event_id: hello_world
-      alexa_device: media_player.your_echo_device_here
+      alexa_device: media_player.<YOUR MEDIA PLAYER>
+```
 
+### Receiving the response
+
+```
 - id: '1672413097885'
   alias: Hello World Response
   trigger:
@@ -97,7 +102,7 @@ The user may not act as we expected him to do. Still our little `hello world` ex
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to filter the expected response types. 
 
-## Final version
+## The final version
 
 Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
 
