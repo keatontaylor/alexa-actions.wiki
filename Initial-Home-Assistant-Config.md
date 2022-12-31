@@ -1,10 +1,10 @@
-# Prerequisite
+# Prerequisites
 
-To get actionable notifications working you'll need to install the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component via [HACS](https://hacs.xyz)
+You did follow the previous step [Prerequisites](./Prerequisites)
 
 # Creating the `input_text` entity
 
-Make sure to install it, i.e. into `/config/configuration.yaml`. 
+Make sure to install it i.e. into `/config/configuration.yaml`. 
 
 ```
 input_text:
@@ -14,7 +14,7 @@ input_text:
     initial: '{"text": "This is a test of the alexa actions custom skill. Did it work?", "event": "actionable.skill.test"}'
 ```
 
-**Note:** If you are using a different language, change the text here too other wise the skill might not be able to run the first time.
+Translate the text to your language to get a smooth experience.
 
 Use the `Developer Tools` to reload the configuration.
 
