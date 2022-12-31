@@ -121,9 +121,9 @@ Let's extend the script accordingly. We specify two different events. Each one c
 
 We apply a `choose` switch to route to different actions depending upon the type. This kind of duplicates the filtering (and we may go with one of the two options only). For reason of this duplication the `default` action should never be reached.
 
-### Sending spoken response
+### Sending spoken feedback
 
-In real world examples we like spoken response confirming our selection. We do this by applying notifications via the Alexa Media Player.
+We do this by sending notifications via the Alexa Media Player.
 
 ```
 - id: '1672413097885'
