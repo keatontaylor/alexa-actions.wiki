@@ -60,7 +60,7 @@ Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
 1. [Alexa Talking to Home Assistant (The Skill)](./Alexa-Talking-to-Home-Assistant-(The-Skill))
 1. [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
-1. [Hello world](./Hello-world)
+1. [Hello World](./Hello-World)
 1. [Setting up your first Actionable Notification](./FirstAction)
 1. [Examples](./Examples)
 1. [Advanced Features](./AdvancedFeatures)
