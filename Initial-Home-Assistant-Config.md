@@ -18,4 +18,8 @@ Translate the text to your language to get a smooth experience.
 
 Use the `Developer Tools` to reload the configuration.
 
+***
+
 Head to the next step: [Alexa Talking to Home Assistant (The Skill)](./Alexa-Talking-to-Home-Assistant-(The-Skill))
+
+***
