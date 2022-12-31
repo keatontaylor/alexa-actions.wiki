@@ -174,7 +174,7 @@ We do this by sending notifications via the Alexa Media Player.
         target: '{{ device }}'
 ```
 
-* Set `device` to the ID of `<YOUR MEDIA PLAYER>`.
+* Update the `device` variable with the ID of `<YOUR MEDIA PLAYER>`.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 ## Finally
