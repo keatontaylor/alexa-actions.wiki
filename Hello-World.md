@@ -1,4 +1,4 @@
-# Prerequisite
+# Prerequisites
 
 The script [`activate_alexa_actionable_notification`](./Home-Assistant-Talking-to-Alexa-(The-Script)) is installed and the system is well configured.
 
@@ -152,3 +152,10 @@ Obviously `hello_world` is not a very distinctive namespace. It is used for educ
 # Node Red Style
 
 TODO
+
+
+***
+
+Head to the next step: [Examples](./Examples)
+
+***
