@@ -178,6 +178,8 @@ In real world examples we like spoken response confirming our selection. We do t
 
 ## Finally
 
+Automations for responses tend to become complex quite quickly. We may want to use multiple automations instead, one per action.
+
 Obviously `hello_world` is not a very distinctive namespace. It is used for educational purposes only. You should choose a smarter system of namespaces for your real word applications.
 
 # Node Red Style
