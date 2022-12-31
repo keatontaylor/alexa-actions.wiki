@@ -79,7 +79,7 @@ Hint: Translate `yes` and `no` to match the *yes* and *no* *intents* of the inte
 
 The main take away are the two paths to access the data of your response. Consider to use *node red* to easily inspect your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
-## Testing and beyond
+## Testing
 
 ### Successful responses for yes and no
 
@@ -94,6 +94,8 @@ The user may not act as we expected him to do. This little `hello world` example
 <img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to only listen to the expected response types. 
+
+## Final version
 
 Let's extend the script accordingly. We specify two different events. Each one filters one dedicated event response type. All other event types are just ignored.
 
