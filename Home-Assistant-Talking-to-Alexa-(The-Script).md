@@ -29,7 +29,7 @@ activate_alexa_actionable_notification:
     - service: media_player.play_media
       data:
         media_content_type: skill
-        media_content_id: amzn1.ask.skill.bcbf9e2d-eb0c-4a7b-82f3-fb31b1045fb8
+        media_content_id: <Your Skill ID>
       target:
         entity_id: "{{ alexa_device }}"
 ```
