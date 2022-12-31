@@ -1,6 +1,8 @@
-# Home Assistant Native Style
+# Prerequisite
 
-Prerequisite: The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
+The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
+
+# Home Assistant Native Style
 
 ## Setting up the inputs
 
