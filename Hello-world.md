@@ -89,7 +89,9 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
       entity_id: input_text.hello_world_response
 ```
 
-The main take away are the two paths to access the data of your response. Consider to use *node red* to easily inspect your data. Also observe how question and response are related by the `event_id`, that you can freely choose.
+Use the `Developer Tools` to reload the automations.
+
+The main take away are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
 ## Testing
 
@@ -140,6 +142,8 @@ Let's extend the script accordingly. We specify two different events. Each one m
     target:
       entity_id: input_text.hello_world_response
 ```
+
+Use the `Developer Tools` to reload the automations.
 
 ## Finally
 
