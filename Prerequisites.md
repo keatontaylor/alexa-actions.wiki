@@ -6,7 +6,7 @@ Your echo devices are connected to your Amazon account. You can access the [deve
 
 # Alexa Media Player
 
-Alexa Actionable Notifications make use of the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component. Install it via [HACS](https://hacs.xyz), make sure it is up and running and get acquainted to the usage before going on.
+Alexa Actionable Notifications make use of the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component. Install it via [HACS](https://hacs.xyz). Make sure it is up and running. Get acquainted to the usage before going on.
 
 ![Screenshot of Alexa Media Player inside HACS](https://user-images.githubusercontent.com/1227339/210148689-e7ac79d0-7770-4727-a559-6a63918a0054.png)
 
