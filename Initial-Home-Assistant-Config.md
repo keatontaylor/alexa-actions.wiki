@@ -16,7 +16,7 @@ input_text:
 
 Translate the text to your language to get a smooth experience.
 
-Use the `Developer Tools` to reload *INPUT TEXTS*.
+Use the *Developer Tools* to reload *INPUT TEXTS*.
 
 ***
 
