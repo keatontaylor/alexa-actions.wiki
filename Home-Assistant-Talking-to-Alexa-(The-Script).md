@@ -9,30 +9,29 @@ You have [created a Custom Skill](./Alexa-Talking-to-Home-Assistant-(The-Skill))
 The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
 ```
-script:
-  activate_alexa_actionable_notification:
-    description: 'Activates an actionable notification on a specific echo device'
-    fields:
-      text:
-        description: 'The text you would like alexa to speak.'
-        example: 'What would you like the thermostat set to?'
-      event_id:
-        description: 'Correlation ID for event responses'
-        example: 'ask_for_temperature'
-      alexa_device: 
-        description: 'Alexa device you want to trigger'
-        example: 'media_player.bedroom_echo'
-    sequence:
-      - service: input_text.set_value
-        data:
-          entity_id: input_text.alexa_actionable_notification
-          value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
-      - service: media_player.play_media
-        data:
-          media_content_type: skill
-          media_content_id: <Your Skill ID>
-        target:
-          entity_id: "{{ alexa_device }}"
+activate_alexa_actionable_notification:
+  description: 'Activates an actionable notification on a specific echo device'
+  fields:
+    text:
+      description: 'The text you would like alexa to speak.'
+      example: 'What would you like the thermostat set to?'
+    event_id:
+      description: 'Correlation ID for event responses'
+      example: 'ask_for_temperature'
+    alexa_device: 
+      description: 'Alexa device you want to trigger'
+      example: 'media_player.bedroom_echo'
+  sequence:
+    - service: input_text.set_value
+      data:
+        entity_id: input_text.alexa_actionable_notification
+        value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
+    - service: media_player.play_media
+      data:
+        media_content_type: skill
+        media_content_id: amzn1.ask.skill.bcbf9e2d-eb0c-4a7b-82f3-fb31b1045fb8
+      target:
+        entity_id: "{{ alexa_device }}"
 ```
 
 Use the *Developer Tools* to reload *SCRIPTS*.
