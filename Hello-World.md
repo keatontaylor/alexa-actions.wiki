@@ -109,7 +109,7 @@ The user may not act as we expect him to do. Instead of the response types `Resp
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to filter the expected response types. 
 
-## The final version
+## Wrapping it up
 
 Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
 
