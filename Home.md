@@ -58,7 +58,7 @@ Alexa: "Have a nice weekend."
 
 Follow these steps in order for best results.
 1. [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
-1. [Creating The Custom Skill](./Creating-The-Custom-Skill)
+1. [The Skill - Alexa talking to Home Assistant](./The-Skill---Alexa-talking-to-Home-Assistant)
 1. [The script that speaks to Alexa](./The-script-that-speaks-to-Alexa)
 1. [Hello world](./Hello-world)
 1. [Setting up your first Actionable Notification](./FirstAction)
