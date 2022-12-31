@@ -2,8 +2,6 @@ The following steps and examples are using this script to connect to Alexa. Make
 
 **IMPORTANT:** Replace `<Your Skill ID>` with the skill id for the custom skill you created. You can find this on the [Alexa Developer Console](https://developer.amazon.com/alexa/console/ask) by clicking "Copy Skill ID" on the skill you created in the previous step.
 
-Use the `Developer Tools` to reload scripts.
-
 ```
 script:
   activate_alexa_actionable_notification:
@@ -31,4 +29,6 @@ script:
           entity_id: "{{ alexa_device }}"
 ```
 
-Head to the next step: [Hello world](./Hello-World)
+Use the `Developer Tools` to reload scripts.
+
+Head to the next step: [Hello world](./Hello-world)
