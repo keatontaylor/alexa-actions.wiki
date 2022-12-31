@@ -1,5 +1,7 @@
 # Home Assistant Native Style
 
+Prerequisite: The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
+
 ## Setting up the inputs
 
 To `/config/configuration.yaml` we add a button for to trigger the question and two text fields to display the response:
@@ -34,8 +36,6 @@ input_text:
 ## Setting up the automations
 
 We wire it all up by adding automations to `/config/automations.yaml`. We need at least one for the question and one for the response.
-
-Prerequisite: The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
 
 Hint: Mind to replace the entry with the `alexa_device` with the real ID of your echo device.
 
@@ -134,3 +134,5 @@ Let's extend the script accordingly. We specify two different events. Each one f
 Obviously `hello_world` is not a very distinctive namespace. It is used for educational purposes only. You should choose a smarter system of namespaces for your real word applications.
 
 # Node Red Style
+
+TODO
