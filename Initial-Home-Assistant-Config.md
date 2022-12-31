@@ -10,4 +10,4 @@ input_text:
 ```
 **Note:** If you are using a different language, change the text here too other wise the skill might not be able to run the first time.
 
-Head to the next step: [Setting up the custom Alexa Skill](./CustomSkill)
+Head to the next step: [Creating the custom Alexa Skill](./Creating-The-Custom-Skill)
