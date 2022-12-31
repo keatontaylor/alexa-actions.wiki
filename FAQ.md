@@ -14,7 +14,7 @@ This might mean that for whatever reason that Amazon's authentication servers ca
 
 ![Screenshot 2022-12-31 at 14 31 45](https://user-images.githubusercontent.com/1227339/210138569-6b1569d1-f959-4083-99c9-dd5a9899f7e8.png)
 
-* Build and deploy both *integration model* and *code*.
+* Build and deploy both *interaction model* and *code*.
 
 ![Screenshot 2022-12-31 at 14 31 58](https://user-images.githubusercontent.com/1227339/210138562-9dee94de-b781-45b4-b267-f912ee32e678.png)
 
