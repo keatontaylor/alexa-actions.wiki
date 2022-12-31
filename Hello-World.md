@@ -117,13 +117,13 @@ There are multiple approaches to solve this. You may even rework the interaction
 
 Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
 
-### Action switching
+### Action routing
 
-We apply a `choose` switch to switch between different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
+We apply a `choose` switch to route to different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
 
 ### Sending spoken response
 
-In real world examples we like spoken response, confirming that Alexa did what we intended it to do. Wo do this by directly using notifications via the Alexa Media Player.
+In real world examples we like spoken response confirming our selection. We do this by applying notifications via the Alexa Media Player.
 
 ```
 - id: '1672413097885'
