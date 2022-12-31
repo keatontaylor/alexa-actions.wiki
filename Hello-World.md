@@ -111,9 +111,19 @@ The user may not act as we expect him to do. Instead of the response types `Resp
 
 There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to filter the expected response types. 
 
-## Wrapping it up
+## Getting real world
+
+### Event filtering
 
 Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
+
+### Action switching
+
+We apply a `choose` switch between different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
+
+### Sending spoken response
+
+In real world examples we like spoken response, confirming that Alexa did what we intended it to do. Wo do this by directly using notifications via the Alexa Media Player.
 
 ```
 - id: '1672413097885'
@@ -130,22 +140,41 @@ Let's extend the script accordingly. We specify two different events. Each one m
       event_id: hello_world
       event_response_type: ResponseNo
   variables:
-    response_type: "{{ trigger.event.data.event_response_type }}"
-    response: "{{ trigger.event.data.event_response }}"
+    response_type: '{{ trigger.event.data.event_response_type }}'
+    response: '{{ trigger.event.data.event_response }}'
+    device: media_player.<YOUR MEDIA PLAYER>
   action:
   - service: input_text.set_value
     data:
-      value: "{{ response_type }}"
+      value: '{{ response_type }}'
     target:
       entity_id: input_text.hello_world_response_type
   - service: input_text.set_value
     data:
-      value: "{{ response }}"
+      value: '{{ response }}'
     target:
       entity_id: input_text.hello_world_response
+  - choose:
+    - conditions: '{{ response_type == "ResponseNo" }}'
+      sequence:
+      - service: notify.alexa_media
+        data:
+          message: You said no
+          target:  '{{ device }}'
+    - conditions: '{{ response_type == "ResponseYes" }}'
+      sequence:
+      - service: notify.alexa_media
+        data:
+          message: You said yes
+          target:  '{{ device }}'
+    default:
+    - service: notify.alexa_media
+      data:
+        message: Oops, this should never happen. Check your scripts!
+        target: '{{ device }}'
 ```
-
-Use the *Developer Tools* to reload *AUTOMATIONS*.
+* Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
+* Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 ## Finally
 
