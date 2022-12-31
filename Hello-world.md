@@ -91,7 +91,7 @@ The main take away are the two paths to access the data of your response. Consid
 
 ### When things go wrong
 
-The user may not act as we expected him to do. This little `hello world` example is not prepared for the real world. Instead of the response types `ResponseYes` or `ResponseNo` we may also receive a response of the type `ResponseString` with the content `new york` or anything else.
+The user may not act as we expected him to do. Still our little `hello world` example is not prepared for the real world. Instead of the response types `ResponseYes` or `ResponseNo` we may also receive a response of the type `ResponseString` with the content `new york` or anything else.
 
 <img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
 
