@@ -95,7 +95,7 @@ The user may not act as we expected him to do. Still our little `hello world` ex
 
 <img width="515" alt="Screenshot showing an unexpected response" src="https://user-images.githubusercontent.com/1227339/210111809-a8b7869c-7434-4517-b75f-ab3da72d6dea.png">
 
-There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to only listen to the expected response types. 
+There are multiple approaches to solve this. You may even rework the interaction model of the Alexa skill. The most simple solution is to filter the expected response types. 
 
 ## Final version
 
