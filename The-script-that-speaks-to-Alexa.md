@@ -30,3 +30,5 @@ script:
         target:
           entity_id: "{{ alexa_device }}"
 ```
+
+Head to the next step: [Hello world](./Hello-World)
