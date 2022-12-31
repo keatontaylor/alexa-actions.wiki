@@ -1,4 +1,4 @@
-# Welcome Alexa Actionable Notifications
+# Welcome to Alexa Actionable Notifications
 
 ***
 
