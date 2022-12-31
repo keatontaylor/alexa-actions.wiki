@@ -6,7 +6,7 @@ This might mean that for whatever reason that Amazon's authentication servers ca
 
 ### Alexa cannot find your skill
 
-* Make sure the language setting of the skill matches the language settings of your targeted device. (Language settings can be done in the Alexa app for each Echo device.)
+* Make sure the language of the skill matches the language settings of your targeted device. (Language settings can be done in the Alexa App for each Echo device.)
 
 ![Screenshot 2022-12-31 at 14 31 17](https://user-images.githubusercontent.com/1227339/210138622-82c0e89d-041b-4bea-80cd-50a1adf03080.png)
 
