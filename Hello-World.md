@@ -24,7 +24,7 @@ input_text:
     name: hello world response
 ```
 
-Use the `Developer Tools` to reload *INPUT BUTTONS* and *INPUT TEXTS*.
+Use the *Developer Tools* to reload *INPUT BUTTONS* and *INPUT TEXTS*.
 
 ## Setting up the dashboard
 
@@ -89,7 +89,7 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
       entity_id: input_text.hello_world_response
 ```
 
-Use the `Developer Tools` to reload the automations.
+Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 The main take away are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
@@ -143,7 +143,7 @@ Let's extend the script accordingly. We specify two different events. Each one m
       entity_id: input_text.hello_world_response
 ```
 
-Use the `Developer Tools` to reload the automations.
+Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 ## Finally
 
