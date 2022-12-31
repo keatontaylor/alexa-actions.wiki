@@ -18,4 +18,4 @@ input_text:
 
 Use the `Developer Tools` to reload the configuration.
 
-Head to the next step: [Creating the custom Alexa Skill](./Creating-The-Custom-Skill)
+Head to the next step: [The Skill - Alexa talking to Home Assistant](./The-Skill---Alexa-talking-to-Home-Assistant)
