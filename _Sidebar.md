@@ -2,7 +2,7 @@
   * [Initial Home Assistant Config](./Initial-Home-Assistant-Config)
   * [Alexa Talking to Home Assistant (The Skill)](./Alexa-Talking-to-Home-Assistant-(The-Skill))
   * [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
-  * [Hello world](./Hello-world)
+  * [Hello World](./Hello-World)
   * [Examples](./Examples)
   * [Advanced Features](./AdvancedFeatures)
   * [FAQ](./FAQ)
