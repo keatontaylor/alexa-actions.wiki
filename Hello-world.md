@@ -99,7 +99,7 @@ There are multiple approaches to solve this. You may even rework the interaction
 
 ## Final version
 
-Let's extend the script accordingly. We specify two different events. Each one filters one dedicated event response type. All other event types are just ignored.
+Let's extend the script accordingly. We specify two different events. Each one matches one dedicated event response type. All other event types are just ignored.
 
 ```
 - id: '1672413097885'
