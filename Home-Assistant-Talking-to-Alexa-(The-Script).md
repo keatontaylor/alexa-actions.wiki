@@ -37,4 +37,8 @@ script:
 
 Use the `Developer Tools` to reload scripts.
 
+***
+
 Head to the next step: [Hello World](./Hello-World)
+
+***
