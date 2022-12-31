@@ -119,7 +119,7 @@ Let's extend the script accordingly. We specify two different events. Each one m
 
 ### Action switching
 
-We apply a `choose` switch between different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
+We apply a `choose` switch to switch between different actions depending upon the response type. This kind of duplicates the filtering (and we may go with one of the two options, only). For this reason the `default` action should never be reached.
 
 ### Sending spoken response
 
