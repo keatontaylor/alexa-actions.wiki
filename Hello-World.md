@@ -10,7 +10,9 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 ## Setting up the inputs
 
-To `/config/configuration.yaml` we add a button for to trigger the question and two text fields to display the response:
+To `/config/configuration.yaml` we add a button for to trigger the question and two text fields to display the response.
+
+* Translate `Yes or no?` to your language.
 
 ```
 input_button:
