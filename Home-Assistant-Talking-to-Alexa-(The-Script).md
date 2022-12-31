@@ -4,7 +4,7 @@ You have [created a Custom Skill](./Alexa-Talking-to-Home-Assistant-(The-Skill))
 
 ![Screenshot of the skills overview with the copy skill ID button](https://user-images.githubusercontent.com/1227339/210135148-1481bdd4-3d45-448a-976e-ddd6684cb1df.png)
 
-# Talking to the skill
+# Install and load the script
 
 The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
