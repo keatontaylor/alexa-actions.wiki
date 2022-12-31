@@ -8,6 +8,8 @@ This might mean that for whatever reason that Amazon's authentication servers ca
 
 * Make sure the language setting of the skill matches the language settings of your home.
 
+![Screenshot 2022-12-31 at 14 31 17](https://user-images.githubusercontent.com/1227339/210138622-82c0e89d-041b-4bea-80cd-50a1adf03080.png)
+
 * Ensure that the invocation name under intents has been changed from `change me` to anything you want to use. 
 
 ![Screenshot 2022-12-31 at 14 31 45](https://user-images.githubusercontent.com/1227339/210138569-6b1569d1-f959-4083-99c9-dd5a9899f7e8.png)
