@@ -1,6 +1,6 @@
 # Prerequisite
 
-The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
+The script [`activate_alexa_actionable_notification`](./Home-Assistant-Talking-to-Alexa-(The-Script)) is installed and the system is well configured.
 
 You have the ID of your media player at hand (i.e. an Echo device) to set into `media_player.<YOUR MEDIA PLAYER>` within the following templates. You find it within the entities.
 
