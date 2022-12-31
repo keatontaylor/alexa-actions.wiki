@@ -2,6 +2,10 @@
 
 The script [`activate_alexa_actionable_notification`](./The-script-that-speaks-to-Alexa) is installed and the system is well configured.
 
+You have the ID of your media player at hand (i.e. an Echo device) to set into `media_player.<YOUR MEDIA PLAYER>` within the following templates. You find it within the entities.
+
+<img width="759" alt="Screenshot of a search for media players" src="https://user-images.githubusercontent.com/1227339/210134432-4a2335d0-656e-4a38-bd3e-ce12b2d4fc71.png">
+
 # Home Assistant Native Style
 
 ## Setting up the inputs
