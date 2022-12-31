@@ -103,4 +103,4 @@ reload configuration or, better, restart ha.
 
 Then just say "Alexa, open custom actions" If all went according to plan, you should hear Alexa say "This is a test of the alexa actions custom skill. Did it work?" 
 
-Head to the next step: [The script that speaks to Alexa](./The-script-that-speaks-to-Alexa)
+Head to the next step: [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
