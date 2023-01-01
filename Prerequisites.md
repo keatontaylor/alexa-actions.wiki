@@ -10,12 +10,6 @@ Alexa Actionable Notifications make use of the [Alexa Media Player](https://gith
 
 ![Screenshot of Alexa Media Player inside HACS](https://user-images.githubusercontent.com/1227339/210148689-e7ac79d0-7770-4727-a559-6a63918a0054.png)
 
-# Find your *locale code*
-
-The following languages are [currently supported](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) by the Alexa developer console. In doubt open the Alexa App and check out the language settings of the echo device you are targeting.
-
-![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
-
 # Accessibility from outside
 
 The Alexa skill needs access to your Home Assistant. There are different approaches to do this, including the services of Nabucasa, Cloudflare, Duckdns and Let’s Encrypt. Please use search machines to figure out your personal solution.
@@ -25,6 +19,12 @@ If you choose the [Duckdns addon](https://github.com/home-assistant/addons/tree/
 <img width="510" alt="Screenshot of Duckdns addon" src="https://user-images.githubusercontent.com/1227339/210167552-261d8771-05ec-4f1b-8457-fa1cbf57d32f.png">
 
 <img width="451" alt="Screenshot of NGINX add" src="https://user-images.githubusercontent.com/1227339/210167551-a218e7cf-260f-4939-a4c5-127bf68343c9.png">
+
+# Find your *locale code*
+
+The following languages are [currently supported](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) by the Alexa developer console. In doubt open the Alexa App and check out the language settings of the echo device you are targeting.
+
+![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
 
 ***
 
