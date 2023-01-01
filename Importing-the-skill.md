@@ -127,11 +127,21 @@ Click the "Save Model" button at the top.
 
 Head over to _**Build > CUSTOM > Interaction Model > JSON Editor**_. Check that your invocation name has been set. This is the file that holds all the code of your interaction model and you can edit it in this central place. All parts of the graphical user interface of the interaction model are writing to it.
 
+<img width="578" alt="Screenshot of the JSON Editor" src="https://user-images.githubusercontent.com/1227339/210175334-f4cd412e-c537-4d97-83f8-d0adb00674df.png">
+
 ***
 
 Click the "Build Model" button at the top.
 
 ***
+
+### Checking Success
+
+After a little while building of the model has been finished. We now can test, that it is addressable. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
+
+<img width="543" alt="Screenshot of skill invocation within the Alexa Simulator" src="https://user-images.githubusercontent.com/1227339/210175049-4b9d75ec-a018-4052-8cc9-b30037559744.png">
+
+It should complain about the answer of the skill. That proves that the skill is addressable. It still does not work, because the code has not been configured yet. If it doesn't relate to the skill at all, it is not addressable and you have to check your setup.
 
 ## Configuring the Python Code
 
