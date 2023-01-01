@@ -1,7 +1,3 @@
-# Warning: 
-
-Work in progress. Don't link to it yet.
-
 # Prerequisites
 
 You did follow along the [previous steps](./Initial-Home-Assistant-Config).
@@ -155,7 +151,7 @@ In case you don't possess a valid certificate, you may want to set `VERIFY_SSL` 
 
 Create a long lived token within Home Assistant and insert it into the `TOKEN` variable. 
 
-Let the token variable empty, if you want to use account linking. Find account under _**BUILD > TOOLS > Account linking**_.
+Let the token variable empty, if you want to use account linking. Find account the account linking setup under _**BUILD > TOOLS > Account linking**_.
 
 ***
 
@@ -171,3 +167,8 @@ After a little while deployment of the model has been finished. We now test, tha
 
 We now should get a response speaking the content `input_text.alexa_actionable_notification`, that we did setup. The Skill did successfully connect to the Home Assistant system. If it didn't you have to check your setup.
 
+***
+
+Head to the next step: [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
+
+***
