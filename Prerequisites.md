@@ -16,6 +16,16 @@ The following languages are [currently supported](https://developer.amazon.com/e
 
 ![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
 
+# Accessibility from outside
+
+The Alexa skill needs access to your Home Assistant. There are different approaches to do this, including the services of Nabucasa, Cloudflare, Duckdns and Let’s Encrypt. Please use search machines to figure out your personal solution.
+
+If you choose the [Duckdns addon](https://github.com/home-assistant/addons/tree/master/duckdns), consider the [NGINX proxy addon](https://github.com/home-assistant/addons/tree/master/nginx_proxy) to separate external HTTPS from internal HTTP.
+
+<img width="510" alt="Screenshot of Duckdns addon" src="https://user-images.githubusercontent.com/1227339/210167552-261d8771-05ec-4f1b-8457-fa1cbf57d32f.png">
+
+<img width="451" alt="Screenshot of NGINX add" src="https://user-images.githubusercontent.com/1227339/210167551-a218e7cf-260f-4939-a4c5-127bf68343c9.png">
+
 ***
 
 Head to the next step: [Initial Config](./Initial-Home-Assistant-Config)
