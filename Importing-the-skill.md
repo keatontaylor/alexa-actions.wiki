@@ -35,7 +35,7 @@ Actively check if [there is already an interaction model](https://github.com/kea
 
 ***
 
-# Creating up the Skill
+# Creating the Skill
 
 Navigate to https://developer.amazon.com/alexa/console/ask and login with the same credentials you use for your Alexa devices.
 
@@ -90,5 +90,32 @@ In the "Templates" tab click the button "Import Skill" on the right hand side.
 Insert the URL of the Github repository `https://github.com/keatontaylor/alexa-actions.git` and click the "Import" button.
 
 <img width="554" alt="Screenshot of popup with URL inserted" src="https://user-images.githubusercontent.com/1227339/210173322-3ae210dc-46a8-4705-bdd4-d0e5afb5bd7b.png">
+
+Troubleshooting:
+
+Don't get confused by a bunch of messages. There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and find your new skill already listed.
+
+<img width="892" alt="Screenshot of the skills list" src="https://user-images.githubusercontent.com/1227339/210173626-df0bc56d-2c93-47d3-a03c-471aa73a30a2.png">
+
+# Configurations
+
+In the moment of writing this the import does not work as flawlessly and some finishing is still required. Open your skill if it is not open already.
+
+## Invocation Name
+
+Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice. To help Alexa to detect it, it may be a good idea to use words of your language instead of our proposal "actionable notifications". 
+
+It is not that important, because the skill is calling us, we don't call the skill by its name. Anyway you have to change it to make it testable. During testing it may be necessary to figure out, which name is working for you and you can come back here.
+
+Before:
+
+<img width="493" alt="before: change me" src="https://user-images.githubusercontent.com/1227339/210174006-9db6b268-ce34-4456-8314-a0be49f675b7.png">
+
+After:
+
+<img width="501" alt="after: actionable notifications" src="https://user-images.githubusercontent.com/1227339/210174035-64d4c5ec-fdf0-40ea-bc7d-5f3d34ca25da.png">
+
+
+
 
 
