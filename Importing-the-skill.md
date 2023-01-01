@@ -155,7 +155,7 @@ In case you don't possess a valid certificate, you may want to set `VERIFY_SSL` 
 
 Create a long lived token within Home Assistant and insert it into the `TOKEN` variable. 
 
-Keep the token empty, if you want to use account linking. Find account under _**BUILD > TOOLS > Account linking**_.
+Let the token variable empty, if you want to use account linking. Find account under _**BUILD > TOOLS > Account linking**_.
 
 ***
 
