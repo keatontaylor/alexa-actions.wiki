@@ -19,10 +19,9 @@ input_text:
 
 # Checking success 
 
-Go to _**Settings > Devices & Services > Entities**_ and search for it.
+Go to _**Developer Tools > STATES**_ and search for it.
 
-<img width="726" alt="Screenshot 2023-01-01 at 12 53 27" src="https://user-images.githubusercontent.com/1227339/210169797-323eaaf2-c6f6-4291-b05a-1553db6da5f5.png">
-
+<img width="713" alt="Screenshot of search for the entity" src="https://user-images.githubusercontent.com/1227339/210170494-7fcc6602-96ba-4544-a85e-82b311df54d7.png">
 
 ***
 
