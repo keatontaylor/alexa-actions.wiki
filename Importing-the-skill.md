@@ -101,7 +101,9 @@ Don't get confused by a bunch of messages. There are just a lot of asynchronous 
 
 In the moment of writing this the import does not work as flawlessly and some finishing is still required. Open your skill if it is not open already.
 
-## Invocation Name
+## Configuring the Interaction Model
+
+### Invocation Name
 
 Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice. To help Alexa to detect it, it may be a good idea to use words of your language instead of our proposal "actionable notifications". 
 
@@ -115,7 +117,21 @@ After:
 
 <img width="501" alt="after: actionable notifications" src="https://user-images.githubusercontent.com/1227339/210174035-64d4c5ec-fdf0-40ea-bc7d-5f3d34ca25da.png">
 
+***
 
+Click the "Save Model" button at the top.
 
+***
 
+### The JSON Editor
+
+Head over to _**Build > CUSTOM > Interaction Model > JSON Editor**_. Check that your invocation name has been set. This is the file that holds all the code of your interaction model and you can edit it in this central place. All parts of the graphical user interface of the interaction model are writing to it.
+
+***
+
+Click the "Build Model" button at the top.
+
+***
+
+## Configuring the Python Code
 
