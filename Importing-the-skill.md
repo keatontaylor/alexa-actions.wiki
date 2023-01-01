@@ -145,3 +145,22 @@ It should complain about the answer of the skill. That proves that the skill is 
 
 ## Configuring the Python Code
 
+It's time to connect the skill to Home Assistant. Open "Code > Skill Code > lambda > lambda_function.py".
+
+<img width="811" alt="Screenshot of the lambda function file" src="https://user-images.githubusercontent.com/1227339/210177310-7fb5a996-892e-4954-a6e2-5c7b995137c2.png">
+
+Insert the outside URL to your Home Assistant installation into the variable `HOME_ASSISTANT_URL`. Replace the example URL.
+
+In case you don't possess a valid certificate, you may want to set `VERIFY_SSL` to `False`. If you use the "Duckdns addon" with "Let's Encrypt", your certificate should be valid, though.
+
+Create a long lived token within Home Assistant and insert it into the `TOKEN` variable. 
+
+Keep the token empty, if you want to use account linking. Find account under _**BUILD > TOOLS > Account linking**_.
+
+***
+
+Click the button "Deploy" in the upper right hand corner.
+
+***
+
+
