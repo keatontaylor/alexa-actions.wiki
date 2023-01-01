@@ -26,6 +26,15 @@ The following languages are [currently supported](https://developer.amazon.com/e
 
 ![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
 
+# Know the _Developer Tools_
+
+YAML configurations have to be reloaded multiple times. They can be reloaded selectively without requiring a restart. 
+
+<img width="658" alt="Screenshot of the developer tools" src="https://user-images.githubusercontent.com/1227339/210170096-c6597e28-f0e3-4337-b7d7-17a962b8716f.png">
+
+You find the _**Developer Tools**_ within the main menu of Home Assistant. Select the _**YAML**_ tab.
+
+
 ***
 
 Head to the next step: [Initial Config](./Initial-Home-Assistant-Config)
