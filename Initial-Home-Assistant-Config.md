@@ -1,6 +1,6 @@
 # Prerequisites
 
-You did follow the previous step [Prerequisites](./Prerequisites)
+You did check [Prerequisites](./Prerequisites)
 
 # Creating the `input_text` entity
 
