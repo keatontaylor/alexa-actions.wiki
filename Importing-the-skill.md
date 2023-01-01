@@ -163,4 +163,11 @@ Click the button "Deploy" in the upper right hand corner.
 
 ***
 
+### Checking Success
+
+After a little while deployment of the model has been finished. We now test, that it can speak to our Home Assistant system. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
+
+<img width="432" alt="Screenshot of a successful connection to HA" src="https://user-images.githubusercontent.com/1227339/210187728-4447abb0-7c19-452f-9514-8123c6f12b79.png">
+
+We now should get a response speaking the content `input_text.alexa_actionable_notification`, that we did setup. The Skill did successfully connect to the Home Assistant system. If it didn't you have to check your setup.
 
