@@ -14,9 +14,15 @@ input_text:
     initial: '{"text": "This is a test of the alexa actionable notifications skill. Did it work?", "event": "actionable.skill.test"}'
 ```
 
-Translate the text to your language to get a smooth experience.
+* Translate the text to your language to get a smooth experience.
+* Use the **_Developer Tools_** to reload *INPUT TEXTS*.
 
-Use the *Developer Tools* to reload *INPUT TEXTS*.
+# Checking success 
+
+Go to _**Settings > Devices & Services > Entities**_ and search for it.
+
+<img width="726" alt="Screenshot 2023-01-01 at 12 53 27" src="https://user-images.githubusercontent.com/1227339/210169797-323eaaf2-c6f6-4291-b05a-1553db6da5f5.png">
+
 
 ***
 
