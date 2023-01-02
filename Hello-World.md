@@ -99,6 +99,8 @@ The main take away are the two paths to access the data of your response. Also o
 
 ### Successful responses for yes and no
 
+Hit `PRESS` to trigger the tests.
+
 <img width="516" alt="Screenshot of a successful yes response" src="https://user-images.githubusercontent.com/1227339/210108070-3b0fd8ac-8311-4dc9-a920-8446196ece52.png">
 
 <img width="513" alt="Screenshot of a successful no response" src="https://user-images.githubusercontent.com/1227339/210108140-2f347cc4-227b-4180-9f08-14b6c1f30741.png">
