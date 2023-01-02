@@ -98,9 +98,17 @@ The main take aways are the two paths to access the data of your response. Also 
 
 ## Testing
 
-### Successful responses for yes and no
+Hit `PRESS` to trigger the tests. Your echo device should ask you the question and receiving your answer. If you hear nothing, check your setup so far. 
 
-Hit `PRESS` to trigger the tests.
+### Troubleshooting
+
+* Is the skill listed within your Alexa App on your Smartphone?
+* Is the volume up?
+* Did you connect your device and not to a device of your wife's account?
+* Did you provide the right ID of your skill?
+* In the developer console check the Analytics of your skill. (Utterances count up with some latency.)
+
+### Successful responses for yes and no
 
 <img width="516" alt="Screenshot of a successful yes response" src="https://user-images.githubusercontent.com/1227339/210108070-3b0fd8ac-8311-4dc9-a920-8446196ece52.png">
 
