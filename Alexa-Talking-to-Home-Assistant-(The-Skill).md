@@ -87,7 +87,7 @@ Insert the URL of the Github repository `https://github.com/keatontaylor/alexa-a
 
 <img width="554" alt="Screenshot of popup with URL inserted" src="https://user-images.githubusercontent.com/1227339/210173322-3ae210dc-46a8-4705-bdd4-d0e5afb5bd7b.png">
 
-Troubleshooting:
+### Troubleshooting
 
 Don't get confused by a bunch of messages. There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and find your new skill already listed.
 
