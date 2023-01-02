@@ -102,7 +102,7 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 * Save the file.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
-The main take aways are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
+The main takeaways are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
 ## Testing
 
