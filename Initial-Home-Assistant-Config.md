@@ -1,3 +1,7 @@
+# Goals 
+
+This step installs and tests a tiny configuration required to be done first.
+
 # Prerequisites
 
 You did check [Prerequisites](./Prerequisites)
