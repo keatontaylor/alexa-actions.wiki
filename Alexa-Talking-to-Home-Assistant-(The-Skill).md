@@ -2,7 +2,7 @@
 
 * install the skill
 * configure the skill
-* test the connection
+* check the connection
 
 Don't worry, it looks more than it actually is, because we assist in details with a lot of screenshots. 
 
