@@ -1,6 +1,9 @@
 # Goals 
 
-This step installs and tests a tiny configuration required to be done first.
+A tiny configuration required to be done first.
+
+* install
+* check
 
 # Prerequisites
 
