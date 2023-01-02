@@ -10,7 +10,7 @@ Now let's do some hello world stuff. This addresses several targets at once:
 
 The script [`activate_alexa_actionable_notification`](./Home-Assistant-Talking-to-Alexa-(The-Script)) is installed and the system is well configured.
 
-You have the ID of your media player at hand (i.e. an Echo device) to set into `media_player.<YOUR MEDIA PLAYER>` within the following templates. In doubt go to _**Developer Tools > STATES**_ and search for it.
+You have the ID of your media player at hand (i.e. an Echo device) to set into `media_player.<Your Media Player>` within the following templates. In doubt go to _**Developer Tools > STATES**_ and search for it.
 
 <img width="536" alt="Screenshot of a search for media players" src="https://user-images.githubusercontent.com/1227339/210237728-f59aca47-1ef4-43b4-81b1-05b94984c67b.png">
 
@@ -67,10 +67,10 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
     data:
       text: Yes or no?
       event_id: hello_world
-      alexa_device: media_player.<YOUR MEDIA PLAYER>
+      alexa_device: media_player.<Your Media Player>
 ```
 
-* Set `alexa_device` to the ID of `<YOUR MEDIA PLAYER>`.
+* Set `alexa_device` to the ID of `<Your Media Player>`.
 * Translate `Yes or no?` to match the *yes* and *no* *intents* of the interaction model of your Alexa skill. 
 
 ### Receiving the response
@@ -103,18 +103,6 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 The main take aways are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
-
-## Checking Success
-
-Hit `PRESS` to trigger the tests. Your echo device should ask you the question and receiving your answer. If you hear nothing, check your setup so far. 
-
-### Troubleshooting
-
-* Is the skill listed within your Alexa App on your Smartphone?
-* Is the volume up?
-* Did you connect your device and not to a device of your wife's or husband's account?
-* Did you provide the right ID of your skill?
-* In the developer console check the Analytics of your skill. (Utterances count up with some latency.)
 
 ## Testing
 
@@ -163,7 +151,7 @@ We do this by sending notifications via the Alexa Media Player.
   variables:
     response_type: '{{ trigger.event.data.event_response_type }}'
     response: '{{ trigger.event.data.event_response }}'
-    device: media_player.<YOUR MEDIA PLAYER>
+    device: media_player.<Your Media Player>
   action:
   - service: input_text.set_value
     data:
@@ -195,7 +183,7 @@ We do this by sending notifications via the Alexa Media Player.
         target: '{{ device }}'
 ```
 
-* Update the `device` variable with the ID of `<YOUR MEDIA PLAYER>`.
+* Update the `device` variable with the ID of `<Your Media Player>`.
 * Do translations.
 * Save the file.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
