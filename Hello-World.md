@@ -3,7 +3,7 @@
 Now let's do some hello world stuff. This addresses several targets at once:
 
 * We need a minimal setup, to do some end-to-end testing.
-* We get the basic ideas how to run a minimal case.
+* We figure out how to run a minimal case.
 * We address some additional requirements of real world applications.
 
 # Prerequisites
