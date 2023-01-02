@@ -1,4 +1,10 @@
-# Amazon Account
+# Goals
+
+This step summarises the requirements to use *Alexa Actionable Notifications*. I will save you a lot of time and frustration to know them in advance.
+
+# Prerequisites
+
+## Amazon Account
 
 Your echo devices are connected to your Amazon account. You can login to the [developer console for Alexa skills](https://developer.amazon.com/alexa/console/ask). 
 
@@ -10,13 +16,13 @@ Your echo devices are connected to your Amazon account. You can login to the [de
 
 Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account. (And they still call this dumb devices smart.)
 
-# Alexa Media Player
+## Alexa Media Player
 
 Alexa Actionable Notifications make use of the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component. Install it via [HACS](https://hacs.xyz). Make sure it is up and running. Get acquainted to the usage before going on.
 
 ![Screenshot of Alexa Media Player inside HACS](https://user-images.githubusercontent.com/1227339/210148689-e7ac79d0-7770-4727-a559-6a63918a0054.png)
 
-# Accessibility from outside
+## Accessibility from outside
 
 The Alexa skill needs access to your Home Assistant. There are different approaches to do this, including the services of Nabucasa, Cloudflare, Duckdns and Let’s Encrypt. Please use search machines to figure out your personal solution.
 
@@ -26,13 +32,13 @@ If you choose the [Duckdns addon](https://github.com/home-assistant/addons/tree/
 
 <img width="451" alt="Screenshot of NGINX add" src="https://user-images.githubusercontent.com/1227339/210167551-a218e7cf-260f-4939-a4c5-127bf68343c9.png">
 
-# Find your *locale code*
+## Find your *locale code*
 
 The following languages are [currently supported](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) by the Alexa developer console. In doubt open the Alexa App and check out the language settings of the echo device you are targeting.
 
 ![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
 
-# Know the _Developer Tools_
+## Know the _Developer Tools_
 
 YAML configurations have to be reloaded multiple times. They can be reloaded selectively without requiring a restart. 
 
