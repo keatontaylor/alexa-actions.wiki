@@ -188,12 +188,17 @@ We do this by sending notifications via the Alexa Media Player.
 ```
 
 * Update the `device` variable with the ID of `<YOUR MEDIA PLAYER>`.
+* Do translations.
 * Save the file.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
+## Improve it yourself
+
+The best user experience may be to get a spoken warning, when things go wrong. This does strongly depend upon your use case. To do so you could go without event filtering while using the default action to deal with unexpected responses.
+
 ## Finally
 
-Automations for responses tend to become complex quite quickly. We may want to use multiple automations instead, one per action.
+Automations for responses tend to become complex quite quickly. You may want to use multiple automations instead, one per action. We will take this approach for *Hello world in Node Red style*.
 
 Obviously `hello_world` is not a very distinctive namespace. It is used for educational purposes only. You should choose a smarter system of namespaces for your real word applications.
 
