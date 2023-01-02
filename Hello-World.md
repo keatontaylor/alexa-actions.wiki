@@ -96,7 +96,7 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 
 The main take aways are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
-## Testing
+## Checking Success
 
 Hit `PRESS` to trigger the tests. Your echo device should ask you the question and receiving your answer. If you hear nothing, check your setup so far. 
 
@@ -104,9 +104,11 @@ Hit `PRESS` to trigger the tests. Your echo device should ask you the question a
 
 * Is the skill listed within your Alexa App on your Smartphone?
 * Is the volume up?
-* Did you connect your device and not to a device of your wife's account?
+* Did you connect your device and not to a device of your wife's or husband's account?
 * Did you provide the right ID of your skill?
 * In the developer console check the Analytics of your skill. (Utterances count up with some latency.)
+
+## Testing
 
 ### Successful responses for yes and no
 
