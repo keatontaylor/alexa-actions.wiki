@@ -1,8 +1,12 @@
 # Amazon Account
 
-Your echo devices are connected to your Amazon account. You can login to the [developer console for Alexa skills](https://developer.amazon.com/alexa/console/ask). You don't need an AWS developer account, as long as your skill doesn't exceed the range of typical personal usage of AWS resources.
+Your echo devices are connected to your Amazon account. You can login to the [developer console for Alexa skills](https://developer.amazon.com/alexa/console/ask). 
 
 ![Screenshot of ask account](https://user-images.githubusercontent.com/1227339/210148588-01492491-99a0-4cf2-872a-a3bfa9c826a9.png)
+
+[You don't need to register for an AWS developer account](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/alexa-hosted-skills-personal-aws.html), as long as your skill doesn't exceed [the limits of typical personal usage of AWS resources.](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/usage-limits.html).
+
+![Screenshot 2023-01-02 at 12 11 51](https://user-images.githubusercontent.com/1227339/210223812-7ea406ca-d682-4cf4-8771-dea734ece357.png)
 
 Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account.
 
