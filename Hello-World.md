@@ -24,9 +24,9 @@ input_text:
     name: hello world response
 ```
 
-Translate `Yes or no?` to your language.
-
-Use the *Developer Tools* to reload *INPUT BUTTONS* and *INPUT TEXTS*.
+* Translate `Yes or no?` to your language.
+* Save the file.
+* Use the *Developer Tools* to reload *INPUT BUTTONS* and *INPUT TEXTS*.
 
 ## Setting up the dashboard
 
@@ -91,9 +91,10 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
       entity_id: input_text.hello_world_response
 ```
 
-Use the *Developer Tools* to reload *AUTOMATIONS*.
+* Save the file.
+* Use the *Developer Tools* to reload *AUTOMATIONS*.
 
-The main take away are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
+The main take aways are the two paths to access the data of your response. Also observe how question and response are related by the `event_id`, that you can freely choose.
 
 ## Testing
 
@@ -117,7 +118,7 @@ There are multiple approaches to solve this. You may even rework the interaction
 
 ### Event filtering
 
-Let's extend the script accordingly. We specify two different events. Each one catches one response type. All other types are just ignored.
+Let's extend the script `Hello World Response` accordingly. We specify two different events. Each one catches one response type. All other types are just ignored.
 
 ### Action routing
 
@@ -177,6 +178,7 @@ We do this by sending notifications via the Alexa Media Player.
 ```
 
 * Update the `device` variable with the ID of `<YOUR MEDIA PLAYER>`.
+* Save the file.
 * Use the *Developer Tools* to reload *AUTOMATIONS*.
 
 ## Finally
