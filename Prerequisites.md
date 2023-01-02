@@ -4,6 +4,8 @@ Your echo devices are connected to your Amazon account. You can access the [deve
 
 ![Screenshot of ask account](https://user-images.githubusercontent.com/1227339/210148588-01492491-99a0-4cf2-872a-a3bfa9c826a9.png)
 
+Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account.
+
 # Alexa Media Player
 
 Alexa Actionable Notifications make use of the [Alexa Media Player](https://github.com/custom-components/alexa_media_player) custom component. Install it via [HACS](https://hacs.xyz). Make sure it is up and running. Get acquainted to the usage before going on.
