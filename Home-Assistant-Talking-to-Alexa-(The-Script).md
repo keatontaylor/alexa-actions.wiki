@@ -73,7 +73,7 @@ In **_Developer Tools > EVENTS_** listen to the event `alexa_actionable_notifica
 
 Your echo device should ask the given question and wait for your answer. You successfully reached skill and device and the answer successfully took the opposite direction.
 
-Observe how the response contains the event_id of the request. As a takeaway notice, how this is the place to debug the structure of the data within the event.
+Observe how the response contains the `event_id` of the request. As a takeaway notice, how this is the place to debug the structure of the data within the event.
 
 ## Troubleshooting
 
