@@ -1,3 +1,7 @@
+# Goals
+
+This step shows how to create and test the skill. It looks more than it actually is, because we assist in details with a lot of screenshots.
+
 # Prerequisites
 
 You did follow along the [previous steps](./Initial-Home-Assistant-Config).
