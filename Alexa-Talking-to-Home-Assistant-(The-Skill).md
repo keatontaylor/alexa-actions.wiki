@@ -1,6 +1,10 @@
 # Goals
 
-This step shows how to create and test the skill. It looks more than it actually is, because we assist in details with a lot of screenshots.
+* install the skill
+* configure the skill
+* test the connection
+
+Don't worry, it looks more than it actually is, because we assist in details with a lot of screenshots. 
 
 # Prerequisites
 
