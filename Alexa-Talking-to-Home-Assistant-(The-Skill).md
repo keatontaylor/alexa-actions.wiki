@@ -95,7 +95,7 @@ Don't get confused by a bunch of messages. There are just a lot of asynchronous 
 
 # Configurations
 
-In the moment of writing this the import does not work as flawlessly and some finishing is still required. Open your skill if it is not open already.
+In the moment of writing this the import does not work as flawlessly and some finishing is still required. Open your new skill if it is not open already.
 
 ## Configuring the Interaction Model
 
