@@ -1,6 +1,6 @@
 # Amazon Account
 
-Your echo devices are connected to your Amazon account. You can access the [developer console for Alexa skills](https://developer.amazon.com/alexa/console/ask). You don't need an AWS developer account, as long as your skill doesn't exceed the range of typical personal usage of AWS resources.
+Your echo devices are connected to your Amazon account. You can login to the [developer console for Alexa skills](https://developer.amazon.com/alexa/console/ask). You don't need an AWS developer account, as long as your skill doesn't exceed the range of typical personal usage of AWS resources.
 
 ![Screenshot of ask account](https://user-images.githubusercontent.com/1227339/210148588-01492491-99a0-4cf2-872a-a3bfa9c826a9.png)
 
