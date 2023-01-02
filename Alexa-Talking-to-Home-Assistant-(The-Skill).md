@@ -101,6 +101,8 @@ In the moment of writing this the import does not work as flawlessly and some fi
 
 ### Invocation Name
 
+<img width="461" alt="Screenshot of skill invocation name in the checklist" src="https://user-images.githubusercontent.com/1227339/210235635-47deafdd-5538-4a04-9707-cf7c6be282f3.png">
+
 Follow the menu to the "Skill Invocation Name". It has unfortunately been set to "change me" during the import. Set it to an invocation name of your choice. To help Alexa to detect it, it may be a good idea to use words of your language instead of our proposal "actionable notifications". 
 
 It is not that important, because the skill is calling us, we don't call the skill by its name. Anyway you have to change it to make it testable. During testing it may be necessary to figure out, which name is working for you and you can come back here.
@@ -151,7 +153,7 @@ In case you don't possess a valid certificate, you may want to set `VERIFY_SSL` 
 
 Create a long lived token within Home Assistant and insert it into the `TOKEN` variable. 
 
-Let the token variable empty, if you want to use account linking. Find account the account linking setup under _**BUILD > TOOLS > Account linking**_.
+Let the token variable empty, if you want to use account linking. Find account the account linking setup under _**Build > TOOLS > Account linking**_.
 
 ***
 
