@@ -36,6 +36,10 @@ activate_alexa_actionable_notification:
 
 Use the *Developer Tools* to reload *SCRIPTS*.
 
+# Checking success
+
+To do end-to-end testing, we need a minimal application. This is covered by the hello world application in the next step.
+
 ***
 
 Head to the next step: [Hello World](./Hello-World)
