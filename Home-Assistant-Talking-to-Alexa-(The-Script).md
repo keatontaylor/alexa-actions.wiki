@@ -48,7 +48,7 @@ Use the *Developer Tools* to reload *SCRIPTS*.
 
 # Checking success
 
-## Roundtripping
+## Round-tripping
 
 Open two windows of the _**Developer Tools**_ side by side, one for the request, one for the response.
 
