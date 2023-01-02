@@ -48,25 +48,36 @@ Use the *Developer Tools* to reload *SCRIPTS*.
 
 # Checking success
 
-## Talking to Alexa
+## Roundtripping
 
-Go to **_Developer Tools > SERVICES > GO TO YAML MODE_** and enter:
+Open two windows of the _**Developer Tools**_ side by side, one for the request, one for the response.
+
+In **_Developer Tools > SERVICES > GO TO YAML MODE_** enter:
 
 ```
 service: script.activate_alexa_actionable_notification
 data:
-  text: This is a test
+  text: Yes or no?
+  event_id: alexa_actionable_notification_test
   alexa_device: media_player.<Your Media Player>
 ```
 
 * Do translations.
 * Insert your media Player ID.
 
-<img width="563" alt="Screenshot 2023-01-02 at 17 03 31" src="https://user-images.githubusercontent.com/1227339/210255274-40745e6a-150c-4722-abb4-48438ec12650.png">
+In **_Developer Tools > EVENTS_** listen to the event `alexa_actionable_notification`. Hit the `CALL SERVICE` button. 
 
-Hit the `CALL SERVICE` button. Your echo device should speak the given sentence to you. You successfully reached skill and device. If you hear nothing, check your setup so far.
+<img width="629" alt="Screenshot of request" src="https://user-images.githubusercontent.com/1227339/210271153-021c6056-73ae-441c-8672-6aed33811d95.png">
 
-### Troubleshooting
+<img width="611" alt="Screenshot of response" src="https://user-images.githubusercontent.com/1227339/210271400-8d0b975d-f051-4eb3-86b4-ffc511e7b2ce.png">
+
+Your echo device should ask the given question and wait for your answer. You successfully reached skill and device and the answer successfully took the opposite direction.
+
+Observe how the response contains the event_id of the request. As a takeaway notice, how this is the place to debug the structure of the data within the event.
+
+## Troubleshooting
+
+If you hear nothing or you don't receive the expected response, check your setup.
 
 * Is the skill listed within your Alexa App on your Smartphone?
 * Is the volume up?
@@ -74,9 +85,9 @@ Hit the `CALL SERVICE` button. Your echo device should speak the given sentence 
 * Did you provide the right ID of your skill?
 * In the developer console check the Analytics of your skill. (Utterances count up with some latency.)
 
-## Receiving the event
+## End-to-end testing
 
-We didn't sent an `event_id` on purpose, not to make the Echo device waiting for an answer. To do end-to-end testing, we need a minimal application, that can also receive the event. This is covered by the hello world application in the next step.
+We already got close to end-to-end testing. To do real world end-to-end testing, we need a minimal application to run. This is covered by the hello world application in the next step.
 
 ***
 
