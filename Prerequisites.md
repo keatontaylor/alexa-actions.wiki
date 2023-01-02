@@ -1,6 +1,6 @@
 # Goals
 
-This step summarises the requirements to use *Alexa Actionable Notifications*. The goal is to give you best orientation and to save you a lot of time by this.
+This step summarises the requirements to use *Alexa Actionable Notifications*. The goal is to give you best orientation and to save you a lot of time by this, while not letting you to walk in the dark.
 
 # Prerequisites
 
