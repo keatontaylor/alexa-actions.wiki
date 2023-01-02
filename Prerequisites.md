@@ -8,7 +8,7 @@ Your echo devices are connected to your Amazon account. You can login to the [de
 
 ![Screenshot 2023-01-02 at 12 11 51](https://user-images.githubusercontent.com/1227339/210223812-7ea406ca-d682-4cf4-8771-dea734ece357.png)
 
-Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account.
+Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account. (And they still call this dumb devices smart.)
 
 # Alexa Media Player
 
