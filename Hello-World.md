@@ -1,3 +1,11 @@
+# Goals
+
+Now let's do some hello world stuff. This addresses several targets at once:
+
+* We need a minimal setup, to do some end-to-end testing.
+* We get the basic ideas how to run a minimal case.
+* We address some additional requirements of real world applications.
+
 # Prerequisites
 
 The script [`activate_alexa_actionable_notification`](./Home-Assistant-Talking-to-Alexa-(The-Script)) is installed and the system is well configured.
