@@ -1,10 +1,10 @@
 # Goals
 
-* install the skill
+* import the skill
 * configure the skill
 * check the connection
 
-Don't worry, it looks more than it actually is, because we assist in details with a lot of screenshots. 
+You will use an automatic import directly from GitHub. We assist in details with a lot of screenshots. 
 
 # Prerequisites
 
