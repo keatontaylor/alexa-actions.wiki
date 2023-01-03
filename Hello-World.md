@@ -206,7 +206,7 @@ TODO
 
 # Well Done
 
-The step-by-step tutorial is ending here. We hope you had a good experience. If you discovered something faulty or missing, don't hesitate to improve the wiki or create an issue ticket.
+The step-by-step tutorial is ending here. We hope you had a good experience. If you discovered something faulty or missing, don't hesitate to improve the wiki or to create an issue ticket.
 
 ***
 
