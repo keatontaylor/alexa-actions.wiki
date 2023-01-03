@@ -18,7 +18,7 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
-```
+```yaml
 activate_alexa_actionable_notification:
   description: 'Activates an actionable notification on a specific echo device'
   fields:
@@ -54,7 +54,7 @@ Open two windows of the _**Developer Tools**_ side by side, one for the request,
 
 In **_Developer Tools > SERVICES > GO TO YAML MODE_** enter:
 
-```
+```yaml
 service: script.activate_alexa_actionable_notification
 data:
   text: Yes or no?
