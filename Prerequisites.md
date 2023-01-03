@@ -1,6 +1,6 @@
 # Goals
 
-This step summarises the requirements to use *Alexa Actionable Notifications*. The goal is to give you best orientation and to save you a lot of time. You don't walk alone.
+This step summarizes the requirements for using Alexa Actionable Notifications. The goal is to give you the best orientation and save you a lot of time. You don't walk alone.
 
 # Prerequisites
 
@@ -14,7 +14,7 @@ Your echo devices are connected to your Amazon account. You can login to the [de
 
 ![Screenshot 2023-01-02 at 12 11 51](https://user-images.githubusercontent.com/1227339/210223812-7ea406ca-d682-4cf4-8771-dea734ece357.png)
 
-Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same rooms skill and devices have to belong to the same account. (And they still call this dumb devices smart.)
+Note: You can't install into your account and speak to a device connected to your wife's account or vice versa. Even within the same room, the skill and devices have to belong to the same account. (And they still call these dumb devices smart.)
 
 ## Alexa Media Player
 
@@ -24,7 +24,7 @@ Alexa Actionable Notifications make use of the [Alexa Media Player](https://gith
 
 ## Accessibility from outside
 
-The Alexa skill needs access to your Home Assistant. There are different approaches to do this, including the services of Nabucasa, Cloudflare, Duckdns and Let’s Encrypt. Please use search machines to figure out your personal solution.
+The Alexa skill needs access to your Home Assistant. There are different approaches to this, including the services of Nabucasa, Cloudflare, Duckdns, and Let’s Encrypt. Please use search machines to figure out your unique solution.
 
 If you choose the [Duckdns addon](https://github.com/home-assistant/addons/tree/master/duckdns), consider the [NGINX proxy addon](https://github.com/home-assistant/addons/tree/master/nginx_proxy) to separate external HTTPS from internal HTTP.
 
@@ -34,7 +34,7 @@ If you choose the [Duckdns addon](https://github.com/home-assistant/addons/tree/
 
 ## Find your *locale code*
 
-The following languages are [currently supported](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) by the Alexa developer console. In doubt open the Alexa App and check out the language settings of the echo device you are targeting.
+The following languages are [currently supported](https://developer.amazon.com/en-US/docs/alexa/custom-skills/develop-skills-in-multiple-languages.html) by the Alexa developer console. In doubt, open the Alexa App and check out the language settings of your target echo device.
 
 ![Screenshot 2022-12-31 at 16 27 14](https://user-images.githubusercontent.com/1227339/210145247-4f173cdd-c4d0-4e9a-9381-d95a91446605.png)
 
