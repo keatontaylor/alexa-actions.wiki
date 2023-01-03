@@ -7,7 +7,7 @@ A tiny configuration required to be done first.
 
 # Prerequisites
 
-You know the general [Prerequisites](./Prerequisites).
+You know the general [Prerequisites (step 1)](./Prerequisites).
 
 # Creating the `input_text` entity
 
