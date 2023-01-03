@@ -49,6 +49,6 @@ You find the _**Developer Tools**_ within the main menu of Home Assistant. Selec
 
 ***
 
-Head to the next step: [Initial Config](./Initial-Home-Assistant-Configuration)
+Head to the next step: [Initial Configration](./Initial-Home-Assistant-Configuration)
 
 ***
