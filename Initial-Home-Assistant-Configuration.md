@@ -2,7 +2,7 @@
 
 A tiny configuration required to be done first.
 
-* install
+* edit
 * check
 
 # Prerequisites
