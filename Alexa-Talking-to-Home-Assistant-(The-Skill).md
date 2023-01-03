@@ -13,8 +13,8 @@ You did follow along the [previous steps](./Initial-Home-Assistant-Configuration
 * Your Amazon developer Account is set up.
 * The HACS Alexa Media Player integration is up and running.
 * Your Home Assistant system is accessible from outside and you know the URL.
-* You decided for a a language aka the local code of Alexa.
-* You installed and loaded `input_text.alexa_actionable_notification`.
+* You decided for a language aka the local code of Alexa.
+* You created and loaded `input_text.alexa_actionable_notification`.
 
 ## Token
 
