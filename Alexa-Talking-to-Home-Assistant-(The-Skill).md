@@ -8,7 +8,7 @@ You will use an automatic import directly from GitHub. Screenshots show it step 
 
 # Prerequisites
 
-You did follow along the [previous steps](./Initial-Home-Assistant-Config).
+You did follow along the [previous steps](./Initial-Home-Assistant-Configuration).
 
 * Your Amazon developer Account is set up.
 * The HACS Alexa Media Player integration is up and running.
