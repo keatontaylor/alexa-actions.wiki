@@ -68,6 +68,8 @@ Follow these steps in order for best results.
 *  [Advanced Features](./AdvancedFeatures)
 *  [FAQ](./FAQ)
 
-# Video Guide
+# Video Guides
 
 You also find a video guide in german here: https://youtu.be/jNNl-qMUdfo
+
+Search on Youtube for "alexa actionable notifications" to find a lot more.
