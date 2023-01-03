@@ -13,7 +13,7 @@ You know the general [Prerequisites (step 1)](./Prerequisites).
 
 Make sure to install it i.e. into `/config/configuration.yaml`. 
 
-```
+```yaml
 input_text:
   alexa_actionable_notification:
     name: Alexa Actionable Notification Holder
