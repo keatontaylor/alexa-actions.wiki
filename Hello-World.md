@@ -208,6 +208,8 @@ This is how the initial `hello world` (without event filtering and action routin
 
 # Well Done
 
+Congratulations, you brought Alexa Actionable Notifications to life. You are prepared to make your home a real smart home.
+
 The step-by-step tutorial is ending here. We hope you had a good experience. If you discovered something faulty or missing, don't hesitate to improve the wiki or to create an issue ticket.
 
 ***
