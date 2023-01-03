@@ -204,9 +204,16 @@ Obviously `hello_world` is not a very distinctive namespace. It is used for educ
 
 TODO
 
+# Well Done
+
+The step-by-step tutorial is ending here. We hope you had a good experience. If you discovered something faulty or missing, don't hesitate to improve the wiki or create an issue ticket.
 
 ***
 
-Head to the next step: [Examples](./Examples)
+Further reading:
+
+* See some examples of real word applications: [Examples](./Examples)
+* Discover advanced features: [Advanced Features](./AdvancedFeatures)
+* Consult the FAZ: [FAQ](./FAQ)
 
 ***
