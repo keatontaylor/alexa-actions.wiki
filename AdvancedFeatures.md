@@ -27,7 +27,8 @@ A guide for adding the ability for the skill to detect who responded to it via y
 1. In that response you should see `event_person_id:` followed by amzn1.ask.person.averylongstringofnumbersandletters this is the person_id for the detected person. Repeat this for all other voices to get all the IDs. Once you have them you can use them in your YAML or NodeRed automations.
 
 ### Adding an automation
-```
+
+```yaml
 automation:
   - alias: Front door left unlocked for 5 mins
     trigger:
@@ -70,7 +71,8 @@ A guide for adding additional voice responses to the custom skill. Please ensure
 1. Click `Build Model`
 
 ### Adding an automation
-```
+
+```yaml
 automation:
   - alias: When the TV turns on, ask what you want to watch (Netflix, Hulu, YouTube) 
     trigger:
