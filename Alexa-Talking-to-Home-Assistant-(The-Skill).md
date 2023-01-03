@@ -4,7 +4,7 @@
 * configure the skill
 * check the connection
 
-You will use an automatic import directly from GitHub. We assist in details with a lot of screenshots. 
+You will use an automatic import directly from GitHub. Sscreenshots show it step by step.
 
 # Prerequisites
 
