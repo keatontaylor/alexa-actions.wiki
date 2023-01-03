@@ -62,9 +62,11 @@ Follow these steps in order for best results.
 1. [Alexa Talking to Home Assistant (The Skill)](./Alexa-Talking-to-Home-Assistant-(The-Skill))
 1. [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
 1. [Hello World](./Hello-World)
-1. [Examples](./Examples)
-1. [Advanced Features](./AdvancedFeatures)
-1. [FAQ](./FAQ)
+
+# Further Reading
+*  [Examples](./Examples)
+*  [Advanced Features](./AdvancedFeatures)
+*  [FAQ](./FAQ)
 
 # Video Guide
 
