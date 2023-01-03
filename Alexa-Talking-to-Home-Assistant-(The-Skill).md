@@ -35,7 +35,7 @@ Actively check if [there is already an interaction model](https://github.com/kea
 
 ***
 
-> If there is an interaction model available, you will be able to import it directly. If it is not, choose **en-US** aka **English (US)** during the creation of your skill and <u>NOT your own language</u>. Later on you can do the translation into your language within the _Alexa developer console_.
+> If there is an interaction model available, you will be able to import it directly. If it is not, choose en-US, aka English (US), during the creation of your skill and NOT your language. Later on, you can do the translation into your speech within the Alexa developer console.
 
 ***
 
