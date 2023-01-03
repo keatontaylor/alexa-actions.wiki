@@ -218,7 +218,7 @@ The response node is an event listener, that listens to the event type of `alexa
 
 <img width="542" alt="Screenshot of response" src="https://user-images.githubusercontent.com/1227339/210413401-485f9a5a-0dc4-4cba-bd27-8a4685d577bc.png">
 
-The debug node of the response is configured to display `ms.payload.event_response`.
+The debug node of the response is configured to display `msg.payload.event_response`.
 
 <img width="461" alt="Screenshot of response debugger" src="https://user-images.githubusercontent.com/1227339/210414286-191a4a58-614b-431c-b2f6-73b72913a8f8.png">
 
