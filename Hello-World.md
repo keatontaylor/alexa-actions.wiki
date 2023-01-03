@@ -20,7 +20,7 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 To `/config/configuration.yaml` we add a button for to trigger the question and two text fields to display the response.
 
-```
+```yaml
 input_button:
   hello_world_trigger:
     name: Yes or no?
@@ -40,7 +40,7 @@ input_text:
 
 <img width="516" alt="Screenshot displaying the inputs" src="https://user-images.githubusercontent.com/1227339/210106207-cdef0309-43a8-4808-8f4f-0666c12a3cb2.png">
 
-```
+```yaml
     cards:
       - type: entities
         title: Hello World
@@ -56,7 +56,7 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 
 ### Sending the question
 
-```
+```yaml
 - id: '1672409289559'
   alias: Hello World Question
   trigger:
@@ -75,7 +75,7 @@ We wire it all up by adding automations to `/config/automations.yaml`. We need a
 
 ### Receiving the response
 
-```
+```yaml
 - id: '1672413097885'
   alias: Hello World Response
   trigger:
@@ -136,7 +136,7 @@ We apply a `choose` switch to route to different actions depending upon the type
 
 We do this by sending notifications via the Alexa Media Player.
 
-```
+```yaml
 - id: '1672413097885'
   alias: Hello World Response
   trigger:
