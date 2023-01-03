@@ -206,6 +206,22 @@ This is how the initial `hello world` (without event filtering and action routin
 
 <img width="532" alt="Screenshot 2023-01-03 at 15 19 13" src="https://user-images.githubusercontent.com/1227339/210375536-d7042532-29a3-4a99-8271-cc5dc776aae8.png">
 
+The request node is a service call to the script you have installed. 
+
+<img width="627" alt="Screenshot of request" src="https://user-images.githubusercontent.com/1227339/210413740-44f12c75-2360-4072-a1d9-c15bae02543a.png">
+
+Node red guides you, which configuration is required to set it up.
+
+<img width="699" alt="Screenshot of help for request" src="https://user-images.githubusercontent.com/1227339/210412648-1f710fad-0e49-433b-b356-5c2c00121248.png">
+
+The response node is an event listener, that listens to the event type of `alexa_actionable_notification` and to the `event_id` you did choose.
+
+<img width="542" alt="Screenshot of response" src="https://user-images.githubusercontent.com/1227339/210413401-485f9a5a-0dc4-4cba-bd27-8a4685d577bc.png">
+
+The debug node of the response is configured to display `ms.payload.event_response`.
+
+<img width="461" alt="Screenshot of response debugger" src="https://user-images.githubusercontent.com/1227339/210414286-191a4a58-614b-431c-b2f6-73b72913a8f8.png">
+
 # Well Done
 
 Congratulations, you brought Alexa Actionable Notifications to life. You are prepared to make your home a real smart home.
