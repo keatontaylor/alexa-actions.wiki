@@ -9,7 +9,7 @@
 ![coffeemachine](https://user-images.githubusercontent.com/1227339/211049695-88d98b87-7b5e-4041-80e5-e738de1e5fd7.jpeg)
 
 
-[Bild: Volker Gröschel - Pixabay-License](https://pixabay.com/de/photos/cafe-cappuccino-kaffee-tasse-5451305/)
+[Image: Volker Gröschel - Pixabay-License](https://pixabay.com/de/photos/cafe-cappuccino-kaffee-tasse-5451305/)
 
 Alexa Actionable Notifications allow users to create dialogues and workflows using Alexa as the interface to Home Assistant. Leveraging the fantastic HACS integration [Alexa Media Player](https://github.com/custom-components/alexa_media_player/), it brings its possibilities to another level.
 
