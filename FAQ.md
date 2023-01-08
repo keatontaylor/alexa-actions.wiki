@@ -26,3 +26,10 @@ This might mean that for whatever reason that Amazon's authentication servers ca
 
 * Open your Alexa App and check that the skill has been installed.
 
+## Which version of Python is the skill running?
+
+At the moment of checking the docs: [3.7](https://developer.amazon.com/en-US/docs/alexa/hosted-skills/build-a-skill-end-to-end-using-an-alexa-hosted-skill.html#considerations)
+
+<img width="553" alt="Screenshot 2023-01-08 at 10 44 04" src="https://user-images.githubusercontent.com/1227339/211189573-a33db0b4-f733-43a4-9916-f4f53ef64bf4.png">
+
+
