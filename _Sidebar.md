@@ -1,4 +1,4 @@
-# Sidebar
+# Actionable Notifications
 
   * [Home](./Home)
 
