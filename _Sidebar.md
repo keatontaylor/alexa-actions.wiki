@@ -1,6 +1,6 @@
 # Actionable Notifications
 
-  * [Home](./Home)
+  * [Welcome](./Home)
 
 ## Getting started
 
