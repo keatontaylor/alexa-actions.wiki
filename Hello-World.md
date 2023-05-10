@@ -202,7 +202,7 @@ Obviously `hello_world` is not a very distinctive namespace. It is used for educ
 
 # Node Red Style
 
-This is how the initial `hello world` (without event filtering and action routing) would look alike in the canvas.
+This is how the initial `hello world` (without event filtering and action routing) would look like in the canvas.
 
 <img width="532" alt="Screenshot 2023-01-03 at 15 19 13" src="https://user-images.githubusercontent.com/1227339/210375536-d7042532-29a3-4a99-8271-cc5dc776aae8.png">
 
