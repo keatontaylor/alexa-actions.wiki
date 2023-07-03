@@ -18,11 +18,18 @@ input_text:
   alexa_actionable_notification:
     name: Alexa Actionable Notification Holder
     max: 255
-    initial: '{"text": "This is a test of the alexa actionable notifications skill. Did it work?", "event": "actionable.skill.test"}'
+    initial: '{"text": "This is a test of the alexa actionable notifications skill. Did it work?", "event": "actionable.skill.test", "suppress_confirmation": "false"}'
 ```
 
 * Translate the text to your language to get a smooth experience.
 * Use the **_Developer Tools_** to reload *INPUT TEXTS*.
+
+## Available options
+| Option                | Type    | Allowed Values | Description                                                    |
+|:---------------------:|:-------:|:--------------:|:--------------------------------------------------------------:|
+| text                  | string  |                | The text to be spoken by alexa                                 |
+| event                 | string  |                | The event to trigger after alexa gets a response from the user |
+| suppress_confirmation | boolean |                | If it should suppress the "Okay" after every request           |
 
 # Checking success 
 
