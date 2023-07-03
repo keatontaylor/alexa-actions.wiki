@@ -16,32 +16,36 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 # Installing the script
 
-The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
+The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/configuration.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
 ```yaml
-activate_alexa_actionable_notification:
-  description: 'Activates an actionable notification on a specific echo device'
+  activate_alexa_actionable_notification:
+  alias: activate_alexa_actionable_notification
+  description: Activates an actionable notification on a specific echo device
   fields:
     text:
-      description: 'The text you would like alexa to speak.'
+      description: The text you would like alexa to speak.
       example: 'What would you like the thermostat set to?'
     event_id:
-      description: 'Correlation ID for event responses'
+      description: Correlation ID for event responses
       example: 'ask_for_temperature'
-    alexa_device: 
-      description: 'Alexa device you want to trigger'
+    alexa_device:
+      description: Alexa device you want to trigger
       example: 'media_player.bedroom_echo'
+    suppress_confirmation:
+      description: Set true if you want to suppress 'okay' confirmation
+      example: 'true'
   sequence:
     - service: input_text.set_value
-      data:
+      data_template:
         entity_id: input_text.alexa_actionable_notification
-        value: '{"text": "{{ text }}", "event": "{{ event_id }}"}'
+        value: '{"text": "{{ text }}", "event": "{{ event_id }}", "suppress_confirmation": "{{ suppress_confirmation }}"}'
     - service: media_player.play_media
-      data:
-        media_content_type: skill
-        media_content_id: <Your Skill ID>
-      target:
+      data_template:
         entity_id: "{{ alexa_device }}"
+        media_content_type: skill
+        media_content_id:  <Your Skill ID>
+  mode: single
 ```
 
 Use the *Developer Tools* to reload *SCRIPTS*.
