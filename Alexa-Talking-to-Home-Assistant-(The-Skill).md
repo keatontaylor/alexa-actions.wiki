@@ -171,7 +171,7 @@ Click the button "Deploy" in the upper right hand corner.
 
 ### Checking Success
 
-After a little while deployment of the model has been finished. We now test, that it can speak to our Home Assistant system. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
+After a little while deployment of the model has been finished. We now test, that it can speak to our Home Assistant system. _**Open Test > Devlopment**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable notification" if the given name is "actionable notifications".
 
 <img width="432" alt="Screenshot of a successful connection to HA" src="https://user-images.githubusercontent.com/1227339/210187728-4447abb0-7c19-452f-9514-8123c6f12b79.png">
 
