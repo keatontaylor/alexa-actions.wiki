@@ -11,6 +11,24 @@ You know the general [Prerequisites (step 1)](./Prerequisites).
 
 # Creating the `input_text` entity
 
+When creating your text helper you have two choices, using the visual interface provided by home assistant or editing the `configuration.yaml` file of home assistant. Both will work, choose what you feel more comfortable with.
+
+## Visual interface
+**Note:** Using the visual interface won't allow you to set a initial value for the text helper. It shouldn't be an issue but if any issue happens you can start by looking if there is any value in the helper.
+
+Some extra details and notes:
+* Translate the text to your language to get a smooth experience.
+* Use the **_Developer Tools_** to reload *INPUT TEXTS*.
+
+With your home assistant instance open:
+* Go to `Settings`
+* Select `Devices & Services`
+* In the top navigation bar click in `Helpers`
+* Create a new text helper with the name `alexa_actionable_notification` and max length of 255
+* Save the new text helper
+* Now open the helper you just created and input the following value `{"text": "This is a test of the alexa actionable notifications skill. Did it work?", "event": "actionable.skill.test", "suppress_confirmation": "false"}`
+
+## In the `configuration.yaml` file
 Make sure to install it i.e. into `/config/configuration.yaml`. 
 
 ```yaml
@@ -20,9 +38,6 @@ input_text:
     max: 255
     initial: '{"text": "This is a test of the alexa actionable notifications skill. Did it work?", "event": "actionable.skill.test", "suppress_confirmation": "false"}'
 ```
-
-* Translate the text to your language to get a smooth experience.
-* Use the **_Developer Tools_** to reload *INPUT TEXTS*.
 
 ## Available options
 | Option                | Type    | Allowed Values | Description                                                    |
