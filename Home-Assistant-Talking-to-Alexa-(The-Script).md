@@ -16,10 +16,10 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 # Installing the script
 
-The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/configuration.yaml`. Replace `<Your Skill ID>` with your skills ID.
+The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
 ```yaml
-  activate_alexa_actionable_notification:
+activate_alexa_actionable_notification:
   alias: activate_alexa_actionable_notification
   description: Activates an actionable notification on a specific echo device
   fields:
@@ -44,7 +44,7 @@ The following steps and examples are using this script to connect to Alexa. Make
       data_template:
         entity_id: "{{ alexa_device }}"
         media_content_type: skill
-        media_content_id:  <Your Skill ID>
+        media_content_id: <Your Skill ID>
   mode: single
 ```
 
@@ -61,8 +61,8 @@ In **_Developer Tools > SERVICES > GO TO YAML MODE_** enter:
 ```yaml
 service: script.activate_alexa_actionable_notification
 data:
-  text: Yes or no?
-  event_id: alexa_actionable_notification_test
+  text: "Yes or no?"
+  event_id: "alexa_actionable_notification_test"
   alexa_device: media_player.<Your Media Player>
 ```
 
