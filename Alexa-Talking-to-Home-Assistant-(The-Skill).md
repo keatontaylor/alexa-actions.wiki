@@ -143,7 +143,7 @@ Click the "Build Model" button at the top.
 
 ### Checking Success
 
-After a little while building of the model has been finished. We now can test, that it is addressable. _**Open Test > Development**_. Within the _Alexa Simulator_ use your lange to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
+After a little while building of the model has been finished. We now can test, that it is addressable. _**Open Test > Development**_. Within the _Alexa Simulator_ use your language to open the skill with it's invocation name. In English you would type "open actionable nofications" if the given name is "actionable notifications".
 
 <img width="543" alt="Screenshot of skill invocation within the Alexa Simulator" src="https://user-images.githubusercontent.com/1227339/210175049-4b9d75ec-a018-4052-8cc9-b30037559744.png">
 
