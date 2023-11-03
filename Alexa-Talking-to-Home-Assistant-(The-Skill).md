@@ -57,7 +57,7 @@ Enter a skill name.
 
 <img width="677" alt="Screenshot of German selection" src="https://user-images.githubusercontent.com/1227339/210171925-e11983dc-403f-4797-8b4a-882d1392677c.png">
 
-The tutorial will proceed with German as an example for a language not Englisch, not US.
+The tutorial will proceed with German as an example for a language not English, not US.
 
 ***
 
