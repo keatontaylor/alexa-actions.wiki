@@ -1,8 +1,8 @@
 # Goals
 
-* import the skill
-* configure the skill
-* check the connection
+* Import the skill
+* Configure the skill
+* Check the connection
 
 You will use an automatic import directly from GitHub. Screenshots show it step by step.
 
@@ -83,19 +83,19 @@ Click the button "Next" in the upper right hand corner.
 
 ***
 
-## Templates
+## Importing the Code
 
-In the "Templates" tab click the button "Import Skill" on the right hand side.
-
-<img width="411" alt="Screenshot of button Import Skill" src="https://user-images.githubusercontent.com/1227339/210173134-955bd13b-3523-416d-b30a-ae2f885f58e6.png">
-
-***
-
-Insert the URL of the Github repository `https://github.com/keatontaylor/alexa-actions.git` and click the "Import" button.
-
-<img width="554" alt="Screenshot of popup with URL inserted" src="https://user-images.githubusercontent.com/1227339/210173322-3ae210dc-46a8-4705-bdd4-d0e5afb5bd7b.png">
+1. Go to the latest release of the skill and download the zip file called `AlexaActionsNoBinary.zip`
+2. In the alexa developer console open the code editor of the skill
+3. Click in Import Code
+4. Select the zip file you downloaded
+5. Select the lambda folder and click import. 
+   **Note: ** If you get an error saying that you're over the number of files limit, try importing partially and then repeat to import the rest.
+6. (Optional) You can unselect any folder that ends with `.dist-info`
 
 ### Troubleshooting
+
+* If you're skill doesn't work you might need to import with binaries so try again but with the zip file named `AlexaActionsWithBinary.zip`
 
 Don't get confused by a bunch of messages. There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and find your new skill already listed.
 
