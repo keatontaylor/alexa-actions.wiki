@@ -95,7 +95,7 @@ Click the button "Next" in the upper right hand corner.
 
 ### Troubleshooting
 
-* If you're skill doesn't work you might need to import with binaries so try again but with the zip file named [`AlexaActionsWithBinary`.zip](https://github.com/keatontaylor/alexa-actions/releases)
+* If you're skill doesn't work you might need to import with binaries so try again but with the zip file named [`AlexaActionsWithBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases)
 
 Don't get confused by a bunch of messages. There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and find your new skill already listed.
 
