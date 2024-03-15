@@ -90,10 +90,9 @@ Click the button "Next" in the upper right hand corner.
 3. Click `Import Code`
 4. Select the zip file you downloaded and select all files/folders
 
-**Note:**  There currently is a single session import limit of 100 files in most cases. 
- You can deselect the three folders ending in `.dist-info/` as these are not needed for the skill to function and then only one import should be needed.
+* _Note:_ There currently is a single session import limit of 100 files in most cases. You can deselect the three folders ending in `.dist-info/` as these are not needed for the skill to function and then only one import should be needed.
 
-**Alternatively:**  Select all except `isodate/` and then do a second import for just `isodate/`.
+* _Alternatively:_ Select all except `isodate/` and then do a second import for just `isodate/`.
 
 ### Troubleshooting
 
