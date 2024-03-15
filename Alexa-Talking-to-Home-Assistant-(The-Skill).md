@@ -85,12 +85,13 @@ Click the button "Next" in the upper right hand corner.
 
 ## Importing the Code
 
-1. Go to the latest release of the skill and download the zip file called [`AlexaActionsNoBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases).
-2. In the Alexa Developer Console open the Code editor of the skill.
-3. Click `Import Code`.
-4. Select the zip file you downloaded and select all files/folders.
+1. Go to the latest release of the skill and download the zip file called [`AlexaActionsNoBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases)
+2. In the Alexa Developer Console open the Code editor of the skill
+3. Click `Import Code`
+4. Select the zip file you downloaded and select all files/folders
 
-**Note:**  There currently is a single session import limit of 100 files in most cases. You can deselect the three folders ending in `.dist-info/` as these are not needed for the skill to function and then only one import should be needed.
+**Note:**  There currently is a single session import limit of 100 files in most cases. 
+ You can deselect the three folders ending in `.dist-info/` as these are not needed for the skill to function and then only one import should be needed.
 
 **Alternatively:**  Select all except `isodate/` and then do a second import for just `isodate/`.
 
