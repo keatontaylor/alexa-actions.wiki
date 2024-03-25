@@ -26,7 +26,9 @@ If you want to use account linking instead, you don't need a token.
 
 ## Language availability check
 
-Check and confirm there is an [interaction model](https://github.com/keatontaylor/alexa-actions/tree/master/skill-package/interactionModels/custom) for your language. The screenshot below could be out of date!
+Check if there [interaction model](https://github.com/keatontaylor/alexa-actions/tree/master/skill-package/interactionModels/custom) for your language.
+
+As of 2024-03-25 the following languages are supported:
 
 ![Screenshot 2024-03-25 at 02 06 45](https://github.com/keatontaylor/alexa-actions/assets/49846893/2f73fbbb-d1e6-4574-9cfe-41a42888b10e)
 
