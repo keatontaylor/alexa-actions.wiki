@@ -165,11 +165,6 @@ You should then see the following:
 
 <img width="211" alt="Screenshot of the Skill Code lambda folder" src="https://github.com/keatontaylor/alexa-actions/assets/49846893/7cfad707-e5b9-454e-a3f2-f75d0df87062">
 
-### Troubleshooting
-* If you're skill doesn't work you might need to import with binaries so try again but with the zip file named [`AlexaActionsWithBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases).  Note: There is a 100 file import limit and you might need to break up the import into multiple smaller selections.
-
-* Don't get confused by a bunch of messages! There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and see if your new skill is already listed.
-
 ***
 
 Click the "Deploy" button in the upper right hand corner.
@@ -183,6 +178,11 @@ When the deployment of the model has finished, we can now test that it can speak
 <img width="432" alt="Screenshot of a successful connection to HA" src="https://user-images.githubusercontent.com/1227339/210187728-4447abb0-7c19-452f-9514-8123c6f12b79.png">
 
 We should now get a response speaking the content of `input_text.alexa_actionable_notifications`, that we setup earlier in Home Assistant. If all is working correctly, the Skill will connect to your Home Assistant system and will speak the content of your `input_text. If it didn't you have start from the beginning and check everything thoughly! Or delete the Skill and try again!!
+
+### Troubleshooting
+* If you're skill doesn't work you might need to import with binaries so try again but with the zip file named [`AlexaActionsWithBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases).  Note: There is a 100 file import limit and you might need to break up the import into multiple smaller selections.
+
+* Don't get confused by a bunch of messages! There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and see if your new skill is already listed.
 
 ***
 
