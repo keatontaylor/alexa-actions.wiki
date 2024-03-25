@@ -157,7 +157,7 @@ Optionally, create a long lived token within Home Assistant and insert it into t
 3. Click `Import Code`
 4. Select the zip file you downloaded and select the following files and folders:
 * typing_extensions.py
-* _pycache_/
+* \__pycache_/
 * isodate/
 * pydantic/
 
