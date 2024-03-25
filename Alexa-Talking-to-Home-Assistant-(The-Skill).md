@@ -184,11 +184,10 @@ We should now get a response speaking the content of `input_text.alexa_actionabl
 
 * Don't get confused by a bunch of messages! There are just a lot of asynchronous tasks going on. Provisioning of the resources may take a little longer than one minute. If it doesn't seem to finish within two minutes, though, head back to https://developer.amazon.com/alexa/console/ask/ and see if your new skill is already listed.
 
+<img width="892" alt="Screenshot of the skills list" src="https://user-images.githubusercontent.com/1227339/210173626-df0bc56d-2c93-47d3-a03c-471aa73a30a2.png">
+
 ***
 
 Head to the next step: [Home Assistant Talking to Alexa (The Script)](./Home-Assistant-Talking-to-Alexa-(The-Script))
 
 ***
-
-<img width="892" alt="Screenshot of the skills list" src="https://user-images.githubusercontent.com/1227339/210173626-df0bc56d-2c93-47d3-a03c-471aa73a30a2.png">
-
