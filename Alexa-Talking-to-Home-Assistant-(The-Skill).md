@@ -157,13 +157,13 @@ Optionally, create a long lived token within Home Assistant and insert it into t
 3. Click `Import Code`
 4. Select the zip file you downloaded and select the following files and folders:
 * typing_extensions.py
-* __pycache__/
+* _pycache_/
 * isodate/
 * pydantic/
 
 You should then see the following:
 
-<img width="811" alt="Screenshot of the Skill Code lambda folder" src="https://github.com/keatontaylor/alexa-actions/assets/49846893/7cfad707-e5b9-454e-a3f2-f75d0df87062)
+<img width="811" alt="Screenshot of the Skill Code lambda folder" src="https://github.com/keatontaylor/alexa-actions/assets/49846893/7cfad707-e5b9-454e-a3f2-f75d0df87062)</img>
 
 ### Troubleshooting
 * If you're skill doesn't work you might need to import with binaries so try again but with the zip file named [`AlexaActionsWithBinary.zip`](https://github.com/keatontaylor/alexa-actions/releases).  Note: There is a 100 file import limit and you might need to break up the import into multiple smaller selections.
