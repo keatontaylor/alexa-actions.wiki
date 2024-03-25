@@ -28,7 +28,7 @@ If you want to use account linking instead, you don't need a token.
 
 Actively check if there is already an [interaction model](https://github.com/keatontaylor/alexa-actions/tree/master/skill-package/interactionModels/custom) for your language.
 
-(the screenshot below may be outdated)
+(screenshot may be outdated)
 
 ![Screenshot 2024-03-25 at 02 06 45](https://github.com/keatontaylor/alexa-actions/assets/49846893/2f73fbbb-d1e6-4574-9cfe-41a42888b10e)
 
