@@ -6,8 +6,7 @@
 
 ***
 
-![coffeemachine](https://user-images.githubusercontent.com/1227339/211049695-88d98b87-7b5e-4041-80e5-e738de1e5fd7.jpeg)
-
+<img width="600" alt="Hello world with node red" src="https://user-images.githubusercontent.com/1227339/211049695-88d98b87-7b5e-4041-80e5-e738de1e5fd7.jpeg">
 
 [Image: Volker Gröschel - Pixabay-License](https://pixabay.com/de/photos/cafe-cappuccino-kaffee-tasse-5451305/)
 
@@ -56,7 +55,7 @@ Alexa: "Have a nice weekend."
 
 ### Look how simple it is in node red for example:
 
-<img width="568" alt="Hello world with node red" src="https://user-images.githubusercontent.com/1227339/210062608-2cbab636-7426-4c44-b6d8-9332c7ac007d.png">
+<img width="600" alt="Hello world with node red" src="https://user-images.githubusercontent.com/1227339/210062608-2cbab636-7426-4c44-b6d8-9332c7ac007d.png">
 
 
 # Getting Started
