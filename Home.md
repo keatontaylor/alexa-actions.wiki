@@ -74,6 +74,6 @@ Follow these steps in order for best results.
 
 # Video Guides
 
-You also find a video guide in german here: https://youtu.be/jNNl-qMUdfo
+You also find a video guide in german from Tristan's Smartes Heim here: https://youtu.be/F88MyByu6o4 (Last Update May 2024)
 
 Search on Youtube for "alexa actionable notifications" to find a lot more.
