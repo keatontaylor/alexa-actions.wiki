@@ -36,11 +36,12 @@ activate_alexa_actionable_notification:
       description: Set true if you want to suppress 'okay' confirmation
       example: 'true'
   sequence:
-    - service: input_text.set_value
-      data_template:
+    - action: input_text.set_value
+      target:
         entity_id: input_text.alexa_actionable_notification
+      data_template:
         value: '{"text": "{{ text }}", "event": "{{ event_id }}", "suppress_confirmation": "{{ suppress_confirmation }}"}'
-    - service: media_player.play_media
+    - action: media_player.play_media
       target:
         entity_id: "{{ alexa_device }}"
       data_template:
