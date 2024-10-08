@@ -41,8 +41,9 @@ activate_alexa_actionable_notification:
         entity_id: input_text.alexa_actionable_notification
         value: '{"text": "{{ text }}", "event": "{{ event_id }}", "suppress_confirmation": "{{ suppress_confirmation }}"}'
     - service: media_player.play_media
-      data_template:
+      target:
         entity_id: "{{ alexa_device }}"
+      data_template:
         media_content_type: skill
         media_content_id: <Your Skill ID>
   mode: single
