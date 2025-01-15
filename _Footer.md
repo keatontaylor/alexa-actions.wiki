@@ -1,6 +1,6 @@
 If you get an error with the skills response:
 
-For the URL make sure you are using an external URL and not your personal internal IP that you use to access the HA dashboard.
+For the URL make sure you are using an external URL and not your personal internal IP that you use to access the HA dashboard. You also need the long lived token. 
 
 Make sure you setup port forwarding to let HA communicate to outside your firewall.
 
