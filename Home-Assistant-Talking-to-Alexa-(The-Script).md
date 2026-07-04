@@ -68,9 +68,9 @@ icon: phu:amazon-logo
 ```
 </details>
 
-### Alexa Devices 
+### Alexa Devices:
 
-#### Replace `<Skill invocation name>` with your skill's invocation name. Example: actionable notifications):
+#### Replace `<Skill invocation name>` with your skill's invocation name. Example: actionable notifications
 <details><summary>Click to expand</summary>
 
 ```yaml
