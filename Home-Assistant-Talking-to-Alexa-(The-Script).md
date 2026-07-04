@@ -116,7 +116,7 @@ icon: phu:amazon-logo
 ```
 </details>
 
-Use the *Developer Tools* to reload *SCRIPTS*.
+Then use the *Developer Tools* to reload *SCRIPTS*.
 
 # Checking success
 
