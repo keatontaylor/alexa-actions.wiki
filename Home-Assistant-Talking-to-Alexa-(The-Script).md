@@ -16,9 +16,10 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 # Installing the script
 
-The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
+The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`.
 
 Using Alexa Media Player:
+Note: Replace `<Skill ID>` with your skill's ID number.
 <details><summary>Click to expand</summary>
 
 ```yaml
@@ -48,7 +49,7 @@ sequence:
       entity_id: "{{ alexa_device }}"
     data_template:
       media_content_type: skill
-      media_content_id: <Your Skill ID>
+      media_content_id: <Skill ID>
   - wait_for_trigger:
       - event_type: alexa_actionable_notification
         event_data:
@@ -66,7 +67,7 @@ icon: phu:amazon-logo
 </details>
 
 Using Alexa Devices:
-
+Note: Replace `<Skill invocation name>` with your skill's invocation name (Example: actionable notifications)
 <details><summary>Click to expand</summary>
 
 ```yaml
@@ -94,7 +95,7 @@ sequence:
   - action: alexa_devices.send_text_command
     metadata: {}
     data:
-      text_command: open actionable notifications
+      text_command: open <Skill invocation name>
       device_id: "{{ device_id(alexa_device) }}"
   - wait_for_trigger:
       - event_type: alexa_actionable_notification
