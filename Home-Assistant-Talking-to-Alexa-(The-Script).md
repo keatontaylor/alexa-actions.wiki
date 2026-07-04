@@ -22,35 +22,46 @@ Using Alexa Media Player:
 <details><summary>Click to expand</summary>
 
 ```yaml
-activate_alexa_actionable_notification:
-  alias: activate_alexa_actionable_notification
-  description: Activates an actionable notification on a specific echo device
-  fields:
-    text:
-      description: The text you would like alexa to speak.
-      example: 'What would you like the thermostat set to?'
-    event_id:
-      description: Correlation ID for event responses
-      example: 'ask_for_temperature'
-    alexa_device:
-      description: Alexa device you want to trigger
-      example: 'media_player.bedroom_echo'
-    suppress_confirmation:
-      description: Set true if you want to suppress 'okay' confirmation
-      example: 'true'
-  sequence:
-    - action: input_text.set_value
-      target:
-        entity_id: input_text.alexa_actionable_notification
-      data_template:
-        value: '{"text": "{{ text }}", "event": "{{ event_id }}", "suppress_confirmation": "{{ suppress_confirmation }}"}'
-    - action: media_player.play_media
-      target:
-        entity_id: "{{ alexa_device }}"
-      data_template:
-        media_content_type: skill
-        media_content_id: <Your Skill ID>
-  mode: single
+alias: Alexa Media Player: Actionable Notification"
+description: Activates an actionable notification on a specific echo device
+fields:
+  text:
+    description: The text you would like alexa to speak.
+    example: 'What would you like the thermostat set to?'
+  event_id:
+    description: Correlation ID for event responses
+    example: 'ask_for_temperature'
+  alexa_device:
+    description: Alexa device you want to trigger
+    example: 'media_player.bedroom_echo'
+  suppress_confirmation:
+    description: Set true if you want to suppress 'okay' confirmation
+    example: 'true'
+sequence:
+  - action: input_text.set_value
+    target:
+      entity_id: input_text.alexa_actionable_notification
+    data_template:
+      value: '{"text": "{{ text }}", "event": "{{ event_id }}", "suppress_confirmation": "{{ suppress_confirmation }}"}'
+  - action: media_player.play_media
+    target:
+      entity_id: "{{ alexa_device }}"
+    data_template:
+      media_content_type: skill
+      media_content_id: <Your Skill ID>
+  - wait_for_trigger:
+      - event_type: alexa_actionable_notification
+        event_data:
+          event_id: "{{ event_id }}"
+        trigger: event
+    timeout:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+mode: queued
+max: 10
+icon: phu:amazon-logo
 ```
 </details>
 
@@ -95,7 +106,6 @@ sequence:
       minutes: 0
       seconds: 30
       milliseconds: 0
-    enabled: true
 mode: queued
 max: 10
 icon: phu:amazon-logo
