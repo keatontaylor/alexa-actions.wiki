@@ -56,7 +56,7 @@ activate_alexa_actionable_notification:
 
 Using Alexa Devices:
 
-<details><summary>Click to expand></summary>
+<details><summary>Click to expand</summary>
 
 ```yaml
 alias: "Alexa Devices: Actionable Notification"
