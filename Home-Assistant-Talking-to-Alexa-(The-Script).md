@@ -23,7 +23,7 @@ Using Alexa Media Player:
 
 ```yaml
 alias: Alexa Media Player: Actionable Notification"
-description: Activates an actionable notification on a specific echo device
+description: Activates an actionable notification on a specific Echo device
 fields:
   text:
     description: The text you would like alexa to speak.
@@ -71,7 +71,7 @@ Using Alexa Devices:
 
 ```yaml
 alias: "Alexa Devices: Actionable Notification"
-description: Activates an actionable notification on a specific echo device
+description: Activates an actionable notification on a specific Echo device
 fields:
   text:
     description: The text you would like alexa to speak.
