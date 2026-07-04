@@ -18,6 +18,9 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 The following steps and examples are using this script to connect to Alexa. Make sure to install it i.e. into `/config/scripts.yaml`. Replace `<Your Skill ID>` with your skills ID.
 
+Using Alexa Media Player:
+<details><summary>Click to expand</summary>
+
 ```yaml
 activate_alexa_actionable_notification:
   alias: activate_alexa_actionable_notification
@@ -49,6 +52,54 @@ activate_alexa_actionable_notification:
         media_content_id: <Your Skill ID>
   mode: single
 ```
+</details
+
+Using Alexa Devices:
+<details><summary>Click to expand></summary>
+
+```yaml
+alias: "Alexa Devices: Actionable Notification"
+description: Activates an actionable notification on a specific echo device
+fields:
+  text:
+    description: The text you would like alexa to speak.
+    example: What would you like the thermostat set to?
+  event_id:
+    description: Correlation ID for event responses
+    example: ask_for_temperature
+  alexa_device:
+    description: Alexa device you want to trigger
+    example: media_player.last_alexa
+  suppress_confirmation:
+    description: Set true if you want to suppress 'okay' confirmation
+    example: "true"
+sequence:
+  - entity_id: input_text.alexa_actionable_notification
+    data_template:
+      entity_id: input_text.alexa_actionable_notification
+      value: "{\"text\": \"{{ text }}\", \"event\": \"{{ event_id }}\" }"
+    action: input_text.set_value
+  - action: alexa_devices.send_text_command
+    metadata: {}
+    data:
+      text_command: open actionable notifications
+      device_id: "{{ device_id(alexa_device) }}"
+  - wait_for_trigger:
+      - event_type: alexa_actionable_notification
+        event_data:
+          event_id: "{{ event_id }}"
+        trigger: event
+    timeout:
+      hours: 0
+      minutes: 0
+      seconds: 30
+      milliseconds: 0
+    enabled: true
+mode: queued
+max: 10
+icon: phu:amazon-logo
+```
+</details>
 
 Use the *Developer Tools* to reload *SCRIPTS*.
 
