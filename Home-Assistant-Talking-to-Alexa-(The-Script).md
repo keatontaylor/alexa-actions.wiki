@@ -17,6 +17,7 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 # Installing the script
 
 The following steps and examples are using this script to connect to Alexa.
+
 Alexa Media Player (replace `<Skill ID>` with your skill's ID number):
 <details><summary>Click to expand</summary>
 
