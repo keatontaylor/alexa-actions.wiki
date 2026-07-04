@@ -55,6 +55,7 @@ activate_alexa_actionable_notification:
 </details
 
 Using Alexa Devices:
+
 <details><summary>Click to expand></summary>
 
 ```yaml
