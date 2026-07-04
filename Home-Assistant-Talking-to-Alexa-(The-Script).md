@@ -52,7 +52,7 @@ activate_alexa_actionable_notification:
         media_content_id: <Your Skill ID>
   mode: single
 ```
-</details
+</details>
 
 Using Alexa Devices:
 
