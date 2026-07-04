@@ -18,7 +18,10 @@ You have the ID of your media player at hand (i.e. an Echo device) to set into `
 
 The following steps and examples are using this script to connect to Alexa.
 
-#### Alexa Media Player (replace `<Skill ID>` with your skill's ID number):
+### Alexa Media Player:
+
+#### Replace `<Skill ID>` with your skill's ID number)
+
 <details><summary>Click to expand</summary>
 
 ```yaml
@@ -65,7 +68,9 @@ icon: phu:amazon-logo
 ```
 </details>
 
-#### Alexa Devices (replace `<Skill invocation name>` with your skill's invocation name. Example: actionable notifications):
+### Alexa Devices 
+
+#### Replace `<Skill invocation name>` with your skill's invocation name. Example: actionable notifications):
 <details><summary>Click to expand</summary>
 
 ```yaml
